@@ -1,0 +1,332 @@
+{
+  "slug": "reallive-2655",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2655회 11월 30일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 11월 30일 2655회 방송 맛집·장소",
+  "shortName": "11.30 생생정보 2655회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.11.30 (월) · 2655회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2655.jpg",
+  "thumb": "/img/reallive-2655.jpg",
+  "badges": [
+    "2655회 · 11.30",
+    "11곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2655회"
+    ],
+    [
+      "방송일",
+      "2026.11.30 (월)"
+    ],
+    [
+      "소개된 곳",
+      "11곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "2곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.11.30 (월) KBS 2TV 생생정보 2655회에 나온 곳은 <b>11곳</b>입니다. <b>하양목장</b>, <b>무안짚불구이</b>, <b>화성호</b>, <b>영진호 경실이네 과메기</b>, <b>소바마에니고</b>, <b>마이산 탑사</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2655회 다시보기",
+      "sub": "KBS 공식 · 11.30 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216123-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11453"
+    }
+  ],
+  "quick": [
+    {
+      "label": "하양목장",
+      "url": "/reallive-2655-1/",
+      "kind": "map"
+    },
+    {
+      "label": "무안짚불구이",
+      "url": "/reallive-2655-2/",
+      "kind": "map"
+    },
+    {
+      "label": "영진호 경실이네 과메기",
+      "url": "/reallive-2655-3/",
+      "kind": "map"
+    },
+    {
+      "label": "소바마에니고",
+      "url": "/reallive-2655-4/",
+      "kind": "map"
+    },
+    {
+      "label": "마이산 탑사",
+      "url": "/reallive-2655-5/",
+      "kind": "map"
+    },
+    {
+      "label": "더 용담휴",
+      "url": "/reallive-2655-6/",
+      "kind": "map"
+    },
+    {
+      "label": "용담 섬바위",
+      "url": "/reallive-2655-7/",
+      "kind": "map"
+    },
+    {
+      "label": "용담호",
+      "url": "/reallive-2655-8/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "11월 30일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2655회 KBS 방송정보에 올라온 곳은 11곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2655-1/\">하양목장</a>",
+            "무작정 간다! SNS 진짜? 가짜?",
+            "강원 홍천군 서면 팔봉산로 368 하양목장",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2655-2/\">무안짚불구이</a>",
+            "장사의 신",
+            "경기 고양시 덕양구 호국로 1722",
+            "010-9230-3124"
+          ],
+          [
+            "화성호",
+            "음식 X-파일",
+            "—",
+            "010-8546-8942"
+          ],
+          [
+            "<a href=\"/reallive-2655-3/\">영진호 경실이네 과메기</a>",
+            "음식 X-파일",
+            "경북 영덕군 영덕읍 영덕대게로 807",
+            "0507-1467-4747"
+          ],
+          [
+            "<a href=\"/reallive-2655-4/\">소바마에니고</a>",
+            "음식 X-파일",
+            "서울 성동구 연무장길 39-15 지1층",
+            "0507-1336-8454"
+          ],
+          [
+            "<a href=\"/reallive-2655-5/\">마이산 탑사</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 마령면 마이산남로 367",
+            "063-433-0012"
+          ],
+          [
+            "<a href=\"/reallive-2655-6/\">더 용담휴</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 용담면 진용로 2216",
+            "0507-1485-4005"
+          ],
+          [
+            "<a href=\"/reallive-2655-7/\">용담 섬바위</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 용담면 송풍리",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2655-8/\">용담호</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 용담면 월계리",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2655-9/\">주천생태공원</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 주천면 신양리 634-2",
+            "—"
+          ],
+          [
+            "멍빨DAY",
+            "힘쓰니까 청춘이다",
+            "—",
+            "0507-1485-4005"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2655.jpg",
+          "cap": "2TV 생생정보 2655회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216123-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2655회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2655회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216123-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11453"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "11.30 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "무작정 간다! SNS 진짜? 가짜? - 강아지처럼 산책하는 양이 있다?",
+            "<a href=\"/reallive-2655-1/\">하양목장</a>"
+          ],
+          [
+            "장사의 신 - 30년 내공의 맛, 짚불 삼겹살",
+            "<a href=\"/reallive-2655-2/\">무안짚불구이</a>"
+          ],
+          [
+            "음식 X-파일 - 바다를 품은 별미, 청어",
+            "화성호, <a href=\"/reallive-2655-3/\">영진호 경실이네 과메기</a>, <a href=\"/reallive-2655-4/\">소바마에니고</a>"
+          ],
+          [
+            "미스터 Lee의 사진 한 컷, 대한민국 - 493번째 미션, 전북특별자치도 진안군",
+            "<a href=\"/reallive-2655-5/\">마이산 탑사</a>, <a href=\"/reallive-2655-6/\">더 용담휴</a>, <a href=\"/reallive-2655-7/\">용담 섬바위</a>, <a href=\"/reallive-2655-8/\">용담호</a>, <a href=\"/reallive-2655-9/\">주천생태공원</a>"
+          ],
+          [
+            "힘쓰니까 청춘이다 - 35세 여성 대형견 출장 목욕사",
+            "멍빨DAY"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "11.30 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2655-2/\">무안짚불구이</a>",
+            "가격: 짚불 삼겹살 18,000원 / 공깃밥 1,000원<br>영업시간: AM 11:00 ~ PM 22:00 (라스트 오더 PM 20:30)"
+          ],
+          [
+            "멍빨DAY",
+            "SNS: www.instagram.com/mungbbal_day"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2655회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2655회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216123-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2655회(11월 30일)에 나온 곳은 어디인가요?",
+      "a": "하양목장(강원 홍천군), 무안짚불구이(경기 고양시), 영진호 경실이네 과메기(경북 영덕군), 소바마에니고(서울 성동구), 마이산 탑사(전북특별자치도 진안군), 더 용담휴(전북특별자치도 진안군), 용담 섬바위(전북특별자치도 진안군), 용담호(전북특별자치도 진안군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2655회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2655회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2655-1",
+      "name": "하양목장",
+      "desc": "11.30 · 무작정 간다! SNS 진짜? 가짜?"
+    },
+    {
+      "slug": "reallive-2655-2",
+      "name": "무안짚불구이",
+      "desc": "11.30 · 장사의 신"
+    },
+    {
+      "slug": "reallive-2655-3",
+      "name": "영진호 경실이네 과메기",
+      "desc": "11.30 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2655-4",
+      "name": "소바마에니고",
+      "desc": "11.30 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2655-5",
+      "name": "마이산 탑사",
+      "desc": "11.30 · 미스터 Lee의 사진 한 컷, 대한민국"
+    },
+    {
+      "slug": "reallive-2655-6",
+      "name": "더 용담휴",
+      "desc": "11.30 · 미스터 Lee의 사진 한 컷, 대한민국"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.11.30 (월)) · KBS 공식 회차 데이터(2655회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-01",
+  "updatedAt": "2026-12-01T07:28:58+09:00"
+}

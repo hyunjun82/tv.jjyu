@@ -1,0 +1,227 @@
+{
+  "slug": "lifemaster-1057-1",
+  "type": "place",
+  "category": "맛집",
+  "series": "생활의 달인",
+  "seriesSlug": "lifemaster",
+  "program": "lifemaster",
+  "title": "생활의 달인 *<백세칼국수 마포본점 서울 마포구 위치 주소 11월 30일",
+  "name": "*<백세칼국수 마포본점",
+  "shortName": "*<백세칼국수 마포본점",
+  "subtitle": "",
+  "channel": "SBS 생활의 달인",
+  "airtime": "2026.11.30 (월) 방송 · 은둔식달 – 강북 최고의 칼국수・만두 달인",
+  "status": "방송 가게",
+  "backdrop": "/img/lifemaster-1057.jpg",
+  "thumb": "/img/lifemaster-1057.jpg",
+  "badges": [
+    "1057회 · 11.30",
+    "은둔식달 – 강북 최고의 칼국수・만두 달인",
+    "서울 마포구"
+  ],
+  "facts": [
+    [
+      "상호",
+      "*<백세칼국수 마포본점"
+    ],
+    [
+      "지역",
+      "서울 마포구"
+    ],
+    [
+      "주소",
+      "서울 마포구 마포대로12길 17"
+    ],
+    [
+      "방송 메뉴",
+      "강북 최고의 칼국수・만두"
+    ],
+    [
+      "방송",
+      "SBS 생활의 달인 1057회 (2026.11.30 (월))"
+    ],
+    [
+      "코너",
+      "은둔식달 – 강북 최고의 칼국수・만두 달인"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>*<백세칼국수 마포본점</b>은 2026.11.30 (월) SBS 생활의 달인 1057회 「은둔식달 – 강북 최고의 칼국수・만두 달인」 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「강북 최고의 칼국수・만두」입니다. 주소는 <b>서울 마포구 마포대로12길 17</b>입니다.",
+  "ctas": [
+    {
+      "kind": "sbs",
+      "label": "1057회 다시보기",
+      "sub": "SBS 공식 · 11.30 방송",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000640556"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "영업시간 · 메뉴판 확인",
+      "url": "https://map.naver.com/p/search/%2A%3C%EB%B0%B1%EC%84%B8%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%A7%88%ED%8F%AC%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC"
+    }
+  ],
+  "quick": [
+    {
+      "label": "SBS 공식 방송정보",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7621",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%2A%3C%EB%B0%B1%EC%84%B8%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%A7%88%ED%8F%AC%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC",
+      "kind": "map"
+    },
+    {
+      "label": "생활의 달인 다시보기 목록",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/vods/55733",
+      "kind": "sbs2"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 메뉴",
+      "heading": "*<백세칼국수 마포본점 생활의 달인에 나온 메뉴는 무엇인가요?",
+      "lead": "2026.11.30 (월) 1057회 「은둔식달 – 강북 최고의 칼국수・만두 달인」 편에서 소개된 메뉴는 「강북 최고의 칼국수・만두」입니다.",
+      "table": {
+        "head": [
+          "방송 메뉴",
+          "코너",
+          "방송일"
+        ],
+        "rows": [
+          [
+            "강북 최고의 칼국수・만두",
+            "은둔식달 – 강북 최고의 칼국수・만두 달인",
+            "2026.11.30 (월)"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/lifemaster-1057.jpg",
+          "cap": "생활의 달인 1057회 (SBS 공식 회차 이미지)",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000640556",
+          "kind": "sbs",
+          "label": "1057회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "sbs",
+          "label": "1057회 다시보기",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000640556"
+        },
+        {
+          "kind": "link",
+          "label": "SBS 공식 방송정보 원문",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7621"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "*<백세칼국수 마포본점 위치·주소·전화번호는?",
+      "lead": "주소는 서울 마포구 마포대로12길 17입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "*<백세칼국수 마포본점"
+          ],
+          [
+            "주소",
+            "서울 마포구 마포대로12길 17"
+          ],
+          [
+            "지역",
+            "서울 마포구"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "영업시간 · 메뉴판 확인",
+          "url": "https://map.naver.com/p/search/%2A%3C%EB%B0%B1%EC%84%B8%EC%B9%BC%EA%B5%AD%EC%88%98%20%EB%A7%88%ED%8F%AC%EB%B3%B8%EC%A0%90%20%EC%84%9C%EC%9A%B8%20%EB%A7%88%ED%8F%AC%EA%B5%AC"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "11.30 방송 전체",
+      "heading": "11.30 생활의 달인에 나온 곳은 어디인가요?",
+      "lead": "1057회에 SBS 방송정보로 올라온 곳은 모두 2곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/lifemaster-1057-1/\">*<백세칼국수 마포본점</a>",
+            "강북 최고의 칼국수・만두",
+            "서울 마포구 마포대로12길 17"
+          ],
+          [
+            "<a href=\"/lifemaster-1057-2/\">*<호떡매니아</a>",
+            "청결 끝판왕 반도체 호떡",
+            "서울특별시 송파구 석촌호수로 72-4"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "11.30 방송 맛집 총정리",
+          "url": "/lifemaster-1057/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "*<백세칼국수 마포본점 위치는 어디인가요?",
+      "a": "서울 마포구 마포대로12길 17입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "*<백세칼국수 마포본점 생활의 달인에 나온 메뉴는 무엇인가요?",
+      "a": "강북 최고의 칼국수・만두입니다."
+    },
+    {
+      "q": "*<백세칼국수 마포본점 방송 날짜와 코너는?",
+      "a": "SBS 생활의 달인 1057회 (2026.11.30 (월)) 「은둔식달 – 강북 최고의 칼국수・만두 달인」 코너에 나왔습니다."
+    },
+    {
+      "q": "생활의 달인 1057회 다시보기는 어디서 보나요?",
+      "a": "SBS 공식 다시보기에서 볼 수 있습니다. 화면의 「1057회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "lifemaster-1057-2",
+      "name": "*<호떡매니아",
+      "desc": "11.30 · 청결 끝판왕 반도체 호떡 달인"
+    }
+  ],
+  "source": "SBS 생활의 달인 공식 방송정보 게시판(2026.11.30 (월)자: 상호·주소·연락처) · SBS 공식 다시보기(1057회 번호·제목·이미지) · 프로그램 정보(편성)",
+  "imageCredit": "SBS 공식 회차 이미지",
+  "checkedAt": "2026-12-01",
+  "updatedAt": "2026-12-01T07:28:58+09:00"
+}

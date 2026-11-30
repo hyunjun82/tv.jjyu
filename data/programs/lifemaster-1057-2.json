@@ -1,0 +1,227 @@
+{
+  "slug": "lifemaster-1057-2",
+  "type": "place",
+  "category": "맛집",
+  "series": "생활의 달인",
+  "seriesSlug": "lifemaster",
+  "program": "lifemaster",
+  "title": "생활의 달인 *<호떡매니아 서울 송파구 위치 주소 11월 30일",
+  "name": "*<호떡매니아",
+  "shortName": "*<호떡매니아",
+  "subtitle": "",
+  "channel": "SBS 생활의 달인",
+  "airtime": "2026.11.30 (월) 방송 · 청결 끝판왕 반도체 호떡 달인",
+  "status": "방송 가게",
+  "backdrop": "/img/lifemaster-1057.jpg",
+  "thumb": "/img/lifemaster-1057.jpg",
+  "badges": [
+    "1057회 · 11.30",
+    "청결 끝판왕 반도체 호떡 달인",
+    "서울특별시 송파구"
+  ],
+  "facts": [
+    [
+      "상호",
+      "*<호떡매니아"
+    ],
+    [
+      "지역",
+      "서울특별시 송파구"
+    ],
+    [
+      "주소",
+      "서울특별시 송파구 석촌호수로 72-4"
+    ],
+    [
+      "방송 메뉴",
+      "청결 끝판왕 반도체 호떡"
+    ],
+    [
+      "방송",
+      "SBS 생활의 달인 1057회 (2026.11.30 (월))"
+    ],
+    [
+      "코너",
+      "청결 끝판왕 반도체 호떡 달인"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>*<호떡매니아</b>는 2026.11.30 (월) SBS 생활의 달인 1057회 「청결 끝판왕 반도체 호떡 달인」 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「청결 끝판왕 반도체 호떡」입니다. 주소는 <b>서울특별시 송파구 석촌호수로 72-4</b>입니다.",
+  "ctas": [
+    {
+      "kind": "sbs",
+      "label": "1057회 다시보기",
+      "sub": "SBS 공식 · 11.30 방송",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000640556"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "영업시간 · 메뉴판 확인",
+      "url": "https://map.naver.com/p/search/%2A%3C%ED%98%B8%EB%96%A1%EB%A7%A4%EB%8B%88%EC%95%84%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%86%A1%ED%8C%8C%EA%B5%AC"
+    }
+  ],
+  "quick": [
+    {
+      "label": "SBS 공식 방송정보",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7621",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%2A%3C%ED%98%B8%EB%96%A1%EB%A7%A4%EB%8B%88%EC%95%84%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%86%A1%ED%8C%8C%EA%B5%AC",
+      "kind": "map"
+    },
+    {
+      "label": "생활의 달인 다시보기 목록",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/vods/55733",
+      "kind": "sbs2"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 메뉴",
+      "heading": "*<호떡매니아 생활의 달인에 나온 메뉴는 무엇인가요?",
+      "lead": "2026.11.30 (월) 1057회 「청결 끝판왕 반도체 호떡 달인」 편에서 소개된 메뉴는 「청결 끝판왕 반도체 호떡」입니다.",
+      "table": {
+        "head": [
+          "방송 메뉴",
+          "코너",
+          "방송일"
+        ],
+        "rows": [
+          [
+            "청결 끝판왕 반도체 호떡",
+            "청결 끝판왕 반도체 호떡 달인",
+            "2026.11.30 (월)"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/lifemaster-1057.jpg",
+          "cap": "생활의 달인 1057회 (SBS 공식 회차 이미지)",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000640556",
+          "kind": "sbs",
+          "label": "1057회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "sbs",
+          "label": "1057회 다시보기",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000640556"
+        },
+        {
+          "kind": "link",
+          "label": "SBS 공식 방송정보 원문",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7621"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "*<호떡매니아 위치·주소·전화번호는?",
+      "lead": "주소는 서울특별시 송파구 석촌호수로 72-4입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "*<호떡매니아"
+          ],
+          [
+            "주소",
+            "서울특별시 송파구 석촌호수로 72-4"
+          ],
+          [
+            "지역",
+            "서울특별시 송파구"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "영업시간 · 메뉴판 확인",
+          "url": "https://map.naver.com/p/search/%2A%3C%ED%98%B8%EB%96%A1%EB%A7%A4%EB%8B%88%EC%95%84%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EC%86%A1%ED%8C%8C%EA%B5%AC"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "11.30 방송 전체",
+      "heading": "11.30 생활의 달인에 나온 곳은 어디인가요?",
+      "lead": "1057회에 SBS 방송정보로 올라온 곳은 모두 2곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/lifemaster-1057-1/\">*<백세칼국수 마포본점</a>",
+            "강북 최고의 칼국수・만두",
+            "서울 마포구 마포대로12길 17"
+          ],
+          [
+            "<a href=\"/lifemaster-1057-2/\">*<호떡매니아</a>",
+            "청결 끝판왕 반도체 호떡",
+            "서울특별시 송파구 석촌호수로 72-4"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "11.30 방송 맛집 총정리",
+          "url": "/lifemaster-1057/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "*<호떡매니아 위치는 어디인가요?",
+      "a": "서울특별시 송파구 석촌호수로 72-4입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "*<호떡매니아 생활의 달인에 나온 메뉴는 무엇인가요?",
+      "a": "청결 끝판왕 반도체 호떡입니다."
+    },
+    {
+      "q": "*<호떡매니아 방송 날짜와 코너는?",
+      "a": "SBS 생활의 달인 1057회 (2026.11.30 (월)) 「청결 끝판왕 반도체 호떡 달인」 코너에 나왔습니다."
+    },
+    {
+      "q": "생활의 달인 1057회 다시보기는 어디서 보나요?",
+      "a": "SBS 공식 다시보기에서 볼 수 있습니다. 화면의 「1057회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "lifemaster-1057-1",
+      "name": "*<백세칼국수 마포본점",
+      "desc": "11.30 · 은둔식달 – 강북 최고의 칼국수・만두 달인"
+    }
+  ],
+  "source": "SBS 생활의 달인 공식 방송정보 게시판(2026.11.30 (월)자: 상호·주소·연락처) · SBS 공식 다시보기(1057회 번호·제목·이미지) · 프로그램 정보(편성)",
+  "imageCredit": "SBS 공식 회차 이미지",
+  "checkedAt": "2026-12-01",
+  "updatedAt": "2026-12-01T07:28:58+09:00"
+}

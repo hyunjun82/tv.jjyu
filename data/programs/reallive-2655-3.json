@@ -1,0 +1,323 @@
+{
+  "slug": "reallive-2655-3",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 영진호 경실이네 과메기 영덕 위치 전화번호 11월 30일",
+  "name": "영진호 경실이네 과메기",
+  "shortName": "영진호 경실이네 과메기",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.11.30 (월) 방송 · 음식 X-파일",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2655.jpg",
+  "thumb": "/img/reallive-2655.jpg",
+  "badges": [
+    "2655회 · 11.30",
+    "음식 X-파일",
+    "경북 영덕군"
+  ],
+  "facts": [
+    [
+      "상호",
+      "영진호 경실이네 과메기"
+    ],
+    [
+      "지역",
+      "경북 영덕군"
+    ],
+    [
+      "주소",
+      "경북 영덕군 영덕읍 영덕대게로 807"
+    ],
+    [
+      "전화",
+      "0507-1467-4747"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2655회 (2026.11.30 (월))"
+    ],
+    [
+      "코너",
+      "음식 X-파일"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>영진호 경실이네 과메기</b>는 2026.11.30 (월) KBS 2TV 생생정보 2655회 「음식 X-파일」(바다를 품은 별미, 청어) 편에 나온 곳입니다. 주소는 <b>경북 영덕군 영덕읍 영덕대게로 807</b>, 전화는 <b>0507-1467-4747</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2655회 다시보기",
+      "sub": "KBS 공식 · 11.30 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216123-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%98%81%EC%A7%84%ED%98%B8%20%EA%B2%BD%EC%8B%A4%EC%9D%B4%EB%84%A4%20%EA%B3%BC%EB%A9%94%EA%B8%B0%20%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "0507-1467-4747",
+      "url": "tel:050714674747"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11453",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%98%81%EC%A7%84%ED%98%B8%20%EA%B2%BD%EC%8B%A4%EC%9D%B4%EB%84%A4%20%EA%B3%BC%EB%A9%94%EA%B8%B0%20%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "영진호 경실이네 과메기 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.11.30 (월) KBS 2TV 생생정보 2655회 「음식 X-파일」(바다를 품은 별미, 청어) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.11.30 (월)"
+          ],
+          [
+            "회차",
+            "2655회"
+          ],
+          [
+            "코너",
+            "음식 X-파일"
+          ],
+          [
+            "코너 제목",
+            "바다를 품은 별미, 청어"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2655.jpg",
+          "cap": "2TV 생생정보 2655회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216123-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2655회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2655회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216123-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11453"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "영진호 경실이네 과메기 위치·주소·전화번호는?",
+      "lead": "주소는 경북 영덕군 영덕읍 영덕대게로 807입니다. 전화는 0507-1467-4747입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "영진호 경실이네 과메기"
+          ],
+          [
+            "주소",
+            "경북 영덕군 영덕읍 영덕대게로 807"
+          ],
+          [
+            "지역",
+            "경북 영덕군"
+          ],
+          [
+            "전화",
+            "0507-1467-4747"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%98%81%EC%A7%84%ED%98%B8%20%EA%B2%BD%EC%8B%A4%EC%9D%B4%EB%84%A4%20%EA%B3%BC%EB%A9%94%EA%B8%B0%20%EA%B2%BD%EB%B6%81%20%EC%98%81%EB%8D%95%EA%B5%B0"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "0507-1467-4747",
+          "url": "tel:050714674747"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "11.30 방송 전체",
+      "heading": "11.30 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2655회 KBS 방송정보에 올라온 곳은 모두 11곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2655-1/\">하양목장</a>",
+            "무작정 간다! SNS 진짜? 가짜?",
+            "강원 홍천군 서면 팔봉산로 368 하양목장"
+          ],
+          [
+            "<a href=\"/reallive-2655-2/\">무안짚불구이</a>",
+            "장사의 신",
+            "경기 고양시 덕양구 호국로 1722"
+          ],
+          [
+            "화성호",
+            "음식 X-파일",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2655-3/\">영진호 경실이네 과메기</a>",
+            "음식 X-파일",
+            "경북 영덕군 영덕읍 영덕대게로 807"
+          ],
+          [
+            "<a href=\"/reallive-2655-4/\">소바마에니고</a>",
+            "음식 X-파일",
+            "서울 성동구 연무장길 39-15 지1층"
+          ],
+          [
+            "<a href=\"/reallive-2655-5/\">마이산 탑사</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 마령면 마이산남로 367"
+          ],
+          [
+            "<a href=\"/reallive-2655-6/\">더 용담휴</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 용담면 진용로 2216"
+          ],
+          [
+            "<a href=\"/reallive-2655-7/\">용담 섬바위</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 용담면 송풍리"
+          ],
+          [
+            "<a href=\"/reallive-2655-8/\">용담호</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 용담면 월계리"
+          ],
+          [
+            "<a href=\"/reallive-2655-9/\">주천생태공원</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "전북특별자치도 진안군 주천면 신양리 634-2"
+          ],
+          [
+            "멍빨DAY",
+            "힘쓰니까 청춘이다",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "11.30 생생정보 총정리",
+          "url": "/reallive-2655/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "영진호 경실이네 과메기 위치는 어디인가요?",
+      "a": "경북 영덕군 영덕읍 영덕대게로 807입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "영진호 경실이네 과메기 전화번호는 몇 번인가요?",
+      "a": "0507-1467-4747입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "영진호 경실이네 과메기 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2655회 (2026.11.30 (월)) 「음식 X-파일」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2655회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2655회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2655-1",
+      "name": "하양목장",
+      "desc": "11.30 · 무작정 간다! SNS 진짜? 가짜?"
+    },
+    {
+      "slug": "reallive-2655-2",
+      "name": "무안짚불구이",
+      "desc": "11.30 · 장사의 신"
+    },
+    {
+      "slug": "reallive-2655-4",
+      "name": "소바마에니고",
+      "desc": "11.30 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2655-5",
+      "name": "마이산 탑사",
+      "desc": "11.30 · 미스터 Lee의 사진 한 컷, 대한민국"
+    },
+    {
+      "slug": "reallive-2655-6",
+      "name": "더 용담휴",
+      "desc": "11.30 · 미스터 Lee의 사진 한 컷, 대한민국"
+    },
+    {
+      "slug": "reallive-2655-7",
+      "name": "용담 섬바위",
+      "desc": "11.30 · 미스터 Lee의 사진 한 컷, 대한민국"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.11.30 (월) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2655회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-01",
+  "updatedAt": "2026-12-01T07:28:58+09:00"
+}
