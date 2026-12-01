@@ -1,0 +1,313 @@
+{
+  "slug": "reallive-2656-4",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 붕어의신 안산 위치 전화번호 12월 1일",
+  "name": "붕어의신",
+  "shortName": "붕어의신",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.01 (화) 방송 · 독한 인생",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2656.jpg",
+  "thumb": "/img/reallive-2656.jpg",
+  "badges": [
+    "2656회 · 12.1",
+    "독한 인생",
+    "경기 안산시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "붕어의신"
+    ],
+    [
+      "지역",
+      "경기 안산시"
+    ],
+    [
+      "주소",
+      "경기 안산시 상록구 감골공원안길 13"
+    ],
+    [
+      "전화",
+      "0507-1334-9828"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2656회 (2026.12.01 (화))"
+    ],
+    [
+      "코너",
+      "독한 인생"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>붕어의신</b>은 2026.12.01 (화) KBS 2TV 생생정보 2656회 「독한 인생」(두 번의 암 수술 후, 붕어빵으로 일어서다!) 편에 나온 곳입니다. 주소는 <b>경기 안산시 상록구 감골공원안길 13</b>, 전화는 <b>0507-1334-9828</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2656회 다시보기",
+      "sub": "KBS 공식 · 12.1 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216124-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%B6%95%EC%96%B4%EC%9D%98%EC%8B%A0%20%EA%B2%BD%EA%B8%B0%20%EC%95%88%EC%82%B0%EC%8B%9C"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "0507-1334-9828",
+      "url": "tel:050713349828"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11454",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%B6%95%EC%96%B4%EC%9D%98%EC%8B%A0%20%EA%B2%BD%EA%B8%B0%20%EC%95%88%EC%82%B0%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "붕어의신 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.01 (화) KBS 2TV 생생정보 2656회 「독한 인생」(두 번의 암 수술 후, 붕어빵으로 일어서다!) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.01 (화)"
+          ],
+          [
+            "회차",
+            "2656회"
+          ],
+          [
+            "코너",
+            "독한 인생"
+          ],
+          [
+            "코너 제목",
+            "두 번의 암 수술 후, 붕어빵으로 일어서다!"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2656.jpg",
+          "cap": "2TV 생생정보 2656회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216124-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2656회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2656회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216124-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11454"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "붕어의신 위치·주소·전화번호는?",
+      "lead": "주소는 경기 안산시 상록구 감골공원안길 13입니다. 전화는 0507-1334-9828입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "붕어의신"
+          ],
+          [
+            "주소",
+            "경기 안산시 상록구 감골공원안길 13"
+          ],
+          [
+            "지역",
+            "경기 안산시"
+          ],
+          [
+            "전화",
+            "0507-1334-9828"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%B6%95%EC%96%B4%EC%9D%98%EC%8B%A0%20%EA%B2%BD%EA%B8%B0%20%EC%95%88%EC%82%B0%EC%8B%9C"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "0507-1334-9828",
+          "url": "tel:050713349828"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.1 방송 전체",
+      "heading": "12.1 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2656회 KBS 방송정보에 올라온 곳은 모두 11곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2656-1/\">편의점 남산뷰</a>",
+            "생생현장",
+            "서울특별시 종로구 인왕산로1길 29 세븐일레븐 종로사직점"
+          ],
+          [
+            "서울등산관광센터",
+            "북한산",
+            "—"
+          ],
+          [
+            "서울등산관광센터",
+            "북악산",
+            "—"
+          ],
+          [
+            "서울등산관광센터",
+            "관악산",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2656-2/\">을지로 인쇄소 골목길</a>",
+            "생생현장",
+            "서울특별시 중구 을지로3가 344-2"
+          ],
+          [
+            "<a href=\"/reallive-2656-3/\">동원집</a>",
+            "할매~ 밥 됩니까?",
+            "서울 중구 퇴계로27길 48 1층"
+          ],
+          [
+            "<a href=\"/reallive-2656-4/\">붕어의신</a>",
+            "독한 인생",
+            "경기 안산시 상록구 감골공원안길 13"
+          ],
+          [
+            "산달도",
+            "연륙교",
+            "—"
+          ],
+          [
+            "마을 펜션(1박 3식) 문의 (상호",
+            "한눈에 반했~섬(島)",
+            "—"
+          ],
+          [
+            "굴 판매 문의(현지 생산 판매) (상호",
+            "한눈에 반했~섬(島)",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2656-5/\">화순운주사</a>",
+            "궁금한 건 못 참지",
+            "전남광주 화순군 도암면 대초리 19-2"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.1 생생정보 총정리",
+          "url": "/reallive-2656/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "붕어의신 위치는 어디인가요?",
+      "a": "경기 안산시 상록구 감골공원안길 13입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "붕어의신 전화번호는 몇 번인가요?",
+      "a": "0507-1334-9828입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "붕어의신 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2656회 (2026.12.01 (화)) 「독한 인생」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2656회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2656회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2656-1",
+      "name": "편의점 남산뷰",
+      "desc": "12.1 · 생생현장"
+    },
+    {
+      "slug": "reallive-2656-2",
+      "name": "을지로 인쇄소 골목길",
+      "desc": "12.1 · 생생현장"
+    },
+    {
+      "slug": "reallive-2656-3",
+      "name": "동원집",
+      "desc": "12.1 · 할매~ 밥 됩니까?"
+    },
+    {
+      "slug": "reallive-2656-5",
+      "name": "화순운주사",
+      "desc": "12.1 · 궁금한 건 못 참지"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.01 (화) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2656회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-02",
+  "updatedAt": "2026-12-02T01:00:08+09:00"
+}

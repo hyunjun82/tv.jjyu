@@ -1,0 +1,285 @@
+{
+  "slug": "reallive-2656",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2656회 12월 1일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 1일 2656회 방송 맛집·장소",
+  "shortName": "12.1 생생정보 2656회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.01 (화) · 2656회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2656.jpg",
+  "thumb": "/img/reallive-2656.jpg",
+  "badges": [
+    "2656회 · 12.1",
+    "11곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2656회"
+    ],
+    [
+      "방송일",
+      "2026.12.01 (화)"
+    ],
+    [
+      "소개된 곳",
+      "11곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.01 (화) KBS 2TV 생생정보 2656회에 나온 곳은 <b>11곳</b>입니다. <b>편의점 남산뷰</b>, <b>서울등산관광센터</b>, <b>서울등산관광센터</b>, <b>서울등산관광센터</b>, <b>을지로 인쇄소 골목길</b>, <b>동원집</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2656회 다시보기",
+      "sub": "KBS 공식 · 12.1 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216124-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11454"
+    }
+  ],
+  "quick": [
+    {
+      "label": "편의점 남산뷰",
+      "url": "/reallive-2656-1/",
+      "kind": "map"
+    },
+    {
+      "label": "을지로 인쇄소 골목길",
+      "url": "/reallive-2656-2/",
+      "kind": "map"
+    },
+    {
+      "label": "동원집",
+      "url": "/reallive-2656-3/",
+      "kind": "map"
+    },
+    {
+      "label": "붕어의신",
+      "url": "/reallive-2656-4/",
+      "kind": "map"
+    },
+    {
+      "label": "화순운주사",
+      "url": "/reallive-2656-5/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 1일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2656회 KBS 방송정보에 올라온 곳은 11곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2656-1/\">편의점 남산뷰</a>",
+            "생생현장",
+            "서울특별시 종로구 인왕산로1길 29 세븐일레븐 종로사직점",
+            "—"
+          ],
+          [
+            "서울등산관광센터",
+            "북한산",
+            "—",
+            "1533-2608"
+          ],
+          [
+            "서울등산관광센터",
+            "북악산",
+            "—",
+            "1533-2158"
+          ],
+          [
+            "서울등산관광센터",
+            "관악산",
+            "—",
+            "1533-2162"
+          ],
+          [
+            "<a href=\"/reallive-2656-2/\">을지로 인쇄소 골목길</a>",
+            "생생현장",
+            "서울특별시 중구 을지로3가 344-2",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2656-3/\">동원집</a>",
+            "할매~ 밥 됩니까?",
+            "서울 중구 퇴계로27길 48 1층",
+            "02-2265-1339"
+          ],
+          [
+            "<a href=\"/reallive-2656-4/\">붕어의신</a>",
+            "독한 인생",
+            "경기 안산시 상록구 감골공원안길 13",
+            "0507-1334-9828"
+          ],
+          [
+            "산달도",
+            "연륙교",
+            "—",
+            "—"
+          ],
+          [
+            "마을 펜션(1박 3식) 문의 (상호",
+            "한눈에 반했~섬(島)",
+            "—",
+            "—"
+          ],
+          [
+            "굴 판매 문의(현지 생산 판매) (상호",
+            "한눈에 반했~섬(島)",
+            "—",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2656-5/\">화순운주사</a>",
+            "궁금한 건 못 참지",
+            "전남광주 화순군 도암면 대초리 19-2",
+            "061-374-0660"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2656.jpg",
+          "cap": "2TV 생생정보 2656회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216124-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2656회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2656회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216124-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11454"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.1 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "생생현장 - 여기가 왜? 외국인이 줄 서는 이색 명소",
+            "<a href=\"/reallive-2656-1/\">편의점 남산뷰</a>, 서울등산관광센터, 서울등산관광센터, 서울등산관광센터, <a href=\"/reallive-2656-2/\">을지로 인쇄소 골목길</a>"
+          ],
+          [
+            "할매~ 밥 됩니까? - 순영 할매의 감잣국",
+            "<a href=\"/reallive-2656-3/\">동원집</a>"
+          ],
+          [
+            "독한 인생 - 두 번의 암 수술 후, 붕어빵으로 일어서다!",
+            "<a href=\"/reallive-2656-4/\">붕어의신</a>"
+          ],
+          [
+            "한눈에 반했~섬(島) - 경상남도 거제시 산달도",
+            "산달도, 마을 펜션(1박 3식) 문의 (상호, 굴 판매 문의(현지 생산 판매) (상호"
+          ],
+          [
+            "궁금한 건 못 참지 - 산속, 칠성 바위의 정체는?",
+            "<a href=\"/reallive-2656-5/\">화순운주사</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2656회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2656회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216124-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2656회(12월 1일)에 나온 곳은 어디인가요?",
+      "a": "편의점 남산뷰(서울특별시 종로구), 을지로 인쇄소 골목길(서울특별시 중구), 동원집(서울 중구), 붕어의신(경기 안산시), 화순운주사(전남광주 화순군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2656회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2656회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2656-1",
+      "name": "편의점 남산뷰",
+      "desc": "12.1 · 생생현장"
+    },
+    {
+      "slug": "reallive-2656-2",
+      "name": "을지로 인쇄소 골목길",
+      "desc": "12.1 · 생생현장"
+    },
+    {
+      "slug": "reallive-2656-3",
+      "name": "동원집",
+      "desc": "12.1 · 할매~ 밥 됩니까?"
+    },
+    {
+      "slug": "reallive-2656-4",
+      "name": "붕어의신",
+      "desc": "12.1 · 독한 인생"
+    },
+    {
+      "slug": "reallive-2656-5",
+      "name": "화순운주사",
+      "desc": "12.1 · 궁금한 건 못 참지"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.01 (화)) · KBS 공식 회차 데이터(2656회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-02",
+  "updatedAt": "2026-12-02T01:00:08+09:00"
+}

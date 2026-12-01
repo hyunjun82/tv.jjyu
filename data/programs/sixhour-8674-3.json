@@ -1,0 +1,252 @@
+{
+  "slug": "sixhour-8674-3",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 금광호수 하늘전망대 안성 명소 위치 주소 12월 1일",
+  "name": "금광호수 하늘전망대",
+  "shortName": "금광호수 하늘전망대",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.01 (화) 방송 · 달려라 고향버스",
+  "status": "방송 장소",
+  "backdrop": "/img/sixhour-8674.jpg",
+  "thumb": "/img/sixhour-8674.jpg",
+  "badges": [
+    "8674회 · 12.1",
+    "달려라 고향버스",
+    "경기도 안성시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "금광호수 하늘전망대"
+    ],
+    [
+      "방송 메뉴",
+      "명소"
+    ],
+    [
+      "지역",
+      "경기도 안성시"
+    ],
+    [
+      "주소",
+      "경기도 안성시 금광면 오흥리 831-2"
+    ],
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8674회 (2026.12.01 (화))"
+    ],
+    [
+      "코너",
+      "달려라 고향버스"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>금광호수 하늘전망대</b>는 2026.12.01 (화) KBS 1TV 6시 내고향 8674회 「달려라 고향버스」 편에 나온 곳입니다. 방송 메뉴는 「명소」입니다. 주소는 <b>경기도 안성시 금광면 오흥리 831-2</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8674회 다시보기",
+      "sub": "KBS 공식 · 12.1 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207096-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EA%B8%88%EA%B4%91%ED%98%B8%EC%88%98%20%ED%95%98%EB%8A%98%EC%A0%84%EB%A7%9D%EB%8C%80%20%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11454",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EA%B8%88%EA%B4%91%ED%98%B8%EC%88%98%20%ED%95%98%EB%8A%98%EC%A0%84%EB%A7%9D%EB%8C%80%20%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "6시 내고향 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "금광호수 하늘전망대 6시 내고향 어느 코너에 나왔나요?",
+      "lead": "2026.12.01 (화) KBS 1TV 6시 내고향 8674회 「달려라 고향버스」 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「명소」입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.01 (화)"
+          ],
+          [
+            "회차",
+            "8674회"
+          ],
+          [
+            "코너",
+            "달려라 고향버스"
+          ],
+          [
+            "방송 메뉴",
+            "명소"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8674.jpg",
+          "cap": "6시 내고향 8674회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207096-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8674회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8674회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207096-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11454"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "금광호수 하늘전망대 위치·주소·전화번호는?",
+      "lead": "주소는 경기도 안성시 금광면 오흥리 831-2입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "금광호수 하늘전망대"
+          ],
+          [
+            "주소",
+            "경기도 안성시 금광면 오흥리 831-2"
+          ],
+          [
+            "지역",
+            "경기도 안성시"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EA%B8%88%EA%B4%91%ED%98%B8%EC%88%98%20%ED%95%98%EB%8A%98%EC%A0%84%EB%A7%9D%EB%8C%80%20%EA%B2%BD%EA%B8%B0%EB%8F%84%20%EC%95%88%EC%84%B1%EC%8B%9C"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.1 방송 전체",
+      "heading": "12.1 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8674회 KBS 방송정보에 올라온 곳은 모두 4곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8674-1/\">무도리시골된장마을 영농조합법인</a>",
+            "전통장",
+            "대전광역시 서구 무도리길 256"
+          ],
+          [
+            "<a href=\"/sixhour-8674-2/\">논골담길</a>",
+            "벽화마을",
+            "강원 동해시 논골1길 2"
+          ],
+          [
+            "<a href=\"/sixhour-8674-3/\">금광호수 하늘전망대</a>",
+            "명소",
+            "경기도 안성시 금광면 오흥리 831-2"
+          ],
+          [
+            "무주반디농장",
+            "수박무",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.1 6시 내고향 총정리",
+          "url": "/sixhour-8674/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "금광호수 하늘전망대 위치는 어디인가요?",
+      "a": "경기도 안성시 금광면 오흥리 831-2입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "금광호수 하늘전망대 6시 내고향에 나온 메뉴는 무엇인가요?",
+      "a": "명소입니다."
+    },
+    {
+      "q": "금광호수 하늘전망대 방송 날짜와 코너는?",
+      "a": "KBS 1TV 6시 내고향 8674회 (2026.12.01 (화)) 「달려라 고향버스」 코너에 나왔습니다."
+    },
+    {
+      "q": "6시 내고향 8674회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8674회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8674-1",
+      "name": "무도리시골된장마을 영농조합법인",
+      "desc": "12.1 · 전통장"
+    },
+    {
+      "slug": "sixhour-8674-2",
+      "name": "논골담길",
+      "desc": "12.1 · 벽화마을"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.01 (화) 6시 내고향 취재 연락처) · KBS 공식 회차 데이터(8674회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-02",
+  "updatedAt": "2026-12-02T01:00:08+09:00"
+}
