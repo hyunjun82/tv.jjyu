@@ -1,0 +1,251 @@
+{
+  "slug": "today3-4138-1",
+  "type": "place",
+  "category": "맛집",
+  "series": "생방송 투데이",
+  "seriesSlug": "today3",
+  "program": "today3",
+  "title": "생방송투데이 triple bones 서울 송파구 위치 전화번호",
+  "name": "triple bones",
+  "shortName": "triple bones",
+  "subtitle": "",
+  "channel": "SBS 생방송 투데이",
+  "airtime": "2026.12.02 (수) 방송 · 이유 있는 맛플리",
+  "status": "방송 맛집",
+  "backdrop": "/img/today3-4138.jpg",
+  "thumb": "/img/today3-4138.jpg",
+  "badges": [
+    "4138회 · 12.2",
+    "이유 있는 맛플리",
+    "서울 송파구"
+  ],
+  "facts": [
+    [
+      "상호",
+      "triple bones"
+    ],
+    [
+      "지역",
+      "서울 송파구"
+    ],
+    [
+      "주소",
+      "서울 송파구 법원로11길 11 문정현대지식산업센터 A동 107호"
+    ],
+    [
+      "전화",
+      "010-9844-2569"
+    ],
+    [
+      "방송 메뉴",
+      "한 그릇에 담긴 다채로운 풍미! 이색 국밥"
+    ],
+    [
+      "방송",
+      "SBS 생방송 투데이 4138회 (2026.12.02 (수))"
+    ],
+    [
+      "코너",
+      "이유 있는 맛플리"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>triple bones</b>는 2026.12.02 (수) SBS 생방송 투데이 4138회 「이유 있는 맛플리」 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「한 그릇에 담긴 다채로운 풍미! 이색 국밥」입니다. 주소는 <b>서울 송파구 법원로11길 11 문정현대지식산업센터 A동 107호</b>, 전화는 <b>010-9844-2569</b>입니다.",
+  "ctas": [
+    {
+      "kind": "sbs",
+      "label": "4138회 다시보기",
+      "sub": "SBS 공식 · 12.2 방송",
+      "url": "https://programs.sbs.co.kr/culture/today3/vod/54203/22000640676"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "영업시간 · 메뉴판 확인",
+      "url": "https://map.naver.com/p/search/triple%20bones%20%EC%84%9C%EC%9A%B8%20%EC%86%A1%ED%8C%8C%EA%B5%AC"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "010-9844-2569",
+      "url": "tel:01098442569"
+    }
+  ],
+  "quick": [
+    {
+      "label": "SBS 공식 방송정보",
+      "url": "https://programs.sbs.co.kr/culture/today3/board/54208?cmd=view&page=1&board_no=442248",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=triple%20bones%20%EC%84%9C%EC%9A%B8%20%EC%86%A1%ED%8C%8C%EA%B5%AC",
+      "kind": "map"
+    },
+    {
+      "label": "생방송 투데이 다시보기 목록",
+      "url": "https://programs.sbs.co.kr/culture/today3/vods/54203",
+      "kind": "sbs2"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 메뉴",
+      "heading": "triple bones 생방송투데이에 나온 메뉴는 무엇인가요?",
+      "lead": "2026.12.02 (수) 4138회 「이유 있는 맛플리」 편에서 소개된 메뉴는 「한 그릇에 담긴 다채로운 풍미! 이색 국밥」입니다.",
+      "table": {
+        "head": [
+          "방송 메뉴",
+          "코너",
+          "방송일"
+        ],
+        "rows": [
+          [
+            "한 그릇에 담긴 다채로운 풍미! 이색 국밥",
+            "이유 있는 맛플리",
+            "2026.12.02 (수)"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/today3-4138.jpg",
+          "cap": "생방송 투데이 4138회 (SBS 공식 회차 이미지)",
+          "url": "https://programs.sbs.co.kr/culture/today3/vod/54203/22000640676",
+          "kind": "sbs",
+          "label": "4138회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "sbs",
+          "label": "4138회 다시보기",
+          "url": "https://programs.sbs.co.kr/culture/today3/vod/54203/22000640676"
+        },
+        {
+          "kind": "link",
+          "label": "SBS 공식 방송정보 원문",
+          "url": "https://programs.sbs.co.kr/culture/today3/board/54208?cmd=view&page=1&board_no=442248"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "triple bones 위치·주소·전화번호는?",
+      "lead": "주소는 서울 송파구 법원로11길 11 문정현대지식산업센터 A동 107호입니다. 전화는 010-9844-2569입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "triple bones"
+          ],
+          [
+            "주소",
+            "서울 송파구 법원로11길 11 문정현대지식산업센터 A동 107호"
+          ],
+          [
+            "지역",
+            "서울 송파구"
+          ],
+          [
+            "전화",
+            "010-9844-2569"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "영업시간 · 메뉴판 확인",
+          "url": "https://map.naver.com/p/search/triple%20bones%20%EC%84%9C%EC%9A%B8%20%EC%86%A1%ED%8C%8C%EA%B5%AC"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "010-9844-2569",
+          "url": "tel:01098442569"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.2 방송 전체",
+      "heading": "12.2 생방송 투데이에 나온 곳은 어디인가요?",
+      "lead": "4138회에 SBS 방송정보로 올라온 곳은 모두 2곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/today3-4138-1/\">triple bones</a>",
+            "한 그릇에 담긴 다채로운 풍미! 이색 국밥",
+            "서울 송파구 법원로11길 11 문정현대지식산업센터 A동 107호"
+          ],
+          [
+            "<a href=\"/today3-4138-2/\">골목딸기 농장</a>",
+            "달달한 겨울! 딸기 따는 날",
+            "경남 밀양시 상남면 대성길 185-51 골목딸기농장"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.2 방송 맛집 총정리",
+          "url": "/today3-4138/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "triple bones 위치는 어디인가요?",
+      "a": "서울 송파구 법원로11길 11 문정현대지식산업센터 A동 107호입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "triple bones 전화번호는 몇 번인가요?",
+      "a": "010-9844-2569입니다(SBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "triple bones 생방송 투데이에 나온 메뉴는 무엇인가요?",
+      "a": "한 그릇에 담긴 다채로운 풍미! 이색 국밥입니다."
+    },
+    {
+      "q": "triple bones 방송 날짜와 코너는?",
+      "a": "SBS 생방송 투데이 4138회 (2026.12.02 (수)) 「이유 있는 맛플리」 코너에 나왔습니다."
+    },
+    {
+      "q": "생방송 투데이 4138회 다시보기는 어디서 보나요?",
+      "a": "SBS 공식 다시보기에서 볼 수 있습니다. 화면의 「4138회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "today3-4138-2",
+      "name": "골목딸기 농장",
+      "desc": "12.2 · 삼촌 어디가요?"
+    }
+  ],
+  "source": "SBS 생방송 투데이 공식 방송정보 게시판(2026.12.02 (수)자: 상호·주소·연락처) · SBS 공식 다시보기(4138회 번호·제목·이미지) · 프로그램 정보(편성)",
+  "imageCredit": "SBS 공식 회차 이미지",
+  "checkedAt": "2026-12-02",
+  "updatedAt": "2026-12-02T16:54:56+09:00"
+}
