@@ -1,0 +1,358 @@
+{
+  "slug": "reallive-2657",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2657회 12월 2일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 2일 2657회 방송 맛집·장소",
+  "shortName": "12.2 생생정보 2657회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.02 (수) · 2657회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2657.jpg",
+  "thumb": "/img/reallive-2657.jpg",
+  "badges": [
+    "2657회 · 12.2",
+    "14곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2657회"
+    ],
+    [
+      "방송일",
+      "2026.12.02 (수)"
+    ],
+    [
+      "소개된 곳",
+      "14곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "4곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.02 (수) KBS 2TV 생생정보 2657회에 나온 곳은 <b>14곳</b>입니다. <b>복싱 체육관 팀치빈킥복싱 광주점</b>, <b>무쏘 고기백화점</b>, <b>아우내큰엄니순대</b>, <b>준헤어</b>, <b>아우내엄나무순대</b>, <b>팥소당</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2657회 다시보기",
+      "sub": "KBS 공식 · 12.2 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216125-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11455"
+    }
+  ],
+  "quick": [
+    {
+      "label": "복싱 체육관 팀치빈킥복싱 광주점",
+      "url": "/reallive-2657-1/",
+      "kind": "map"
+    },
+    {
+      "label": "무쏘 고기백화점",
+      "url": "/reallive-2657-2/",
+      "kind": "map"
+    },
+    {
+      "label": "아우내큰엄니순대",
+      "url": "/reallive-2657-3/",
+      "kind": "map"
+    },
+    {
+      "label": "준헤어",
+      "url": "/reallive-2657-4/",
+      "kind": "map"
+    },
+    {
+      "label": "아우내엄나무순대",
+      "url": "/reallive-2657-5/",
+      "kind": "map"
+    },
+    {
+      "label": "팥소당",
+      "url": "/reallive-2657-6/",
+      "kind": "map"
+    },
+    {
+      "label": "아우내본가순대",
+      "url": "/reallive-2657-7/",
+      "kind": "map"
+    },
+    {
+      "label": "봉은사",
+      "url": "/reallive-2657-8/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 2일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2657회 KBS 방송정보에 올라온 곳은 14곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2657-1/\">복싱 체육관 팀치빈킥복싱 광주점</a>",
+            "생생현장",
+            "경기도 광주시 중앙로 192",
+            "0507-1409-3386"
+          ],
+          [
+            "<a href=\"/reallive-2657-2/\">무쏘 고기백화점</a>",
+            "가격파괴 Why",
+            "경기도 군포시 고산로151번길 30 광개토프라자 2층",
+            "0507-1365-8312"
+          ],
+          [
+            "<a href=\"/reallive-2657-3/\">아우내큰엄니순대</a>",
+            "핫 플레이스 NOW",
+            "충청남도 천안시 동남구 병천면 아우내순대길 41",
+            "041-564-1490"
+          ],
+          [
+            "<a href=\"/reallive-2657-4/\">준헤어</a>",
+            "핫 플레이스 NOW",
+            "충청남도 천안시 동남구 병천면 충절로 1745",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2657-5/\">아우내엄나무순대</a>",
+            "순대철판볶음",
+            "충청남도 천안시 동남구 병천면 병천1로 85",
+            "041-568-5561"
+          ],
+          [
+            "<a href=\"/reallive-2657-6/\">팥소당</a>",
+            "핫 플레이스 NOW",
+            "충청남도 천안시 동남구 병천면 아우내순대길 34",
+            "041-569-0654"
+          ],
+          [
+            "<a href=\"/reallive-2657-7/\">아우내본가순대</a>",
+            "두부순대",
+            "충청남도 천안시 동남구 병천면 아우내순대길 22",
+            "041-564-3383"
+          ],
+          [
+            "<a href=\"/reallive-2657-8/\">봉은사</a>",
+            "사찰",
+            "서울특별시 강남구 봉은사로 531 봉은사",
+            "0507-1429-4800"
+          ],
+          [
+            "<a href=\"/reallive-2657-9/\">대모산</a>",
+            "장PD의 AI 여행기",
+            "서울특별시 강남구 일원동 산56번지 일대",
+            "02-3423-6283"
+          ],
+          [
+            "<a href=\"/reallive-2657-10/\">청담골</a>",
+            "식당",
+            "서울특별시 강남구 선릉로148길 48 미준빌딩 1층",
+            "02-543-1252"
+          ],
+          [
+            "<a href=\"/reallive-2657-11/\">명품시계 초이스</a>",
+            "시계 수리점",
+            "서울특별시 강남구 언주로150길 41 2층",
+            "02-414-8262"
+          ],
+          [
+            "<a href=\"/reallive-2657-12/\">영동전통시장</a>",
+            "장PD의 AI 여행기",
+            "서울특별시 강남구 학동로4길 35",
+            "02-512-9111"
+          ],
+          [
+            "<a href=\"/reallive-2657-13/\">영동황제꽈배기</a>",
+            "장PD의 AI 여행기",
+            "서울특별시 강남구 학동로4길 32 1층 104호 (영동전통시장 내)",
+            "0507-1350-3234, 02-544-1178"
+          ],
+          [
+            "유튜브채널 <머라카노 제이슨>",
+            "달라야 사는 크리에이터",
+            "—",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2657.jpg",
+          "cap": "2TV 생생정보 2657회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216125-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2657회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2657회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216125-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11455"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.2 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "생생현장 - 당신의 마음은 안녕하십니까?",
+            "<a href=\"/reallive-2657-1/\">복싱 체육관 팀치빈킥복싱 광주점</a>"
+          ],
+          [
+            "가격파괴 Why - 소갈빗살 200g+소고기된장찌개&공깃밥 무한 리필 1인 (?)원",
+            "<a href=\"/reallive-2657-2/\">무쏘 고기백화점</a>"
+          ],
+          [
+            "핫 플레이스 NOW - 세월이 깃든 담백한 한 그릇, 천안 병천순대거리",
+            "<a href=\"/reallive-2657-3/\">아우내큰엄니순대</a>, <a href=\"/reallive-2657-4/\">준헤어</a>, <a href=\"/reallive-2657-5/\">아우내엄나무순대</a>, <a href=\"/reallive-2657-6/\">팥소당</a>, <a href=\"/reallive-2657-7/\">아우내본가순대</a>"
+          ],
+          [
+            "장PD의 AI 여행기 - 화려한 강남에서 발견하는 소박한 맛과 여유",
+            "<a href=\"/reallive-2657-8/\">봉은사</a>, <a href=\"/reallive-2657-9/\">대모산</a>, <a href=\"/reallive-2657-10/\">청담골</a>, <a href=\"/reallive-2657-11/\">명품시계 초이스</a>, <a href=\"/reallive-2657-12/\">영동전통시장</a>, <a href=\"/reallive-2657-13/\">영동황제꽈배기</a>"
+          ],
+          [
+            "달라야 사는 크리에이터 - 반전 매력! K-대구계 미국인이 나타났다",
+            "유튜브채널 <머라카노 제이슨>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.2 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2657-2/\">무쏘 고기백화점</a>",
+            "영업시간: 매일 12시 ~ 23시"
+          ],
+          [
+            "<a href=\"/reallive-2657-10/\">청담골</a>",
+            "운영 시간: 10:30 ~ 21:40<br>(※ 16: 00 ~ 17:00 브레이크 타임)"
+          ],
+          [
+            "<a href=\"/reallive-2657-11/\">명품시계 초이스</a>",
+            "운영 시간: 9:30 ~ 19:00<br>(※ 12: 00 ~ 13:00 휴게 시간, 매주 일요일 정기휴무)"
+          ],
+          [
+            "<a href=\"/reallive-2657-13/\">영동황제꽈배기</a>",
+            "운영 시간: 09:30 ~ 익일 03:00"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2657회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2657회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216125-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2657회(12월 2일)에 나온 곳은 어디인가요?",
+      "a": "복싱 체육관 팀치빈킥복싱 광주점(경기도 광주시), 무쏘 고기백화점(경기도 군포시), 아우내큰엄니순대(충청남도 천안시), 준헤어(충청남도 천안시), 아우내엄나무순대(충청남도 천안시), 팥소당(충청남도 천안시), 아우내본가순대(충청남도 천안시), 봉은사(서울특별시 강남구)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2657회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2657회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2657-1",
+      "name": "복싱 체육관 팀치빈킥복싱 광주점",
+      "desc": "12.2 · 생생현장"
+    },
+    {
+      "slug": "reallive-2657-2",
+      "name": "무쏘 고기백화점",
+      "desc": "12.2 · 가격파괴 Why"
+    },
+    {
+      "slug": "reallive-2657-3",
+      "name": "아우내큰엄니순대",
+      "desc": "12.2 · 핫 플레이스 NOW"
+    },
+    {
+      "slug": "reallive-2657-4",
+      "name": "준헤어",
+      "desc": "12.2 · 핫 플레이스 NOW"
+    },
+    {
+      "slug": "reallive-2657-5",
+      "name": "아우내엄나무순대",
+      "desc": "12.2 · 순대철판볶음"
+    },
+    {
+      "slug": "reallive-2657-6",
+      "name": "팥소당",
+      "desc": "12.2 · 핫 플레이스 NOW"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.02 (수)) · KBS 공식 회차 데이터(2657회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-03",
+  "updatedAt": "2026-12-03T06:29:42+09:00"
+}

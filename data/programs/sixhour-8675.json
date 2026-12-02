@@ -1,0 +1,313 @@
+{
+  "slug": "sixhour-8675",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8675회 12월 2일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 2일 8675회 방송 맛집·장소",
+  "shortName": "12.2 6시 내고향 8675회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.02 (수) · 8675회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8675.jpg",
+  "thumb": "/img/sixhour-8675.jpg",
+  "badges": [
+    "8675회 · 12.2",
+    "8곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8675회"
+    ],
+    [
+      "방송일",
+      "2026.12.02 (수)"
+    ],
+    [
+      "소개된 곳",
+      "8곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "4곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.02 (수) KBS 1TV 6시 내고향 8675회에 나온 곳은 <b>8곳</b>입니다. <b>서해랑 제부도해상케이블카</b>, <b>채원이네</b>, <b>궁평항 먹거리 행복장터</b>, <b>송라녹색농촌체험마을 쌀겨효소찜질</b>, <b>힘찬마루</b>, <b>칠보농협옹동제약</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8675회 다시보기",
+      "sub": "KBS 공식 · 12.2 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207167-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11455"
+    }
+  ],
+  "quick": [
+    {
+      "label": "서해랑 제부도해상케이블카",
+      "url": "/sixhour-8675-1/",
+      "kind": "map"
+    },
+    {
+      "label": "채원이네",
+      "url": "/sixhour-8675-2/",
+      "kind": "map"
+    },
+    {
+      "label": "궁평항 먹거리 행복장터",
+      "url": "/sixhour-8675-3/",
+      "kind": "map"
+    },
+    {
+      "label": "송라녹색농촌체험마을 쌀겨효소찜질",
+      "url": "/sixhour-8675-4/",
+      "kind": "map"
+    },
+    {
+      "label": "힘찬마루",
+      "url": "/sixhour-8675-5/",
+      "kind": "map"
+    },
+    {
+      "label": "칠보농협옹동제약",
+      "url": "/sixhour-8675-6/",
+      "kind": "map"
+    },
+    {
+      "label": "백제수산 굴어장",
+      "url": "/sixhour-8675-7/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 2일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8675회 KBS 방송정보에 올라온 곳은 8곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8675-1/\">서해랑 제부도해상케이블카</a>",
+            "해상케이블카",
+            "경기 화성시 만세구 서신면 전곡항로 1-10",
+            "1833-4997"
+          ],
+          [
+            "<a href=\"/sixhour-8675-2/\">채원이네</a>",
+            "해물칼국수",
+            "경기 화성시 만세구 서신면 해안길 421-12",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8675-3/\">궁평항 먹거리 행복장터</a>",
+            "궁평항 먹거리 행복장터",
+            "경기도 화성시 서신면 궁평항로 1069-17 일대",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8675-4/\">송라녹색농촌체험마을 쌀겨효소찜질</a>",
+            "쌀겨효소찜질",
+            "경기 화성시 효행구 매송면 매송북길64번길 152-11",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8675-5/\">힘찬마루</a>",
+            "쌍화차 구매",
+            "전북특별자치도 정읍시 소성면 식품특화로 69",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8675-6/\">칠보농협옹동제약</a>",
+            "숙지황 구매",
+            "전북특별자치도 정읍시 옹동면 칠석1길 8",
+            "063-532-8011"
+          ],
+          [
+            "<a href=\"/sixhour-8675-7/\">백제수산 굴어장</a>",
+            "굴",
+            "경남 거제시 둔덕면 내평1길 49 백제수산",
+            "0507-1383-9665"
+          ],
+          [
+            "쿠키 붕어빵",
+            "고향을 부탁해 오!만정",
+            "—",
+            "010-3653-0504"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8675.jpg",
+          "cap": "6시 내고향 8675회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207167-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8675회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8675회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207167-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11455"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.2 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "별 볼 일 있는 여행 고향투어 - 바닷길 따라 스트레스 타파",
+            "<a href=\"/sixhour-8675-1/\">서해랑 제부도해상케이블카</a>, <a href=\"/sixhour-8675-2/\">채원이네</a>, <a href=\"/sixhour-8675-3/\">궁평항 먹거리 행복장터</a>, <a href=\"/sixhour-8675-4/\">송라녹색농촌체험마을 쌀겨효소찜질</a>"
+          ],
+          [
+            "쌍화차 한 잔에 담긴 정읍의 보물",
+            "<a href=\"/sixhour-8675-5/\">힘찬마루</a>, <a href=\"/sixhour-8675-6/\">칠보농협옹동제약</a>"
+          ],
+          [
+            "수요일엔 수산물 - 바다의 맛이 주렁주렁! 굴",
+            "<a href=\"/sixhour-8675-7/\">백제수산 굴어장</a>"
+          ],
+          [
+            "고향을 부탁해 오!만정 - 따끈따끈 정(情)을 구워요 1부",
+            "쿠키 붕어빵"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.2 6시 내고향 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8675-4/\">송라녹색농촌체험마을 쌀겨효소찜질</a>",
+            "해안길 문의: (평일) 콜센터 1577-4200 / (주말·공휴일) 상황실 031-5189-6429, 09:00~18:00"
+          ],
+          [
+            "<a href=\"/sixhour-8675-5/\">힘찬마루</a>",
+            "온라인 판매처: https://smartstore.naver.com/himchanmaru"
+          ],
+          [
+            "<a href=\"/sixhour-8675-6/\">칠보농협옹동제약</a>",
+            "공식 홈페이지: https://chilbo.nonghyup.com/chilbo/48080/subview.do"
+          ],
+          [
+            "<a href=\"/sixhour-8675-7/\">백제수산 굴어장</a>",
+            "온라인 판매처: https://smartstore.naver.com/gulojang"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8675회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8675회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207167-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8675회(12월 2일)에 나온 곳은 어디인가요?",
+      "a": "서해랑 제부도해상케이블카(경기 화성시), 채원이네(경기 화성시), 궁평항 먹거리 행복장터(경기도 화성시), 송라녹색농촌체험마을 쌀겨효소찜질(경기 화성시), 힘찬마루(전북특별자치도 정읍시), 칠보농협옹동제약(전북특별자치도 정읍시), 백제수산 굴어장(경남 거제시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8675회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8675회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8675-1",
+      "name": "서해랑 제부도해상케이블카",
+      "desc": "12.2 · 해상케이블카"
+    },
+    {
+      "slug": "sixhour-8675-2",
+      "name": "채원이네",
+      "desc": "12.2 · 해물칼국수"
+    },
+    {
+      "slug": "sixhour-8675-3",
+      "name": "궁평항 먹거리 행복장터",
+      "desc": "12.2 · 궁평항 먹거리 행복장터"
+    },
+    {
+      "slug": "sixhour-8675-4",
+      "name": "송라녹색농촌체험마을 쌀겨효소찜질",
+      "desc": "12.2 · 쌀겨효소찜질"
+    },
+    {
+      "slug": "sixhour-8675-5",
+      "name": "힘찬마루",
+      "desc": "12.2 · 쌍화차 구매"
+    },
+    {
+      "slug": "sixhour-8675-6",
+      "name": "칠보농협옹동제약",
+      "desc": "12.2 · 숙지황 구매"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.02 (수)) · KBS 공식 회차 데이터(8675회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-03",
+  "updatedAt": "2026-12-03T06:29:42+09:00"
+}
