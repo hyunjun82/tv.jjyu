@@ -1,0 +1,280 @@
+{
+  "slug": "sixhour-8676-2",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 쌈앤장팜 논산 상추 위치 전화번호 12월 3일",
+  "name": "쌈앤장팜",
+  "shortName": "쌈앤장팜",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.03 (목) 방송 · 식재료 원정대",
+  "status": "방송 장소",
+  "backdrop": "/img/sixhour-8676.jpg",
+  "thumb": "/img/sixhour-8676.jpg",
+  "badges": [
+    "8676회 · 12.3",
+    "식재료 원정대",
+    "충남 논산시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "쌈앤장팜"
+    ],
+    [
+      "방송 메뉴",
+      "상추"
+    ],
+    [
+      "지역",
+      "충남 논산시"
+    ],
+    [
+      "주소",
+      "충남 논산시 성동면 산업단지로1길 85-22 원북리390-4"
+    ],
+    [
+      "전화",
+      "010-6280-7404"
+    ],
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8676회 (2026.12.03 (목))"
+    ],
+    [
+      "코너",
+      "식재료 원정대"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>쌈앤장팜</b>은 2026.12.03 (목) KBS 1TV 6시 내고향 8676회 「식재료 원정대」(논산의 색다른 맛) 편에 나온 곳입니다. 방송 메뉴는 「상추」입니다. 주소는 <b>충남 논산시 성동면 산업단지로1길 85-22 원북리390-4</b>, 전화는 <b>010-6280-7404</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8676회 다시보기",
+      "sub": "KBS 공식 · 12.3 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207308-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%8C%88%EC%95%A4%EC%9E%A5%ED%8C%9C%20%EC%B6%A9%EB%82%A8%20%EB%85%BC%EC%82%B0%EC%8B%9C"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "010-6280-7404",
+      "url": "tel:01062807404"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11456",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%8C%88%EC%95%A4%EC%9E%A5%ED%8C%9C%20%EC%B6%A9%EB%82%A8%20%EB%85%BC%EC%82%B0%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "6시 내고향 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "쌈앤장팜 6시 내고향 어느 코너에 나왔나요?",
+      "lead": "2026.12.03 (목) KBS 1TV 6시 내고향 8676회 「식재료 원정대」(논산의 색다른 맛) 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「상추」입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.03 (목)"
+          ],
+          [
+            "회차",
+            "8676회"
+          ],
+          [
+            "코너",
+            "식재료 원정대"
+          ],
+          [
+            "코너 제목",
+            "논산의 색다른 맛"
+          ],
+          [
+            "방송 메뉴",
+            "상추"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8676.jpg",
+          "cap": "6시 내고향 8676회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207308-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8676회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8676회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207308-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11456"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "쌈앤장팜 위치·주소·전화번호는?",
+      "lead": "주소는 충남 논산시 성동면 산업단지로1길 85-22 원북리390-4입니다. 전화는 010-6280-7404입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "쌈앤장팜"
+          ],
+          [
+            "주소",
+            "충남 논산시 성동면 산업단지로1길 85-22 원북리390-4"
+          ],
+          [
+            "지역",
+            "충남 논산시"
+          ],
+          [
+            "전화",
+            "010-6280-7404"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%8C%88%EC%95%A4%EC%9E%A5%ED%8C%9C%20%EC%B6%A9%EB%82%A8%20%EB%85%BC%EC%82%B0%EC%8B%9C"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "010-6280-7404",
+          "url": "tel:01062807404"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.3 방송 전체",
+      "heading": "12.3 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8676회 KBS 방송정보에 올라온 곳은 모두 5곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "구상나무 문의 유회수 이장 연락처",
+            "세계가 사랑한 크리스마스트리, 구상나무",
+            "—"
+          ],
+          [
+            "공개 된 연락처가 없습니다",
+            "팔도 배달맨",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8676-1/\">수림원농업회사법인</a>",
+            "딸기 고추장",
+            "충청남도 논산시 부적면 부적로 157번길 1-36"
+          ],
+          [
+            "<a href=\"/sixhour-8676-2/\">쌈앤장팜</a>",
+            "상추",
+            "충남 논산시 성동면 산업단지로1길 85-22 원북리390-4"
+          ],
+          [
+            "국지농원",
+            "농산물",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.3 6시 내고향 총정리",
+          "url": "/sixhour-8676/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "쌈앤장팜 위치는 어디인가요?",
+      "a": "충남 논산시 성동면 산업단지로1길 85-22 원북리390-4입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "쌈앤장팜 전화번호는 몇 번인가요?",
+      "a": "010-6280-7404입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "쌈앤장팜 6시 내고향에 나온 메뉴는 무엇인가요?",
+      "a": "상추입니다."
+    },
+    {
+      "q": "쌈앤장팜 방송 날짜와 코너는?",
+      "a": "KBS 1TV 6시 내고향 8676회 (2026.12.03 (목)) 「식재료 원정대」 코너에 나왔습니다."
+    },
+    {
+      "q": "6시 내고향 8676회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8676회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8676-1",
+      "name": "수림원농업회사법인",
+      "desc": "12.3 · 딸기 고추장"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.03 (목) 6시 내고향 취재 연락처) · KBS 공식 회차 데이터(8676회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-03",
+  "updatedAt": "2026-12-03T21:33:13+09:00"
+}

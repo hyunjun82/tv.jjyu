@@ -1,0 +1,291 @@
+{
+  "slug": "reallive-2658",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2658회 12월 3일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 3일 2658회 방송 맛집·장소",
+  "shortName": "12.3 생생정보 2658회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.03 (목) · 2658회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2658.jpg",
+  "thumb": "/img/reallive-2658.jpg",
+  "badges": [
+    "2658회 · 12.3",
+    "7곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2658회"
+    ],
+    [
+      "방송일",
+      "2026.12.03 (목)"
+    ],
+    [
+      "소개된 곳",
+      "7곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "1곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.03 (목) KBS 2TV 생생정보 2658회에 나온 곳은 <b>7곳</b>입니다. <b>SK주니어나이츠 노원별내점</b>, <b>을왕리양자강 영종도본점</b>, <b>먹방수산</b>, <b>학성리공룡발자국화석산지</b>, <b>대천해수욕장 스카이바이크</b>, <b>대천항수산시장</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2658회 다시보기",
+      "sub": "KBS 공식 · 12.3 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216126-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11456"
+    }
+  ],
+  "quick": [
+    {
+      "label": "SK주니어나이츠 노원별내점",
+      "url": "/reallive-2658-1/",
+      "kind": "map"
+    },
+    {
+      "label": "을왕리양자강 영종도본점",
+      "url": "/reallive-2658-2/",
+      "kind": "map"
+    },
+    {
+      "label": "먹방수산",
+      "url": "/reallive-2658-3/",
+      "kind": "map"
+    },
+    {
+      "label": "학성리공룡발자국화석산지",
+      "url": "/reallive-2658-4/",
+      "kind": "map"
+    },
+    {
+      "label": "대천해수욕장 스카이바이크",
+      "url": "/reallive-2658-5/",
+      "kind": "map"
+    },
+    {
+      "label": "대천항수산시장",
+      "url": "/reallive-2658-6/",
+      "kind": "map"
+    },
+    {
+      "label": "소록도 선셋전망대",
+      "url": "/reallive-2658-7/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 3일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2658회 KBS 방송정보에 올라온 곳은 7곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2658-1/\">SK주니어나이츠 노원별내점</a>",
+            "엄청난 친구들의 아찔한 재능",
+            "경기도 남양주시 별내면 청학로54번길 20 레포츠센터",
+            "1566-4686"
+          ],
+          [
+            "<a href=\"/reallive-2658-2/\">을왕리양자강 영종도본점</a>",
+            "결정적 한 수",
+            "인천광역시 영종구 용유서로 494 을왕리양자강 영종도본점",
+            "0507-1484-2667"
+          ],
+          [
+            "<a href=\"/reallive-2658-3/\">먹방수산</a>",
+            "교통카드면 충분해",
+            "충청남도 보령시 천북면 홍보로 1053-15",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2658-4/\">학성리공룡발자국화석산지</a>",
+            "교통카드면 충분해",
+            "충청남도 보령시 천북면 학성리 산45",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2658-5/\">대천해수욕장 스카이바이크</a>",
+            "교통카드면 충분해",
+            "충청남도 보령시 해수욕장10길 75 스카이바이크",
+            "0507-1388-1460"
+          ],
+          [
+            "<a href=\"/reallive-2658-6/\">대천항수산시장</a>",
+            "교통카드면 충분해",
+            "충청남도 보령시 대천항로 334",
+            "0507-1427-1241"
+          ],
+          [
+            "<a href=\"/reallive-2658-7/\">소록도 선셋전망대</a>",
+            "교통카드면 충분해",
+            "충청남도 보령시 오천면",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2658.jpg",
+          "cap": "2TV 생생정보 2658회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216126-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2658회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2658회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216126-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11456"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.3 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "엄청난 친구들의 아찔한 재능 - 작지만 강한 코트 위 승부사",
+            "<a href=\"/reallive-2658-1/\">SK주니어나이츠 노원별내점</a>"
+          ],
+          [
+            "결정적 한 수 - 이색 재료로 만든 조개불갈비짬뽕 & 유린기",
+            "<a href=\"/reallive-2658-2/\">을왕리양자강 영종도본점</a>"
+          ],
+          [
+            "교통카드면 충분해 - 시내버스 타고 떠나는 보령 바다 여행",
+            "<a href=\"/reallive-2658-3/\">먹방수산</a>, <a href=\"/reallive-2658-4/\">학성리공룡발자국화석산지</a>, <a href=\"/reallive-2658-5/\">대천해수욕장 스카이바이크</a>, <a href=\"/reallive-2658-6/\">대천항수산시장</a>, <a href=\"/reallive-2658-7/\">소록도 선셋전망대</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.3 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2658-6/\">대천항수산시장</a>",
+            "청파호가든: 010-3284-4800 (인터넷 검색)"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2658회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2658회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026216126-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2658회(12월 3일)에 나온 곳은 어디인가요?",
+      "a": "SK주니어나이츠 노원별내점(경기도 남양주시), 을왕리양자강 영종도본점(인천광역시 영종구), 먹방수산(충청남도 보령시), 학성리공룡발자국화석산지(충청남도 보령시), 대천해수욕장 스카이바이크(충청남도 보령시), 대천항수산시장(충청남도 보령시), 소록도 선셋전망대(충청남도 보령시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2658회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2658회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2658-1",
+      "name": "SK주니어나이츠 노원별내점",
+      "desc": "12.3 · 엄청난 친구들의 아찔한 재능"
+    },
+    {
+      "slug": "reallive-2658-2",
+      "name": "을왕리양자강 영종도본점",
+      "desc": "12.3 · 결정적 한 수"
+    },
+    {
+      "slug": "reallive-2658-3",
+      "name": "먹방수산",
+      "desc": "12.3 · 교통카드면 충분해"
+    },
+    {
+      "slug": "reallive-2658-4",
+      "name": "학성리공룡발자국화석산지",
+      "desc": "12.3 · 교통카드면 충분해"
+    },
+    {
+      "slug": "reallive-2658-5",
+      "name": "대천해수욕장 스카이바이크",
+      "desc": "12.3 · 교통카드면 충분해"
+    },
+    {
+      "slug": "reallive-2658-6",
+      "name": "대천항수산시장",
+      "desc": "12.3 · 교통카드면 충분해"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.03 (목)) · KBS 공식 회차 데이터(2658회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-03",
+  "updatedAt": "2026-12-03T21:33:13+09:00"
+}
