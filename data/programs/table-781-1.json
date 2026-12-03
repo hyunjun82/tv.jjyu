@@ -1,0 +1,269 @@
+{
+  "slug": "table-781-1",
+  "type": "place",
+  "category": "맛집",
+  "series": "한국인의 밥상",
+  "seriesSlug": "table",
+  "program": "table",
+  "title": "한국인의 밥상 외암마을 보존회 외암민속길 위치 전화번호 12월 3일",
+  "name": "외암마을 보존회",
+  "shortName": "외암마을 보존회",
+  "subtitle": "",
+  "channel": "KBS 1TV 한국인의 밥상",
+  "airtime": "2026.12.03 (목) 방송 · 충청남도 아산시 송악면",
+  "status": "방송 장소",
+  "backdrop": "/img/table-781.jpg",
+  "thumb": "/img/table-781.jpg",
+  "badges": [
+    "781회 · 12.3",
+    "충청남도 아산시 송악면",
+    "충남 외암민속길"
+  ],
+  "facts": [
+    [
+      "상호",
+      "외암마을 보존회"
+    ],
+    [
+      "지역",
+      "충남 외암민속길"
+    ],
+    [
+      "주소",
+      "충남 외암민속길 7"
+    ],
+    [
+      "전화",
+      "010-3765-8290"
+    ],
+    [
+      "방송",
+      "KBS 1TV 한국인의 밥상 781회 (2026.12.03 (목))"
+    ],
+    [
+      "코너",
+      "충청남도 아산시 송악면"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>외암마을 보존회</b>는 2026.12.03 (목) KBS 1TV 한국인의 밥상 781회 「충청남도 아산시 송악면」 편에 나온 곳입니다. 주소는 <b>충남 외암민속길 7</b>, 전화는 <b>010-3765-8290</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "781회 다시보기",
+      "sub": "KBS 공식 · 12.3 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026207778-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%99%B8%EC%95%94%EB%A7%88%EC%9D%84%20%EB%B3%B4%EC%A1%B4%ED%9A%8C%20%EC%B6%A9%EB%82%A8%20%EC%99%B8%EC%95%94%EB%AF%BC%EC%86%8D%EA%B8%B8"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "010-3765-8290",
+      "url": "tel:01037658290"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11456",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%99%B8%EC%95%94%EB%A7%88%EC%9D%84%20%EB%B3%B4%EC%A1%B4%ED%9A%8C%20%EC%B6%A9%EB%82%A8%20%EC%99%B8%EC%95%94%EB%AF%BC%EC%86%8D%EA%B8%B8",
+      "kind": "map"
+    },
+    {
+      "label": "한국인의 밥상 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/table",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "외암마을 보존회 한국인의 밥상 어느 코너에 나왔나요?",
+      "lead": "2026.12.03 (목) KBS 1TV 한국인의 밥상 781회 「충청남도 아산시 송악면」 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.03 (목)"
+          ],
+          [
+            "회차",
+            "781회"
+          ],
+          [
+            "코너",
+            "충청남도 아산시 송악면"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/table-781.jpg",
+          "cap": "한국인의 밥상 781회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026207778-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04",
+          "kind": "kbs",
+          "label": "781회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "781회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026207778-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11456"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "외암마을 보존회 위치·주소·전화번호는?",
+      "lead": "주소는 충남 외암민속길 7입니다. 전화는 010-3765-8290입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "외암마을 보존회"
+          ],
+          [
+            "주소",
+            "충남 외암민속길 7"
+          ],
+          [
+            "지역",
+            "충남 외암민속길"
+          ],
+          [
+            "전화",
+            "010-3765-8290"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%99%B8%EC%95%94%EB%A7%88%EC%9D%84%20%EB%B3%B4%EC%A1%B4%ED%9A%8C%20%EC%B6%A9%EB%82%A8%20%EC%99%B8%EC%95%94%EB%AF%BC%EC%86%8D%EA%B8%B8"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "010-3765-8290",
+          "url": "tel:01037658290"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.3 방송 전체",
+      "heading": "12.3 한국인의 밥상에 나온 곳은 어디인가요?",
+      "lead": "781회 KBS 방송정보에 올라온 곳은 모두 4곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/table-781-1/\">외암마을 보존회</a>",
+            "충청남도 아산시 송악면",
+            "충남 외암민속길 7"
+          ],
+          [
+            "<a href=\"/table-781-2/\">추사 김정희 선생 고택</a>",
+            "충청남도 예산군 신암면",
+            "충남 예산군 신암면 용궁리 799-2"
+          ],
+          [
+            "<a href=\"/table-781-3/\">명재고택</a>",
+            "충청남도 논산시 노성면",
+            "충남 논산시 노성면 교촌리 306"
+          ],
+          [
+            "<a href=\"/table-781-4/\">청암 이하복 고택</a>",
+            "청암문화재단",
+            "충남 서천군 기산면 신막로57번길 32-2"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.3 한국인의 밥상 총정리",
+          "url": "/table-781/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "외암마을 보존회 위치는 어디인가요?",
+      "a": "충남 외암민속길 7입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "외암마을 보존회 전화번호는 몇 번인가요?",
+      "a": "010-3765-8290입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "외암마을 보존회 방송 날짜와 코너는?",
+      "a": "KBS 1TV 한국인의 밥상 781회 (2026.12.03 (목)) 「충청남도 아산시 송악면」 코너에 나왔습니다."
+    },
+    {
+      "q": "한국인의 밥상 781회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「781회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "table-781-2",
+      "name": "추사 김정희 선생 고택",
+      "desc": "12.3 · 충청남도 예산군 신암면"
+    },
+    {
+      "slug": "table-781-3",
+      "name": "명재고택",
+      "desc": "12.3 · 충청남도 논산시 노성면"
+    },
+    {
+      "slug": "table-781-4",
+      "name": "청암 이하복 고택",
+      "desc": "12.3 · 청암문화재단"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.03 (목) 한국인의 밥상 취재 연락처) · KBS 공식 회차 데이터(781회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-03",
+  "updatedAt": "2026-12-03T22:03:44+09:00"
+}
