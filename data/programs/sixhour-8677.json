@@ -1,0 +1,189 @@
+{
+  "slug": "sixhour-8677",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8677회 12월 4일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 4일 8677회 방송 맛집·장소",
+  "shortName": "12.4 6시 내고향 8677회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.04 (금) · 8677회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8677.jpg",
+  "thumb": "/img/sixhour-8677.jpg",
+  "badges": [
+    "8677회 · 12.4",
+    "2곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8677회"
+    ],
+    [
+      "방송일",
+      "2026.12.04 (금)"
+    ],
+    [
+      "소개된 곳",
+      "2곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.04 (금) KBS 1TV 6시 내고향 8677회에 나온 곳은 <b>2곳</b>입니다. <b>영은이네 바나나</b>, <b>원조뚝배기식당</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8677회 다시보기",
+      "sub": "KBS 공식 · 12.4 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207309-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11457"
+    }
+  ],
+  "quick": [
+    {
+      "label": "영은이네 바나나",
+      "url": "/sixhour-8677-1/",
+      "kind": "map"
+    },
+    {
+      "label": "원조뚝배기식당",
+      "url": "/sixhour-8677-2/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 4일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8677회 KBS 방송정보에 올라온 곳은 2곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8677-1/\">영은이네 바나나</a>",
+            "바나나",
+            "전남광주통합특별시 신안군 도초면 도초월포길 181",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8677-2/\">원조뚝배기식당</a>",
+            "식당",
+            "충청남도 태안군 태안읍 시장5길 18-5",
+            "041-674-0098"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8677.jpg",
+          "cap": "6시 내고향 8677회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207309-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8677회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8677회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207309-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11457"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.4 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "도초도의 바나나 브라더스",
+            "<a href=\"/sixhour-8677-1/\">영은이네 바나나</a>"
+          ],
+          [
+            "미리 맛본 식당 미식당-맛있는 ‘게’ 다 모인 태안",
+            "<a href=\"/sixhour-8677-2/\">원조뚝배기식당</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8677회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8677회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026207309-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8677회(12월 4일)에 나온 곳은 어디인가요?",
+      "a": "영은이네 바나나(전남광주통합특별시 신안군), 원조뚝배기식당(충청남도 태안군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8677회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8677회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8677-1",
+      "name": "영은이네 바나나",
+      "desc": "12.4 · 바나나"
+    },
+    {
+      "slug": "sixhour-8677-2",
+      "name": "원조뚝배기식당",
+      "desc": "12.4 · 식당"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.04 (금)) · KBS 공식 회차 데이터(8677회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-04",
+  "updatedAt": "2026-12-04T22:46:50+09:00"
+}
