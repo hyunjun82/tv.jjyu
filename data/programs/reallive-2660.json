@@ -1,0 +1,285 @@
+{
+  "slug": "reallive-2660",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2660회 12월 7일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 7일 2660회 방송 맛집·장소",
+  "shortName": "12.7 생생정보 2660회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.07 (월) · 2660회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2660.jpg",
+  "thumb": "/img/reallive-2660.jpg",
+  "badges": [
+    "2660회 · 12.7",
+    "9곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2660회"
+    ],
+    [
+      "방송일",
+      "2026.12.07 (월)"
+    ],
+    [
+      "소개된 곳",
+      "9곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.07 (월) KBS 2TV 생생정보 2660회에 나온 곳은 <b>9곳</b>입니다. <b>곰선생동태씨</b>, <b>하당일번지</b>, <b>크리스마스트리 설치 아르바이트 보타니크 플라워</b>, <b>성남아트센터</b>, <b>모란시장 백년기름특화거리</b>, <b>대성기름집</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2660회 다시보기",
+      "sub": "KBS 공식 · 12.7 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026218467-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11459"
+    }
+  ],
+  "quick": [
+    {
+      "label": "곰선생동태씨",
+      "url": "/reallive-2660-1/",
+      "kind": "map"
+    },
+    {
+      "label": "하당일번지",
+      "url": "/reallive-2660-2/",
+      "kind": "map"
+    },
+    {
+      "label": "크리스마스트리 설치 아르바이트 보타니크 플라워",
+      "url": "/reallive-2660-3/",
+      "kind": "map"
+    },
+    {
+      "label": "성남아트센터",
+      "url": "/reallive-2660-4/",
+      "kind": "map"
+    },
+    {
+      "label": "모란시장 백년기름특화거리",
+      "url": "/reallive-2660-5/",
+      "kind": "map"
+    },
+    {
+      "label": "대성기름집",
+      "url": "/reallive-2660-6/",
+      "kind": "map"
+    },
+    {
+      "label": "수현이네국수집",
+      "url": "/reallive-2660-7/",
+      "kind": "map"
+    },
+    {
+      "label": "한옥카페",
+      "url": "/reallive-2660-8/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 7일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2660회 KBS 방송정보에 올라온 곳은 9곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2660-1/\">곰선생동태씨</a>",
+            "맛집 맞수다",
+            "충청남도 공주시 무령로 466-3",
+            "0507-1304-0998"
+          ],
+          [
+            "<a href=\"/reallive-2660-2/\">하당일번지</a>",
+            "맛집 맞수다",
+            "전남광주통합특별시 목포시 하당로30번길 8 하당일번지",
+            "0507-1444-6335"
+          ],
+          [
+            "<a href=\"/reallive-2660-3/\">크리스마스트리 설치 아르바이트 보타니크 플라워</a>",
+            "설치업체",
+            "서울특별시 강남구 논현동 99-21",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2660-4/\">성남아트센터</a>",
+            "설치 장소",
+            "경기도 성남시 분당구 성남대로 808",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2660-5/\">모란시장 백년기름특화거리</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 성남시 중원구 성남동 모란전통기름시장",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2660-6/\">대성기름집</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 성남시 중원구 성남동 4222",
+            "031-754-2883"
+          ],
+          [
+            "<a href=\"/reallive-2660-7/\">수현이네국수집</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 성남시 중원구 성남동 4214",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2660-8/\">한옥카페</a>",
+            "새소리물소리",
+            "경기도 성남시 수정구 오야동 278",
+            "0507-1340-7541"
+          ],
+          [
+            "<a href=\"/reallive-2660-9/\">정원낚시</a>",
+            "나나랜드",
+            "충청남도 태안군 남면 안면대로 1708",
+            "041-674-0671"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2660.jpg",
+          "cap": "2TV 생생정보 2660회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026218467-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2660회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2660회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026218467-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11459"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.7 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "맛집 맞수다 - 겨울 밥상 위 뜨거운 승부! 동태탕 vs 병어조림",
+            "<a href=\"/reallive-2660-1/\">곰선생동태씨</a>, <a href=\"/reallive-2660-2/\">하당일번지</a>"
+          ],
+          [
+            "해피 벌(고)쓰(고)데이 - 前배구 선수 김요한의 경기도 성남시",
+            "<a href=\"/reallive-2660-3/\">크리스마스트리 설치 아르바이트 보타니크 플라워</a>, <a href=\"/reallive-2660-4/\">성남아트센터</a>, <a href=\"/reallive-2660-5/\">모란시장 백년기름특화거리</a>, <a href=\"/reallive-2660-6/\">대성기름집</a>, <a href=\"/reallive-2660-7/\">수현이네국수집</a>, <a href=\"/reallive-2660-8/\">한옥카페</a>"
+          ],
+          [
+            "나나랜드 - 바다 위에서 행복을 낚는 부부",
+            "<a href=\"/reallive-2660-9/\">정원낚시</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2660회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2660회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026218467-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2660회(12월 7일)에 나온 곳은 어디인가요?",
+      "a": "곰선생동태씨(충청남도 공주시), 하당일번지(전남광주통합특별시 목포시), 크리스마스트리 설치 아르바이트 보타니크 플라워(서울특별시 강남구), 성남아트센터(경기도 성남시), 모란시장 백년기름특화거리(경기도 성남시), 대성기름집(경기도 성남시), 수현이네국수집(경기도 성남시), 한옥카페(경기도 성남시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2660회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2660회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2660-1",
+      "name": "곰선생동태씨",
+      "desc": "12.7 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2660-2",
+      "name": "하당일번지",
+      "desc": "12.7 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2660-3",
+      "name": "크리스마스트리 설치 아르바이트 보타니크 플라워",
+      "desc": "12.7 · 설치업체"
+    },
+    {
+      "slug": "reallive-2660-4",
+      "name": "성남아트센터",
+      "desc": "12.7 · 설치 장소"
+    },
+    {
+      "slug": "reallive-2660-5",
+      "name": "모란시장 백년기름특화거리",
+      "desc": "12.7 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2660-6",
+      "name": "대성기름집",
+      "desc": "12.7 · 해피 벌(고)쓰(고)데이"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.07 (월)) · KBS 공식 회차 데이터(2660회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-08",
+  "updatedAt": "2026-12-08T08:47:03+09:00"
+}

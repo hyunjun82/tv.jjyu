@@ -1,0 +1,271 @@
+{
+  "slug": "sixhour-8678-2",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 팜데이 제천 황금향 위치 전화번호 12월 7일",
+  "name": "팜데이",
+  "shortName": "팜데이",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.07 (월) 방송 · 도시상륙 직거래장터",
+  "status": "방송 장소",
+  "backdrop": "/img/sixhour-8678.jpg",
+  "thumb": "/img/sixhour-8678.jpg",
+  "badges": [
+    "8678회 · 12.7",
+    "도시상륙 직거래장터",
+    "충청북도 제천시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "팜데이"
+    ],
+    [
+      "방송 메뉴",
+      "황금향"
+    ],
+    [
+      "지역",
+      "충청북도 제천시"
+    ],
+    [
+      "주소",
+      "충청북도 제천시 탑안로 291-10"
+    ],
+    [
+      "전화",
+      "0507-1484-9770 / 010-3784-9770"
+    ],
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8678회 (2026.12.07 (월))"
+    ],
+    [
+      "코너",
+      "도시상륙 직거래장터"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>팜데이</b>는 2026.12.07 (월) KBS 1TV 6시 내고향 8678회 「도시상륙 직거래장터」 편에 나온 곳입니다. 방송 메뉴는 「황금향」입니다. 주소는 <b>충청북도 제천시 탑안로 291-10</b>, 전화는 <b>0507-1484-9770 / 010-3784-9770</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8678회 다시보기",
+      "sub": "KBS 공식 · 12.7 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211633-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%ED%8C%9C%EB%8D%B0%EC%9D%B4%20%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%A0%9C%EC%B2%9C%EC%8B%9C"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "0507-1484-9770 / 010-3784-9770",
+      "url": "tel:05071484977001037849770"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11459",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%ED%8C%9C%EB%8D%B0%EC%9D%B4%20%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%A0%9C%EC%B2%9C%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "6시 내고향 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "팜데이 6시 내고향 어느 코너에 나왔나요?",
+      "lead": "2026.12.07 (월) KBS 1TV 6시 내고향 8678회 「도시상륙 직거래장터」 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「황금향」입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.07 (월)"
+          ],
+          [
+            "회차",
+            "8678회"
+          ],
+          [
+            "코너",
+            "도시상륙 직거래장터"
+          ],
+          [
+            "방송 메뉴",
+            "황금향"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8678.jpg",
+          "cap": "6시 내고향 8678회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211633-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8678회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8678회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211633-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11459"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "팜데이 위치·주소·전화번호는?",
+      "lead": "주소는 충청북도 제천시 탑안로 291-10입니다. 전화는 0507-1484-9770 / 010-3784-9770입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "팜데이"
+          ],
+          [
+            "주소",
+            "충청북도 제천시 탑안로 291-10"
+          ],
+          [
+            "지역",
+            "충청북도 제천시"
+          ],
+          [
+            "전화",
+            "0507-1484-9770 / 010-3784-9770"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%ED%8C%9C%EB%8D%B0%EC%9D%B4%20%EC%B6%A9%EC%B2%AD%EB%B6%81%EB%8F%84%20%EC%A0%9C%EC%B2%9C%EC%8B%9C"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "0507-1484-9770 / 010-3784-9770",
+          "url": "tel:05071484977001037849770"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.7 방송 전체",
+      "heading": "12.7 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8678회 KBS 방송정보에 올라온 곳은 모두 3곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8678-1/\">동산약초</a>",
+            "황기",
+            "충청북도 제천시 내토로 450 (화산동 207-3번지)"
+          ],
+          [
+            "<a href=\"/sixhour-8678-2/\">팜데이</a>",
+            "황금향",
+            "충청북도 제천시 탑안로 291-10"
+          ],
+          [
+            "<a href=\"/sixhour-8678-3/\">탐다른 농장</a>",
+            "오이",
+            "충청북도 제천시 덕산면 선고리 1301"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.7 6시 내고향 총정리",
+          "url": "/sixhour-8678/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "팜데이 위치는 어디인가요?",
+      "a": "충청북도 제천시 탑안로 291-10입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "팜데이 전화번호는 몇 번인가요?",
+      "a": "0507-1484-9770 / 010-3784-9770입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "팜데이 6시 내고향에 나온 메뉴는 무엇인가요?",
+      "a": "황금향입니다."
+    },
+    {
+      "q": "팜데이 방송 날짜와 코너는?",
+      "a": "KBS 1TV 6시 내고향 8678회 (2026.12.07 (월)) 「도시상륙 직거래장터」 코너에 나왔습니다."
+    },
+    {
+      "q": "6시 내고향 8678회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8678회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8678-1",
+      "name": "동산약초",
+      "desc": "12.7 · 황기"
+    },
+    {
+      "slug": "sixhour-8678-3",
+      "name": "탐다른 농장",
+      "desc": "12.7 · 오이"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.07 (월) 6시 내고향 취재 연락처) · KBS 공식 회차 데이터(8678회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-08",
+  "updatedAt": "2026-12-08T08:47:03+09:00"
+}

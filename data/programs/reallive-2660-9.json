@@ -1,0 +1,313 @@
+{
+  "slug": "reallive-2660-9",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 정원낚시 태안 위치 전화번호 12월 7일",
+  "name": "정원낚시",
+  "shortName": "정원낚시",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.07 (월) 방송 · 나나랜드",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2660.jpg",
+  "thumb": "/img/reallive-2660.jpg",
+  "badges": [
+    "2660회 · 12.7",
+    "나나랜드",
+    "충청남도 태안군"
+  ],
+  "facts": [
+    [
+      "상호",
+      "정원낚시"
+    ],
+    [
+      "지역",
+      "충청남도 태안군"
+    ],
+    [
+      "주소",
+      "충청남도 태안군 남면 안면대로 1708"
+    ],
+    [
+      "전화",
+      "041-674-0671"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2660회 (2026.12.07 (월))"
+    ],
+    [
+      "코너",
+      "나나랜드"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>정원낚시</b>는 2026.12.07 (월) KBS 2TV 생생정보 2660회 「나나랜드」(바다 위에서 행복을 낚는 부부) 편에 나온 곳입니다. 주소는 <b>충청남도 태안군 남면 안면대로 1708</b>, 전화는 <b>041-674-0671</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2660회 다시보기",
+      "sub": "KBS 공식 · 12.7 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026218467-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%A0%95%EC%9B%90%EB%82%9A%EC%8B%9C%20%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%ED%83%9C%EC%95%88%EA%B5%B0"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "041-674-0671",
+      "url": "tel:0416740671"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11459",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%A0%95%EC%9B%90%EB%82%9A%EC%8B%9C%20%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%ED%83%9C%EC%95%88%EA%B5%B0",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "정원낚시 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.07 (월) KBS 2TV 생생정보 2660회 「나나랜드」(바다 위에서 행복을 낚는 부부) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.07 (월)"
+          ],
+          [
+            "회차",
+            "2660회"
+          ],
+          [
+            "코너",
+            "나나랜드"
+          ],
+          [
+            "코너 제목",
+            "바다 위에서 행복을 낚는 부부"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2660.jpg",
+          "cap": "2TV 생생정보 2660회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026218467-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2660회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2660회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026218467-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11459"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "정원낚시 위치·주소·전화번호는?",
+      "lead": "주소는 충청남도 태안군 남면 안면대로 1708입니다. 전화는 041-674-0671입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "정원낚시"
+          ],
+          [
+            "주소",
+            "충청남도 태안군 남면 안면대로 1708"
+          ],
+          [
+            "지역",
+            "충청남도 태안군"
+          ],
+          [
+            "전화",
+            "041-674-0671"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%A0%95%EC%9B%90%EB%82%9A%EC%8B%9C%20%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%ED%83%9C%EC%95%88%EA%B5%B0"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "041-674-0671",
+          "url": "tel:0416740671"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.7 방송 전체",
+      "heading": "12.7 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2660회 KBS 방송정보에 올라온 곳은 모두 9곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2660-1/\">곰선생동태씨</a>",
+            "맛집 맞수다",
+            "충청남도 공주시 무령로 466-3"
+          ],
+          [
+            "<a href=\"/reallive-2660-2/\">하당일번지</a>",
+            "맛집 맞수다",
+            "전남광주통합특별시 목포시 하당로30번길 8 하당일번지"
+          ],
+          [
+            "<a href=\"/reallive-2660-3/\">크리스마스트리 설치 아르바이트 보타니크 플라워</a>",
+            "설치업체",
+            "서울특별시 강남구 논현동 99-21"
+          ],
+          [
+            "<a href=\"/reallive-2660-4/\">성남아트센터</a>",
+            "설치 장소",
+            "경기도 성남시 분당구 성남대로 808"
+          ],
+          [
+            "<a href=\"/reallive-2660-5/\">모란시장 백년기름특화거리</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 성남시 중원구 성남동 모란전통기름시장"
+          ],
+          [
+            "<a href=\"/reallive-2660-6/\">대성기름집</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 성남시 중원구 성남동 4222"
+          ],
+          [
+            "<a href=\"/reallive-2660-7/\">수현이네국수집</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 성남시 중원구 성남동 4214"
+          ],
+          [
+            "<a href=\"/reallive-2660-8/\">한옥카페</a>",
+            "새소리물소리",
+            "경기도 성남시 수정구 오야동 278"
+          ],
+          [
+            "<a href=\"/reallive-2660-9/\">정원낚시</a>",
+            "나나랜드",
+            "충청남도 태안군 남면 안면대로 1708"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.7 생생정보 총정리",
+          "url": "/reallive-2660/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "정원낚시 위치는 어디인가요?",
+      "a": "충청남도 태안군 남면 안면대로 1708입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "정원낚시 전화번호는 몇 번인가요?",
+      "a": "041-674-0671입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "정원낚시 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2660회 (2026.12.07 (월)) 「나나랜드」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2660회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2660회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2660-1",
+      "name": "곰선생동태씨",
+      "desc": "12.7 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2660-2",
+      "name": "하당일번지",
+      "desc": "12.7 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2660-3",
+      "name": "크리스마스트리 설치 아르바이트 보타니크 플라워",
+      "desc": "12.7 · 설치업체"
+    },
+    {
+      "slug": "reallive-2660-4",
+      "name": "성남아트센터",
+      "desc": "12.7 · 설치 장소"
+    },
+    {
+      "slug": "reallive-2660-5",
+      "name": "모란시장 백년기름특화거리",
+      "desc": "12.7 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2660-6",
+      "name": "대성기름집",
+      "desc": "12.7 · 해피 벌(고)쓰(고)데이"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.07 (월) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2660회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-08",
+  "updatedAt": "2026-12-08T08:47:03+09:00"
+}
