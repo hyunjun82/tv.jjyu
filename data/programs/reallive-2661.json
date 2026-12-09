@@ -1,0 +1,328 @@
+{
+  "slug": "reallive-2661",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2661회 12월 8일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 8일 2661회 방송 맛집·장소",
+  "shortName": "12.8 생생정보 2661회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.08 (화) · 2661회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2661.jpg",
+  "thumb": "/img/reallive-2661.jpg",
+  "badges": [
+    "2661회 · 12.8",
+    "11곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2661회"
+    ],
+    [
+      "방송일",
+      "2026.12.08 (화)"
+    ],
+    [
+      "소개된 곳",
+      "11곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "1곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.08 (화) KBS 2TV 생생정보 2661회에 나온 곳은 <b>11곳</b>입니다. <b>미래떡집</b>, <b>고매마루</b>, <b>시장국밥</b>, <b>구일가든</b>, <b>운암콩나물국밥</b>, <b>백사장해수욕장</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2661회 다시보기",
+      "sub": "KBS 공식 · 12.8 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222235-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11460"
+    }
+  ],
+  "quick": [
+    {
+      "label": "미래떡집",
+      "url": "/reallive-2661-1/",
+      "kind": "map"
+    },
+    {
+      "label": "고매마루",
+      "url": "/reallive-2661-2/",
+      "kind": "map"
+    },
+    {
+      "label": "시장국밥",
+      "url": "/reallive-2661-3/",
+      "kind": "map"
+    },
+    {
+      "label": "구일가든",
+      "url": "/reallive-2661-4/",
+      "kind": "map"
+    },
+    {
+      "label": "운암콩나물국밥",
+      "url": "/reallive-2661-5/",
+      "kind": "map"
+    },
+    {
+      "label": "백사장해수욕장",
+      "url": "/reallive-2661-6/",
+      "kind": "map"
+    },
+    {
+      "label": "갈두천마을",
+      "url": "/reallive-2661-7/",
+      "kind": "map"
+    },
+    {
+      "label": "선돌바위",
+      "url": "/reallive-2661-8/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 8일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2661회 KBS 방송정보에 올라온 곳은 11곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2661-1/\">미래떡집</a>",
+            "—",
+            "서울 강서구 강서로12길 5-19",
+            "02-2694-4757"
+          ],
+          [
+            "<a href=\"/reallive-2661-2/\">고매마루</a>",
+            "장사의 신",
+            "경기 용인시 기흥구 공세로 65, 2층",
+            "0507-1413-5477"
+          ],
+          [
+            "<a href=\"/reallive-2661-3/\">시장국밥</a>",
+            "음식 X-파일",
+            "서울시 양천구 신월동 113-24",
+            "02-2608-8898"
+          ],
+          [
+            "<a href=\"/reallive-2661-4/\">구일가든</a>",
+            "음식 X-파일",
+            "경기 광주시 곤지암읍 경충대로 540 구일가든 진짜소머리국밥",
+            "031-763-6366"
+          ],
+          [
+            "<a href=\"/reallive-2661-5/\">운암콩나물국밥</a>",
+            "음식 X-파일",
+            "전북 전주시 완산구 풍남문2길 63 남부시장 2동 80호",
+            "063-286-1021"
+          ],
+          [
+            "<a href=\"/reallive-2661-6/\">백사장해수욕장</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "충남 태안군 안면읍 창기리",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2661-7/\">갈두천마을</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "충남 태안군 원북면 대기리",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2661-8/\">선돌바위</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "충남 태안군 원북면",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2661-9/\">안면 라암도 해상낚시공원</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "충남 태안군 안면읍 중장리 318-53",
+            "010-3276-1532"
+          ],
+          [
+            "<a href=\"/reallive-2661-10/\">통개항 바닷길</a>",
+            "미스터 Lee의 사진 한 컷, 대한민국",
+            "충남 태안군 소원면 파도리",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2661-11/\">사인웨이브</a>",
+            "힘쓰니까 청춘이다",
+            "경기 고양특례시 덕양구 삼송로 150 1층 사인웨이브",
+            "0507-1313-0882"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2661.jpg",
+          "cap": "2TV 생생정보 2661회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222235-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2661회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2661회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222235-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11460"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.8 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "—",
+            "<a href=\"/reallive-2661-1/\">미래떡집</a>"
+          ],
+          [
+            "장사의 신 - 엄마의 손맛! 김치고등어조림",
+            "<a href=\"/reallive-2661-2/\">고매마루</a>"
+          ],
+          [
+            "음식 X-파일 - 뜨끈한 한 그릇의 힘, 국밥",
+            "<a href=\"/reallive-2661-3/\">시장국밥</a>, <a href=\"/reallive-2661-4/\">구일가든</a>, <a href=\"/reallive-2661-5/\">운암콩나물국밥</a>"
+          ],
+          [
+            "미스터 Lee의 사진 한 컷, 대한민국 - 494번째 미션, 충청남도 태안군",
+            "<a href=\"/reallive-2661-6/\">백사장해수욕장</a>, <a href=\"/reallive-2661-7/\">갈두천마을</a>, <a href=\"/reallive-2661-8/\">선돌바위</a>, <a href=\"/reallive-2661-9/\">안면 라암도 해상낚시공원</a>, <a href=\"/reallive-2661-10/\">통개항 바닷길</a>"
+          ],
+          [
+            "힘쓰니까 청춘이다 - 경력 6년! 간판 설치 전문가 청춘",
+            "<a href=\"/reallive-2661-11/\">사인웨이브</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.8 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2661-2/\">고매마루</a>",
+            "가격: 고등어조림 17,000원<br>영업시간: 평일 AM 09:30 ~ PM 14:30 (라스트 오더 PM 14:00)<br>토요일 AM 10: 00 ~ PM 15:00 (라스트 오더 PM 14:30)/ 브레이크 타임 X / 일요일 정기 휴무<br>주차: 1층 주차장"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2661회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2661회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222235-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2661회(12월 8일)에 나온 곳은 어디인가요?",
+      "a": "미래떡집(서울 강서구), 고매마루(경기 용인시), 시장국밥(서울시 양천구), 구일가든(경기 광주시), 운암콩나물국밥(전북 전주시), 백사장해수욕장(충남 태안군), 갈두천마을(충남 태안군), 선돌바위(충남 태안군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2661회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2661회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2661-1",
+      "name": "미래떡집",
+      "desc": "12.8 · "
+    },
+    {
+      "slug": "reallive-2661-2",
+      "name": "고매마루",
+      "desc": "12.8 · 장사의 신"
+    },
+    {
+      "slug": "reallive-2661-3",
+      "name": "시장국밥",
+      "desc": "12.8 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2661-4",
+      "name": "구일가든",
+      "desc": "12.8 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2661-5",
+      "name": "운암콩나물국밥",
+      "desc": "12.8 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2661-6",
+      "name": "백사장해수욕장",
+      "desc": "12.8 · 미스터 Lee의 사진 한 컷, 대한민국"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.08 (화)) · KBS 공식 회차 데이터(2661회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-09",
+  "updatedAt": "2026-12-09T20:12:54+09:00"
+}

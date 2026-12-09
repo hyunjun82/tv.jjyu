@@ -1,0 +1,272 @@
+{
+  "slug": "sixhour-8679",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8679회 12월 8일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 8일 8679회 방송 맛집·장소",
+  "shortName": "12.8 6시 내고향 8679회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.08 (화) · 8679회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8679.jpg",
+  "thumb": "/img/sixhour-8679.jpg",
+  "badges": [
+    "8679회 · 12.8",
+    "5곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8679회"
+    ],
+    [
+      "방송일",
+      "2026.12.08 (화)"
+    ],
+    [
+      "소개된 곳",
+      "5곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "2곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.08 (화) KBS 1TV 6시 내고향 8679회에 나온 곳은 <b>5곳</b>입니다. <b>해녀슈퍼</b>, <b>창평 고재구 전통쌀엿</b>, <b>고려전통식품 기순도 전통장</b>, <b>신라천년서고</b>, <b>고성백도라지 청어람농장</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8679회 다시보기",
+      "sub": "KBS 공식 · 12.8 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211635-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11460"
+    }
+  ],
+  "quick": [
+    {
+      "label": "해녀슈퍼",
+      "url": "/sixhour-8679-1/",
+      "kind": "map"
+    },
+    {
+      "label": "창평 고재구 전통쌀엿",
+      "url": "/sixhour-8679-2/",
+      "kind": "map"
+    },
+    {
+      "label": "고려전통식품 기순도 전통장",
+      "url": "/sixhour-8679-3/",
+      "kind": "map"
+    },
+    {
+      "label": "신라천년서고",
+      "url": "/sixhour-8679-4/",
+      "kind": "map"
+    },
+    {
+      "label": "고성백도라지 청어람농장",
+      "url": "/sixhour-8679-5/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 8일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8679회 KBS 방송정보에 올라온 곳은 5곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8679-1/\">해녀슈퍼</a>",
+            "금능마을 체험 및 해물라면",
+            "제주 제주시 한림읍 금능7길 22",
+            "064-803-0723"
+          ],
+          [
+            "<a href=\"/sixhour-8679-2/\">창평 고재구 전통쌀엿</a>",
+            "쌀엿",
+            "전남광주통합특별시 담양군 창평면 경동길 11-10",
+            "010-3628-3737 , 061-382-9889"
+          ],
+          [
+            "<a href=\"/sixhour-8679-3/\">고려전통식품 기순도 전통장</a>",
+            "전통 장",
+            "전남광주통합특별시 담양군 창평면 유천길 154-15",
+            "061-383-6209"
+          ],
+          [
+            "<a href=\"/sixhour-8679-4/\">신라천년서고</a>",
+            "명소",
+            "경북 경주시 일정로 186",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8679-5/\">고성백도라지 청어람농장</a>",
+            "도라지",
+            "경상남도 고성군 거류면 은월리 887",
+            "010-3580-5411"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8679.jpg",
+          "cap": "6시 내고향 8679회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211635-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8679회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8679회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211635-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11460"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.8 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "금능 해녀의 특별한 초대",
+            "<a href=\"/sixhour-8679-1/\">해녀슈퍼</a>"
+          ],
+          [
+            "추억 복원소 - 대를 이어온 달콤한 추억",
+            "<a href=\"/sixhour-8679-2/\">창평 고재구 전통쌀엿</a>, <a href=\"/sixhour-8679-3/\">고려전통식품 기순도 전통장</a>"
+          ],
+          [
+            "달려라 고향버스",
+            "<a href=\"/sixhour-8679-4/\">신라천년서고</a>"
+          ],
+          [
+            "홍보 장사 만만세 - 도라지로 건강한 겨울을 맛보라지",
+            "<a href=\"/sixhour-8679-5/\">고성백도라지 청어람농장</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.8 6시 내고향 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8679-2/\">창평 고재구 전통쌀엿</a>",
+            "공식 홈페이지: https://www.xn?299akkm66cxxchtcepx65c.kr/"
+          ],
+          [
+            "<a href=\"/sixhour-8679-3/\">고려전통식품 기순도 전통장</a>",
+            "공식 홈페이지: https://www.ksdo.co.kr/"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8679회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8679회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211635-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8679회(12월 8일)에 나온 곳은 어디인가요?",
+      "a": "해녀슈퍼(제주 제주시), 창평 고재구 전통쌀엿(전남광주통합특별시 담양군), 고려전통식품 기순도 전통장(전남광주통합특별시 담양군), 신라천년서고(경북 경주시), 고성백도라지 청어람농장(경상남도 고성군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8679회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8679회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8679-1",
+      "name": "해녀슈퍼",
+      "desc": "12.8 · 금능마을 체험 및 해물라면"
+    },
+    {
+      "slug": "sixhour-8679-2",
+      "name": "창평 고재구 전통쌀엿",
+      "desc": "12.8 · 쌀엿"
+    },
+    {
+      "slug": "sixhour-8679-3",
+      "name": "고려전통식품 기순도 전통장",
+      "desc": "12.8 · 전통 장"
+    },
+    {
+      "slug": "sixhour-8679-4",
+      "name": "신라천년서고",
+      "desc": "12.8 · 명소"
+    },
+    {
+      "slug": "sixhour-8679-5",
+      "name": "고성백도라지 청어람농장",
+      "desc": "12.8 · 도라지"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.08 (화)) · KBS 공식 회차 데이터(8679회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-09",
+  "updatedAt": "2026-12-09T20:12:54+09:00"
+}

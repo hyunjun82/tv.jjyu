@@ -1,0 +1,273 @@
+{
+  "slug": "sixhour-8680",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8680회 12월 9일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 9일 8680회 방송 맛집·장소",
+  "shortName": "12.9 6시 내고향 8680회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.09 (수) · 8680회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8680.jpg",
+  "thumb": "/img/sixhour-8680.jpg",
+  "badges": [
+    "8680회 · 12.9",
+    "8곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8680회"
+    ],
+    [
+      "방송일",
+      "2026.12.09 (수)"
+    ],
+    [
+      "소개된 곳",
+      "8곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.09 (수) KBS 1TV 6시 내고향 8680회에 나온 곳은 <b>8곳</b>입니다. <b>밀양 무안농협 판매유통사업소</b>, <b>덕산참숯랜드</b>, <b>곱창전골 문의큰마루곱창</b>, <b>덕산온천 족욕장</b>, <b>예당호 모노레일</b>, <b>예당호 전망대</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8680회 다시보기",
+      "sub": "KBS 공식 · 12.9 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211637-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11461"
+    }
+  ],
+  "quick": [
+    {
+      "label": "덕산참숯랜드",
+      "url": "/sixhour-8680-1/",
+      "kind": "map"
+    },
+    {
+      "label": "곱창전골 문의큰마루곱창",
+      "url": "/sixhour-8680-2/",
+      "kind": "map"
+    },
+    {
+      "label": "덕산온천 족욕장",
+      "url": "/sixhour-8680-3/",
+      "kind": "map"
+    },
+    {
+      "label": "예당호 모노레일",
+      "url": "/sixhour-8680-4/",
+      "kind": "map"
+    },
+    {
+      "label": "예당호 전망대",
+      "url": "/sixhour-8680-5/",
+      "kind": "map"
+    },
+    {
+      "label": "금보수산, 금보호",
+      "url": "/sixhour-8680-6/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 9일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8680회 KBS 방송정보에 올라온 곳은 8곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "밀양 무안농협 판매유통사업소",
+            "모닝풋고추",
+            "—",
+            "055-353-5421"
+          ],
+          [
+            "<a href=\"/sixhour-8680-1/\">덕산참숯랜드</a>",
+            "참숯가마",
+            "충남 예산군 덕산면 노곡길 59(*참숯 전국 택배 가능합니다.)",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8680-2/\">곱창전골 문의큰마루곱창</a>",
+            "별 볼 일 있는 여행 고향투어",
+            "충남 예산군 삽교읍 두리2길 56 A동 103호",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8680-3/\">덕산온천 족욕장</a>",
+            "덕산온천 족욕장",
+            "충남 예산군 덕산면 온천단지2로 11",
+            "041-339-8930"
+          ],
+          [
+            "<a href=\"/sixhour-8680-4/\">예당호 모노레일</a>",
+            "예당호 모노레일",
+            "충남 예산군 응봉면 예당관광로 158",
+            "041-333-1041"
+          ],
+          [
+            "<a href=\"/sixhour-8680-5/\">예당호 전망대</a>",
+            "예당호 전망대",
+            "충남 예산군 응봉면 예당관광로 159-22",
+            "041-339-8969"
+          ],
+          [
+            "<a href=\"/sixhour-8680-6/\">금보수산, 금보호</a>",
+            "미거지",
+            "경북 울진군 울진읍 현내항길 306-9",
+            "010-2511-4418"
+          ],
+          [
+            "쿠키 붕어빵",
+            "붕어빵",
+            "—",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8680.jpg",
+          "cap": "6시 내고향 8680회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211637-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8680회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8680회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211637-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11461"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.9 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "아삭함이 살아있다, 모닝풋고추",
+            "밀양 무안농협 판매유통사업소"
+          ],
+          [
+            "별 볼 일 있는 여행 고향투어 - 찬 바람 불 땐 점점 더 뜨겁게",
+            "<a href=\"/sixhour-8680-1/\">덕산참숯랜드</a>, <a href=\"/sixhour-8680-2/\">곱창전골 문의큰마루곱창</a>, <a href=\"/sixhour-8680-3/\">덕산온천 족욕장</a>, <a href=\"/sixhour-8680-4/\">예당호 모노레일</a>, <a href=\"/sixhour-8680-5/\">예당호 전망대</a>"
+          ],
+          [
+            "수요일엔 수산물 - 이 맛에 반하는 거지! 미거지",
+            "<a href=\"/sixhour-8680-6/\">금보수산, 금보호</a>"
+          ],
+          [
+            "고향을 부탁해 오!만정 - 따끈따끈 정(情)을 구워요 2부",
+            "쿠키 붕어빵"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8680회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8680회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211637-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8680회(12월 9일)에 나온 곳은 어디인가요?",
+      "a": "덕산참숯랜드(충남 예산군), 곱창전골 문의큰마루곱창(충남 예산군), 덕산온천 족욕장(충남 예산군), 예당호 모노레일(충남 예산군), 예당호 전망대(충남 예산군), 금보수산, 금보호(경북 울진군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8680회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8680회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8680-1",
+      "name": "덕산참숯랜드",
+      "desc": "12.9 · 참숯가마"
+    },
+    {
+      "slug": "sixhour-8680-2",
+      "name": "곱창전골 문의큰마루곱창",
+      "desc": "12.9 · 별 볼 일 있는 여행 고향투어"
+    },
+    {
+      "slug": "sixhour-8680-3",
+      "name": "덕산온천 족욕장",
+      "desc": "12.9 · 덕산온천 족욕장"
+    },
+    {
+      "slug": "sixhour-8680-4",
+      "name": "예당호 모노레일",
+      "desc": "12.9 · 예당호 모노레일"
+    },
+    {
+      "slug": "sixhour-8680-5",
+      "name": "예당호 전망대",
+      "desc": "12.9 · 예당호 전망대"
+    },
+    {
+      "slug": "sixhour-8680-6",
+      "name": "금보수산, 금보호",
+      "desc": "12.9 · 미거지"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.09 (수)) · KBS 공식 회차 데이터(8680회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-09",
+  "updatedAt": "2026-12-09T20:12:54+09:00"
+}
