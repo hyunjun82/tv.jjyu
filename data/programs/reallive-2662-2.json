@@ -1,0 +1,283 @@
+{
+  "slug": "reallive-2662-2",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 육육축산 광산구 위치 전화번호 12월 9일",
+  "name": "육육축산",
+  "shortName": "육육축산",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.09 (수) 방송 · 독한 인생",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2662.jpg",
+  "thumb": "/img/reallive-2662.jpg",
+  "badges": [
+    "2662회 · 12.9",
+    "독한 인생",
+    "전남광주통합특별시 광산구"
+  ],
+  "facts": [
+    [
+      "상호",
+      "육육축산"
+    ],
+    [
+      "지역",
+      "전남광주통합특별시 광산구"
+    ],
+    [
+      "주소",
+      "전남광주통합특별시 광산구 선운로2번길 3-1 1층"
+    ],
+    [
+      "전화",
+      "010-4044-7087"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2662회 (2026.12.09 (수))"
+    ],
+    [
+      "코너",
+      "독한 인생"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>육육축산</b>은 2026.12.09 (수) KBS 2TV 생생정보 2662회 「독한 인생」(이색 고기케이크로 인생 역전) 편에 나온 곳입니다. 주소는 <b>전남광주통합특별시 광산구 선운로2번길 3-1 1층</b>, 전화는 <b>010-4044-7087</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2662회 다시보기",
+      "sub": "KBS 공식 · 12.9 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222236-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%9C%A1%EC%9C%A1%EC%B6%95%EC%82%B0%20%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "010-4044-7087",
+      "url": "tel:01040447087"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11461",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%9C%A1%EC%9C%A1%EC%B6%95%EC%82%B0%20%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "육육축산 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.09 (수) KBS 2TV 생생정보 2662회 「독한 인생」(이색 고기케이크로 인생 역전) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.09 (수)"
+          ],
+          [
+            "회차",
+            "2662회"
+          ],
+          [
+            "코너",
+            "독한 인생"
+          ],
+          [
+            "코너 제목",
+            "이색 고기케이크로 인생 역전"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2662.jpg",
+          "cap": "2TV 생생정보 2662회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222236-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2662회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2662회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222236-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11461"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "육육축산 위치·주소·전화번호는?",
+      "lead": "주소는 전남광주통합특별시 광산구 선운로2번길 3-1 1층입니다. 전화는 010-4044-7087입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "육육축산"
+          ],
+          [
+            "주소",
+            "전남광주통합특별시 광산구 선운로2번길 3-1 1층"
+          ],
+          [
+            "지역",
+            "전남광주통합특별시 광산구"
+          ],
+          [
+            "전화",
+            "010-4044-7087"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%9C%A1%EC%9C%A1%EC%B6%95%EC%82%B0%20%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B4%91%EC%82%B0%EA%B5%AC"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "010-4044-7087",
+          "url": "tel:01040447087"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.9 방송 전체",
+      "heading": "12.9 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2662회 KBS 방송정보에 올라온 곳은 모두 7곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "서울 달빛야장",
+            "생생현장",
+            "—"
+          ],
+          [
+            "달빛상품권",
+            "생생현장",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2662-1/\">태림식당</a>",
+            "할매~ 밥 됩니까? 연숙 할매의 다슬기 밥상",
+            "충북 영동군 황간면 마산리 42-39"
+          ],
+          [
+            "<a href=\"/reallive-2662-2/\">육육축산</a>",
+            "독한 인생",
+            "전남광주통합특별시 광산구 선운로2번길 3-1 1층"
+          ],
+          [
+            "<a href=\"/reallive-2662-3/\">행복골프훈련소 나주혁신점</a>",
+            "독한 인생",
+            "전남광주통합특별시 나주시 상야2길 22 3층"
+          ],
+          [
+            "통영항 -> 두미도",
+            "한눈에 반했~섬(島)",
+            "—"
+          ],
+          [
+            "굴밭기미리조트",
+            "한눈에 반했~섬(島)",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.9 생생정보 총정리",
+          "url": "/reallive-2662/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "육육축산 위치는 어디인가요?",
+      "a": "전남광주통합특별시 광산구 선운로2번길 3-1 1층입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "육육축산 전화번호는 몇 번인가요?",
+      "a": "010-4044-7087입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "육육축산 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2662회 (2026.12.09 (수)) 「독한 인생」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2662회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2662회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2662-1",
+      "name": "태림식당",
+      "desc": "12.9 · 할매~ 밥 됩니까? 연숙 할매의 다슬기 밥상"
+    },
+    {
+      "slug": "reallive-2662-3",
+      "name": "행복골프훈련소 나주혁신점",
+      "desc": "12.9 · 독한 인생"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.09 (수) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2662회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-10",
+  "updatedAt": "2026-12-10T09:51:26+09:00"
+}

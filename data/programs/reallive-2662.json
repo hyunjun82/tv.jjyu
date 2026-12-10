@@ -1,0 +1,264 @@
+{
+  "slug": "reallive-2662",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2662회 12월 9일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 9일 2662회 방송 맛집·장소",
+  "shortName": "12.9 생생정보 2662회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.09 (수) · 2662회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2662.jpg",
+  "thumb": "/img/reallive-2662.jpg",
+  "badges": [
+    "2662회 · 12.9",
+    "7곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2662회"
+    ],
+    [
+      "방송일",
+      "2026.12.09 (수)"
+    ],
+    [
+      "소개된 곳",
+      "7곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "2곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.09 (수) KBS 2TV 생생정보 2662회에 나온 곳은 <b>7곳</b>입니다. <b>서울 달빛야장</b>, <b>달빛상품권</b>, <b>태림식당</b>, <b>육육축산</b>, <b>행복골프훈련소 나주혁신점</b>, <b>통영항 -> 두미도</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2662회 다시보기",
+      "sub": "KBS 공식 · 12.9 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222236-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11461"
+    }
+  ],
+  "quick": [
+    {
+      "label": "태림식당",
+      "url": "/reallive-2662-1/",
+      "kind": "map"
+    },
+    {
+      "label": "육육축산",
+      "url": "/reallive-2662-2/",
+      "kind": "map"
+    },
+    {
+      "label": "행복골프훈련소 나주혁신점",
+      "url": "/reallive-2662-3/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 9일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2662회 KBS 방송정보에 올라온 곳은 7곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "서울 달빛야장",
+            "생생현장",
+            "—",
+            "—"
+          ],
+          [
+            "달빛상품권",
+            "생생현장",
+            "—",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2662-1/\">태림식당</a>",
+            "할매~ 밥 됩니까? 연숙 할매의 다슬기 밥상",
+            "충북 영동군 황간면 마산리 42-39",
+            "043-745-3570"
+          ],
+          [
+            "<a href=\"/reallive-2662-2/\">육육축산</a>",
+            "독한 인생",
+            "전남광주통합특별시 광산구 선운로2번길 3-1 1층",
+            "010-4044-7087"
+          ],
+          [
+            "<a href=\"/reallive-2662-3/\">행복골프훈련소 나주혁신점</a>",
+            "독한 인생",
+            "전남광주통합특별시 나주시 상야2길 22 3층",
+            "061-334-2072"
+          ],
+          [
+            "통영항 -> 두미도",
+            "한눈에 반했~섬(島)",
+            "—",
+            "—"
+          ],
+          [
+            "굴밭기미리조트",
+            "한눈에 반했~섬(島)",
+            "—",
+            "010-3504-1433"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2662.jpg",
+          "cap": "2TV 생생정보 2662회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222236-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2662회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2662회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222236-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11461"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.9 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "생생현장 - 밤에 더 빛나는 골목, 서울 달빛야장",
+            "서울 달빛야장, 달빛상품권"
+          ],
+          [
+            "할매~ 밥 됩니까? 연숙 할매의 다슬기 밥상",
+            "<a href=\"/reallive-2662-1/\">태림식당</a>"
+          ],
+          [
+            "독한 인생 - 이색 고기케이크로 인생 역전",
+            "<a href=\"/reallive-2662-2/\">육육축산</a>, <a href=\"/reallive-2662-3/\">행복골프훈련소 나주혁신점</a>"
+          ],
+          [
+            "한눈에 반했~섬(島) - 경상남도 통영시 두미도",
+            "통영항 -> 두미도, 굴밭기미리조트"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.9 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "달빛상품권",
+            "판매 기간: 2026년 12월 10일(목)까지<br>유효 기간: 구매일로부터 12개월"
+          ],
+          [
+            "통영항 -> 두미도",
+            "요일별 시간표 참고: https://naver.me/5RrwCV3w"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2662회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2662회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222236-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2662회(12월 9일)에 나온 곳은 어디인가요?",
+      "a": "태림식당(충북 영동군), 육육축산(전남광주통합특별시 광산구), 행복골프훈련소 나주혁신점(전남광주통합특별시 나주시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2662회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2662회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2662-1",
+      "name": "태림식당",
+      "desc": "12.9 · 할매~ 밥 됩니까? 연숙 할매의 다슬기 밥상"
+    },
+    {
+      "slug": "reallive-2662-2",
+      "name": "육육축산",
+      "desc": "12.9 · 독한 인생"
+    },
+    {
+      "slug": "reallive-2662-3",
+      "name": "행복골프훈련소 나주혁신점",
+      "desc": "12.9 · 독한 인생"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.09 (수)) · KBS 공식 회차 데이터(2662회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-10",
+  "updatedAt": "2026-12-10T09:51:26+09:00"
+}
