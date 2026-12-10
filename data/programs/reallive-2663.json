@@ -1,0 +1,388 @@
+{
+  "slug": "reallive-2663",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2663회 12월 10일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 10일 2663회 방송 맛집·장소",
+  "shortName": "12.10 생생정보 2663회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.10 (목) · 2663회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2663.jpg",
+  "thumb": "/img/reallive-2663.jpg",
+  "badges": [
+    "2663회 · 12.10",
+    "17곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2663회"
+    ],
+    [
+      "방송일",
+      "2026.12.10 (목)"
+    ],
+    [
+      "소개된 곳",
+      "17곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "7곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.10 (목) KBS 2TV 생생정보 2663회에 나온 곳은 <b>17곳</b>입니다. <b>동의인삼</b>, <b>당봄한의원 종로점</b>, <b>금산수삼센터</b>, <b>마당있는집</b>, <b>제원다방</b>, <b>무원 닭한마리</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2663회 다시보기",
+      "sub": "KBS 공식 · 12.10 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222237-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11462"
+    }
+  ],
+  "quick": [
+    {
+      "label": "동의인삼",
+      "url": "/reallive-2663-1/",
+      "kind": "map"
+    },
+    {
+      "label": "당봄한의원 종로점",
+      "url": "/reallive-2663-2/",
+      "kind": "map"
+    },
+    {
+      "label": "금산수삼센터",
+      "url": "/reallive-2663-3/",
+      "kind": "map"
+    },
+    {
+      "label": "마당있는집",
+      "url": "/reallive-2663-4/",
+      "kind": "map"
+    },
+    {
+      "label": "제원다방",
+      "url": "/reallive-2663-5/",
+      "kind": "map"
+    },
+    {
+      "label": "무원 닭한마리",
+      "url": "/reallive-2663-6/",
+      "kind": "map"
+    },
+    {
+      "label": "튀김아저씨",
+      "url": "/reallive-2663-7/",
+      "kind": "map"
+    },
+    {
+      "label": "은마왕만두",
+      "url": "/reallive-2663-8/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 10일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2663회 KBS 방송정보에 올라온 곳은 17곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2663-1/\">동의인삼</a>",
+            "생생현장",
+            "서울특별시 동대문구 고산자로36길 4 1층 101호",
+            "02-964-7954"
+          ],
+          [
+            "<a href=\"/reallive-2663-2/\">당봄한의원 종로점</a>",
+            "생생현장",
+            "서울특별시 종로구 수표로 96 국일관드림펠리스 6층",
+            "02-6964-7633"
+          ],
+          [
+            "<a href=\"/reallive-2663-3/\">금산수삼센터</a>",
+            "생생현장",
+            "충청남도 금산군 금산읍 인삼약초로 24 금산수삼센터",
+            "041-754-4185"
+          ],
+          [
+            "<a href=\"/reallive-2663-4/\">마당있는집</a>",
+            "생생현장",
+            "충청남도 금산군 금산읍 뒷담말길 26 마당있는집",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2663-5/\">제원다방</a>",
+            "생생현장",
+            "충청남도 금산군 제원면 금강로 184 제원다방",
+            "0507-1360-4899"
+          ],
+          [
+            "<a href=\"/reallive-2663-6/\">무원 닭한마리</a>",
+            "가격파괴 Why",
+            "경기도 의정부시 금오로 24 2층",
+            "0507-1428-0935"
+          ],
+          [
+            "<a href=\"/reallive-2663-7/\">튀김아저씨</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 강남구 대치동 316 은마종합상가 지하 A블록 A-63",
+            "02-557-0814"
+          ],
+          [
+            "<a href=\"/reallive-2663-8/\">은마왕만두</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 강남구 대치동 316 은마종합상가 지하 B블럭 40~44호",
+            "02-555-7715"
+          ],
+          [
+            "<a href=\"/reallive-2663-9/\">백의민족</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 강남구 대치동 316 은마종합상가 지하 B블록 B-1호",
+            "0507-1320-6072"
+          ],
+          [
+            "<a href=\"/reallive-2663-10/\">이엠오리폼하우스</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 강남구 대치동 316 은마종합상가 A블록 1층 A-116호",
+            "0507-1473-0253"
+          ],
+          [
+            "<a href=\"/reallive-2663-11/\">전라도죽집</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 강남구 대치동 316 은마종합상가 지하 B블록 B-17",
+            "02-566-9611"
+          ],
+          [
+            "<a href=\"/reallive-2663-12/\">중남미 문화원</a>",
+            "장PD의 AI 여행기",
+            "경기도 고양특례시 덕양구 대양로285번길 33-15",
+            "031-962-7171"
+          ],
+          [
+            "<a href=\"/reallive-2663-13/\">비비하우스</a>",
+            "풍선 카페",
+            "경기도 고양특례시 일산동구 백마로 506 2동 1, 2층",
+            "010-8964-2088"
+          ],
+          [
+            "<a href=\"/reallive-2663-14/\">원마운트 스노우파크</a>",
+            "썰매, 야외 슬라이드",
+            "경기도 고양특례시 일산서구 한류월드로 300",
+            "1566-2232"
+          ],
+          [
+            "<a href=\"/reallive-2663-15/\">본정손만두</a>",
+            "식당",
+            "경기도 고양특례시 일산동구 위시티로 51 103,104호",
+            "031-964-8355"
+          ],
+          [
+            "<a href=\"/reallive-2663-16/\">아쿠아플라넷 일산</a>",
+            "장PD의 AI 여행기",
+            "경기도 고양특례시 일산서구 한류월드로 282 아쿠아플라넷 일산",
+            "1833-7001"
+          ],
+          [
+            "유튜브 채널 <수부해TV subuhae>",
+            "달라야 사는 크리에이터",
+            "—",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2663.jpg",
+          "cap": "2TV 생생정보 2663회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222237-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2663회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2663회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222237-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11462"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.10 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "생생현장 - 금산으로 떠나는 K-인삼 식도락 여행",
+            "<a href=\"/reallive-2663-1/\">동의인삼</a>, <a href=\"/reallive-2663-2/\">당봄한의원 종로점</a>, <a href=\"/reallive-2663-3/\">금산수삼센터</a>, <a href=\"/reallive-2663-4/\">마당있는집</a>, <a href=\"/reallive-2663-5/\">제원다방</a>"
+          ],
+          [
+            "가격파괴 Why - 국내산 닭곰탕 (7,000원)",
+            "<a href=\"/reallive-2663-6/\">무원 닭한마리</a>"
+          ],
+          [
+            "핫 플레이스 NOW - 추운 겨울 몸도 마음도 따뜻해지는 은마종합상가",
+            "<a href=\"/reallive-2663-7/\">튀김아저씨</a>, <a href=\"/reallive-2663-8/\">은마왕만두</a>, <a href=\"/reallive-2663-9/\">백의민족</a>, <a href=\"/reallive-2663-10/\">이엠오리폼하우스</a>, <a href=\"/reallive-2663-11/\">전라도죽집</a>"
+          ],
+          [
+            "장PD의 AI 여행기 - 실내에서 즐기는 이색 겨울 여행",
+            "<a href=\"/reallive-2663-12/\">중남미 문화원</a>, <a href=\"/reallive-2663-13/\">비비하우스</a>, <a href=\"/reallive-2663-14/\">원마운트 스노우파크</a>, <a href=\"/reallive-2663-15/\">본정손만두</a>, <a href=\"/reallive-2663-16/\">아쿠아플라넷 일산</a>"
+          ],
+          [
+            "달라야 사는 크리에이터 - 미스터리한 수산물의 진실을 파헤친다!",
+            "유튜브 채널 <수부해TV subuhae>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.10 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2663-6/\">무원 닭한마리</a>",
+            "영업시간: 매일 11시 ~ 22시"
+          ],
+          [
+            "<a href=\"/reallive-2663-12/\">중남미 문화원</a>",
+            "운영 시간: 10:00 ~ 17:00 (매주 월요일 정기휴무)"
+          ],
+          [
+            "<a href=\"/reallive-2663-13/\">비비하우스</a>",
+            "운영 시간: 10:00 ~ 20:30 (매주 주말 9:00 ~ 20:30)"
+          ],
+          [
+            "<a href=\"/reallive-2663-14/\">원마운트 스노우파크</a>",
+            "운영 시간: 10:00 ~ 18:00 (매주 주말 10:00 ~ 19:00)"
+          ],
+          [
+            "<a href=\"/reallive-2663-15/\">본정손만두</a>",
+            "운영 시간: 10:00 ~ 21:00 (15:00 ~ 16:00 브레이크 타임, 재료 소진 시 영업 종료)"
+          ],
+          [
+            "<a href=\"/reallive-2663-16/\">아쿠아플라넷 일산</a>",
+            "운영 시간: 10:00 ~ 18:00 (17:00 입장 마감)"
+          ],
+          [
+            "유튜브 채널 <수부해TV subuhae>",
+            "채널: www.youtube.com/@subuhae"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2663회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2663회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222237-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2663회(12월 10일)에 나온 곳은 어디인가요?",
+      "a": "동의인삼(서울특별시 동대문구), 당봄한의원 종로점(서울특별시 종로구), 금산수삼센터(충청남도 금산군), 마당있는집(충청남도 금산군), 제원다방(충청남도 금산군), 무원 닭한마리(경기도 의정부시), 튀김아저씨(서울특별시 강남구), 은마왕만두(서울특별시 강남구)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2663회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2663회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2663-1",
+      "name": "동의인삼",
+      "desc": "12.10 · 생생현장"
+    },
+    {
+      "slug": "reallive-2663-2",
+      "name": "당봄한의원 종로점",
+      "desc": "12.10 · 생생현장"
+    },
+    {
+      "slug": "reallive-2663-3",
+      "name": "금산수삼센터",
+      "desc": "12.10 · 생생현장"
+    },
+    {
+      "slug": "reallive-2663-4",
+      "name": "마당있는집",
+      "desc": "12.10 · 생생현장"
+    },
+    {
+      "slug": "reallive-2663-5",
+      "name": "제원다방",
+      "desc": "12.10 · 생생현장"
+    },
+    {
+      "slug": "reallive-2663-6",
+      "name": "무원 닭한마리",
+      "desc": "12.10 · 가격파괴 Why"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.10 (목)) · KBS 공식 회차 데이터(2663회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-10",
+  "updatedAt": "2026-12-10T23:23:36+09:00"
+}
