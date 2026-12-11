@@ -1,0 +1,239 @@
+{
+  "slug": "sixhour-8682-2",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 마을 충주 위치 주소 12월 11일",
+  "name": "마을",
+  "shortName": "마을",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.11 (금) 방송 · 전국 마을 자랑",
+  "status": "방송 장소",
+  "backdrop": "/img/sixhour-8682.jpg",
+  "thumb": "/img/sixhour-8682.jpg",
+  "badges": [
+    "8682회 · 12.11",
+    "전국 마을 자랑",
+    "충북 충주시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "마을"
+    ],
+    [
+      "지역",
+      "충북 충주시"
+    ],
+    [
+      "주소",
+      "충북 충주시 엄정면 목계2구(목계2구 노인정)"
+    ],
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8682회 (2026.12.11 (금))"
+    ],
+    [
+      "코너",
+      "전국 마을 자랑"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>마을</b>은 2026.12.11 (금) KBS 1TV 6시 내고향 8682회 「전국 마을 자랑」(충청북도 충주시 목계마을) 편에 나온 곳입니다. 주소는 <b>충북 충주시 엄정면 목계2구(목계2구 노인정)</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8682회 다시보기",
+      "sub": "KBS 공식 · 12.11 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211641-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%A7%88%EC%9D%84%20%EC%B6%A9%EB%B6%81%20%EC%B6%A9%EC%A3%BC%EC%8B%9C"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11463",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%A7%88%EC%9D%84%20%EC%B6%A9%EB%B6%81%20%EC%B6%A9%EC%A3%BC%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "6시 내고향 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "마을 6시 내고향 어느 코너에 나왔나요?",
+      "lead": "2026.12.11 (금) KBS 1TV 6시 내고향 8682회 「전국 마을 자랑」(충청북도 충주시 목계마을) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.11 (금)"
+          ],
+          [
+            "회차",
+            "8682회"
+          ],
+          [
+            "코너",
+            "전국 마을 자랑"
+          ],
+          [
+            "코너 제목",
+            "충청북도 충주시 목계마을"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8682.jpg",
+          "cap": "6시 내고향 8682회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211641-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8682회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8682회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211641-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11463"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "마을 위치·주소·전화번호는?",
+      "lead": "주소는 충북 충주시 엄정면 목계2구(목계2구 노인정)입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "마을"
+          ],
+          [
+            "주소",
+            "충북 충주시 엄정면 목계2구(목계2구 노인정)"
+          ],
+          [
+            "지역",
+            "충북 충주시"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%A7%88%EC%9D%84%20%EC%B6%A9%EB%B6%81%20%EC%B6%A9%EC%A3%BC%EC%8B%9C"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.11 방송 전체",
+      "heading": "12.11 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8682회 KBS 방송정보에 올라온 곳은 모두 3곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8682-1/\">올리브정원</a>",
+            "올리브잎",
+            "경상남도 거제시 동부면 학동리 428-1"
+          ],
+          [
+            "<a href=\"/sixhour-8682-2/\">마을</a>",
+            "전국 마을 자랑",
+            "충북 충주시 엄정면 목계2구(목계2구 노인정)"
+          ],
+          [
+            "<a href=\"/sixhour-8682-3/\">신촌막국수</a>",
+            "식당",
+            "강원특별자치도 원주시 치악로 1325-16"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.11 6시 내고향 총정리",
+          "url": "/sixhour-8682/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "마을 위치는 어디인가요?",
+      "a": "충북 충주시 엄정면 목계2구(목계2구 노인정)입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "마을 방송 날짜와 코너는?",
+      "a": "KBS 1TV 6시 내고향 8682회 (2026.12.11 (금)) 「전국 마을 자랑」 코너에 나왔습니다."
+    },
+    {
+      "q": "6시 내고향 8682회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8682회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8682-1",
+      "name": "올리브정원",
+      "desc": "12.11 · 올리브잎"
+    },
+    {
+      "slug": "sixhour-8682-3",
+      "name": "신촌막국수",
+      "desc": "12.11 · 식당"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.11 (금) 6시 내고향 취재 연락처) · KBS 공식 회차 데이터(8682회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-11",
+  "updatedAt": "2026-12-11T23:57:48+09:00"
+}

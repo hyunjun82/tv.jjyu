@@ -1,0 +1,232 @@
+{
+  "slug": "sixhour-8682",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8682회 12월 11일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 11일 8682회 방송 맛집·장소",
+  "shortName": "12.11 6시 내고향 8682회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.11 (금) · 8682회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8682.jpg",
+  "thumb": "/img/sixhour-8682.jpg",
+  "badges": [
+    "8682회 · 12.11",
+    "3곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8682회"
+    ],
+    [
+      "방송일",
+      "2026.12.11 (금)"
+    ],
+    [
+      "소개된 곳",
+      "3곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "1곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.11 (금) KBS 1TV 6시 내고향 8682회에 나온 곳은 <b>3곳</b>입니다. <b>올리브정원</b>, <b>마을</b>, <b>신촌막국수</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8682회 다시보기",
+      "sub": "KBS 공식 · 12.11 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211641-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11463"
+    }
+  ],
+  "quick": [
+    {
+      "label": "올리브정원",
+      "url": "/sixhour-8682-1/",
+      "kind": "map"
+    },
+    {
+      "label": "마을",
+      "url": "/sixhour-8682-2/",
+      "kind": "map"
+    },
+    {
+      "label": "신촌막국수",
+      "url": "/sixhour-8682-3/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 11일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8682회 KBS 방송정보에 올라온 곳은 3곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8682-1/\">올리브정원</a>",
+            "올리브잎",
+            "경상남도 거제시 동부면 학동리 428-1",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8682-2/\">마을</a>",
+            "전국 마을 자랑",
+            "충북 충주시 엄정면 목계2구(목계2구 노인정)",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8682-3/\">신촌막국수</a>",
+            "식당",
+            "강원특별자치도 원주시 치악로 1325-16",
+            "033-761-5454"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8682.jpg",
+          "cap": "6시 내고향 8682회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211641-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8682회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8682회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211641-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11463"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.11 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "거제에서 만나는 지중해! 올리브잎",
+            "<a href=\"/sixhour-8682-1/\">올리브정원</a>"
+          ],
+          [
+            "전국 마을 자랑 - 충청북도 충주시 목계마을",
+            "<a href=\"/sixhour-8682-2/\">마을</a>"
+          ],
+          [
+            "미리 맛본 식당 미식당 - 감자와 메밀의 맛있는 만남",
+            "<a href=\"/sixhour-8682-3/\">신촌막국수</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.11 6시 내고향 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8682-1/\">올리브정원</a>",
+            "온라인 판매처: https://smartstore.naver.com/geojeolive (*온라인 판매 가능, 택배 가능)"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8682회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8682회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026211641-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8682회(12월 11일)에 나온 곳은 어디인가요?",
+      "a": "올리브정원(경상남도 거제시), 마을(충북 충주시), 신촌막국수(강원특별자치도 원주시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8682회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8682회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8682-1",
+      "name": "올리브정원",
+      "desc": "12.11 · 올리브잎"
+    },
+    {
+      "slug": "sixhour-8682-2",
+      "name": "마을",
+      "desc": "12.11 · 전국 마을 자랑"
+    },
+    {
+      "slug": "sixhour-8682-3",
+      "name": "신촌막국수",
+      "desc": "12.11 · 식당"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.11 (금)) · KBS 공식 회차 데이터(8682회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-11",
+  "updatedAt": "2026-12-11T23:57:48+09:00"
+}
