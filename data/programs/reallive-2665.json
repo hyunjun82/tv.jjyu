@@ -1,0 +1,297 @@
+{
+  "slug": "reallive-2665",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2665회 12월 14일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 14일 2665회 방송 맛집·장소",
+  "shortName": "12.14 생생정보 2665회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.14 (월) · 2665회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2665.jpg",
+  "thumb": "/img/reallive-2665.jpg",
+  "badges": [
+    "2665회 · 12.14",
+    "8곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2665회"
+    ],
+    [
+      "방송일",
+      "2026.12.14 (월)"
+    ],
+    [
+      "소개된 곳",
+      "8곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "1곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.14 (월) KBS 2TV 생생정보 2665회에 나온 곳은 <b>8곳</b>입니다. <b>옛터</b>, <b>안양중앙시장</b>, <b>홍두깨손칼국수 2호점</b>, <b>삼막사</b>, <b>여자수산 안양본점</b>, <b>안양사</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2665회 다시보기",
+      "sub": "KBS 공식 · 12.14 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222324-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11464"
+    }
+  ],
+  "quick": [
+    {
+      "label": "옛터",
+      "url": "/reallive-2665-1/",
+      "kind": "map"
+    },
+    {
+      "label": "안양중앙시장",
+      "url": "/reallive-2665-2/",
+      "kind": "map"
+    },
+    {
+      "label": "홍두깨손칼국수 2호점",
+      "url": "/reallive-2665-3/",
+      "kind": "map"
+    },
+    {
+      "label": "삼막사",
+      "url": "/reallive-2665-4/",
+      "kind": "map"
+    },
+    {
+      "label": "여자수산 안양본점",
+      "url": "/reallive-2665-5/",
+      "kind": "map"
+    },
+    {
+      "label": "안양사",
+      "url": "/reallive-2665-6/",
+      "kind": "map"
+    },
+    {
+      "label": "안양박물관",
+      "url": "/reallive-2665-7/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 14일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2665회 KBS 방송정보에 올라온 곳은 8곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2665-1/\">옛터</a>",
+            "오늘 또 방문: 스타밥집",
+            "경기도 군포시 둔대로15번길 17",
+            "031-437-9540"
+          ],
+          [
+            "<a href=\"/reallive-2665-2/\">안양중앙시장</a>",
+            "떠나요~ 이야기로(路)",
+            "경기도 안양시 만안구 냉천로 196",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2665-3/\">홍두깨손칼국수 2호점</a>",
+            "떠나요~ 이야기로(路)",
+            "경기도 안양시 만안구 안양로291번길 5",
+            "031-442-3932"
+          ],
+          [
+            "<a href=\"/reallive-2665-4/\">삼막사</a>",
+            "떠나요~ 이야기로(路)",
+            "경기도 안양시 만안구 삼막로 478",
+            "031-472-3101"
+          ],
+          [
+            "<a href=\"/reallive-2665-5/\">여자수산 안양본점</a>",
+            "떠나요~ 이야기로(路)",
+            "경기도 안양시 동안구 관악대로 76",
+            "0507-1341-6657"
+          ],
+          [
+            "<a href=\"/reallive-2665-6/\">안양사</a>",
+            "떠나요~ 이야기로(路)",
+            "경기도 안양시 만안구 예술공원로131번길 103",
+            "031-471-4848"
+          ],
+          [
+            "<a href=\"/reallive-2665-7/\">안양박물관</a>",
+            "떠나요~ 이야기로(路)",
+            "경기도 안양시 만안구 예술공원로103번길 4",
+            "031-687-0909"
+          ],
+          [
+            "공개 된 연락처가 없습니다.",
+            "어메이징 코리안",
+            "—",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2665.jpg",
+          "cap": "2TV 생생정보 2665회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222324-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2665회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2665회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222324-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11464"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.14 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "오늘 또 방문: 스타밥집 - 가수 미스김의 단골 맛집",
+            "<a href=\"/reallive-2665-1/\">옛터</a>"
+          ],
+          [
+            "떠나요~ 이야기로(路) - 태조 왕건이 세운 안양의 명소는?",
+            "<a href=\"/reallive-2665-2/\">안양중앙시장</a>, <a href=\"/reallive-2665-3/\">홍두깨손칼국수 2호점</a>, <a href=\"/reallive-2665-4/\">삼막사</a>, <a href=\"/reallive-2665-5/\">여자수산 안양본점</a>, <a href=\"/reallive-2665-6/\">안양사</a>, <a href=\"/reallive-2665-7/\">안양박물관</a>"
+          ],
+          [
+            "어메이징 코리안 - 축구의 나라 스페인에서 인생 2막",
+            "공개 된 연락처가 없습니다."
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.14 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2665-1/\">옛터</a>",
+            "메뉴: 오리백숙 : 75,000원"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2665회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2665회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026222324-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2665회(12월 14일)에 나온 곳은 어디인가요?",
+      "a": "옛터(경기도 군포시), 안양중앙시장(경기도 안양시), 홍두깨손칼국수 2호점(경기도 안양시), 삼막사(경기도 안양시), 여자수산 안양본점(경기도 안양시), 안양사(경기도 안양시), 안양박물관(경기도 안양시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2665회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2665회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2665-1",
+      "name": "옛터",
+      "desc": "12.14 · 오늘 또 방문: 스타밥집"
+    },
+    {
+      "slug": "reallive-2665-2",
+      "name": "안양중앙시장",
+      "desc": "12.14 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2665-3",
+      "name": "홍두깨손칼국수 2호점",
+      "desc": "12.14 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2665-4",
+      "name": "삼막사",
+      "desc": "12.14 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2665-5",
+      "name": "여자수산 안양본점",
+      "desc": "12.14 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2665-6",
+      "name": "안양사",
+      "desc": "12.14 · 떠나요~ 이야기로(路)"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.14 (월)) · KBS 공식 회차 데이터(2665회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-15",
+  "updatedAt": "2026-12-15T16:35:21+09:00"
+}
