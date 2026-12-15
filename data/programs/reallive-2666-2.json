@@ -1,0 +1,278 @@
+{
+  "slug": "reallive-2666-2",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 미래옥 서울 강남구 위치 전화번호 12월 15일",
+  "name": "미래옥",
+  "shortName": "미래옥",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.15 (화) 방송 · 쌍두맛차",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2666.jpg",
+  "thumb": "/img/reallive-2666.jpg",
+  "badges": [
+    "2666회 · 12.15",
+    "쌍두맛차",
+    "서울특별시 강남구"
+  ],
+  "facts": [
+    [
+      "상호",
+      "미래옥"
+    ],
+    [
+      "지역",
+      "서울특별시 강남구"
+    ],
+    [
+      "주소",
+      "서울특별시 강남구 선릉로129길 25 1층"
+    ],
+    [
+      "전화",
+      "0507-1409-7288"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2666회 (2026.12.15 (화))"
+    ],
+    [
+      "코너",
+      "쌍두맛차"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>미래옥</b>은 2026.12.15 (화) KBS 2TV 생생정보 2666회 「쌍두맛차」(한우의 맛있는 두 얼굴! 미나리곰탕 vs 능이수육전골) 편에 나온 곳입니다. 주소는 <b>서울특별시 강남구 선릉로129길 25 1층</b>, 전화는 <b>0507-1409-7288</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2666회 다시보기",
+      "sub": "KBS 공식 · 12.15 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227102-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%AF%B8%EB%9E%98%EC%98%A5%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "0507-1409-7288",
+      "url": "tel:050714097288"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11465",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%AF%B8%EB%9E%98%EC%98%A5%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "미래옥 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.15 (화) KBS 2TV 생생정보 2666회 「쌍두맛차」(한우의 맛있는 두 얼굴! 미나리곰탕 vs 능이수육전골) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.15 (화)"
+          ],
+          [
+            "회차",
+            "2666회"
+          ],
+          [
+            "코너",
+            "쌍두맛차"
+          ],
+          [
+            "코너 제목",
+            "한우의 맛있는 두 얼굴! 미나리곰탕 vs 능이수육전골"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2666.jpg",
+          "cap": "2TV 생생정보 2666회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227102-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2666회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2666회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227102-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11465"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "미래옥 위치·주소·전화번호는?",
+      "lead": "주소는 서울특별시 강남구 선릉로129길 25 1층입니다. 전화는 0507-1409-7288입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "미래옥"
+          ],
+          [
+            "주소",
+            "서울특별시 강남구 선릉로129길 25 1층"
+          ],
+          [
+            "지역",
+            "서울특별시 강남구"
+          ],
+          [
+            "전화",
+            "0507-1409-7288"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%AF%B8%EB%9E%98%EC%98%A5%20%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B0%95%EB%82%A8%EA%B5%AC"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "0507-1409-7288",
+          "url": "tel:050714097288"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.15 방송 전체",
+      "heading": "12.15 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2666회 KBS 방송정보에 올라온 곳은 모두 6곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2666-1/\">달과6펜스 베이커리 카페</a>",
+            "시골빵집",
+            "경기도 가평군 청평면 상지로 107"
+          ],
+          [
+            "<a href=\"/reallive-2666-2/\">미래옥</a>",
+            "쌍두맛차",
+            "서울특별시 강남구 선릉로129길 25 1층"
+          ],
+          [
+            "딸기체험농장 <치유앤 농장>",
+            "해피 벌(고)쓰(고)데이",
+            "—"
+          ],
+          [
+            "삼성낙지칼국수",
+            "해피 벌(고)쓰(고)데이",
+            "—"
+          ],
+          [
+            "첫걸음요트",
+            "해피 벌(고)쓰(고)데이",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2666-3/\">월인당</a>",
+            "나나랜드",
+            "전남광주통합특별시 영암군 군서면 모정1길 37-11 월인당"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.15 생생정보 총정리",
+          "url": "/reallive-2666/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "미래옥 위치는 어디인가요?",
+      "a": "서울특별시 강남구 선릉로129길 25 1층입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "미래옥 전화번호는 몇 번인가요?",
+      "a": "0507-1409-7288입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "미래옥 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2666회 (2026.12.15 (화)) 「쌍두맛차」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2666회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2666회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2666-1",
+      "name": "달과6펜스 베이커리 카페",
+      "desc": "12.15 · 시골빵집"
+    },
+    {
+      "slug": "reallive-2666-3",
+      "name": "월인당",
+      "desc": "12.15 · 나나랜드"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.15 (화) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2666회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-16",
+  "updatedAt": "2026-12-16T04:29:47+09:00"
+}

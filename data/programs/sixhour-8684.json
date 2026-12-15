@@ -1,0 +1,238 @@
+{
+  "slug": "sixhour-8684",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8684회 12월 15일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 15일 8684회 방송 맛집·장소",
+  "shortName": "12.15 6시 내고향 8684회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.15 (화) · 8684회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8684.jpg",
+  "thumb": "/img/sixhour-8684.jpg",
+  "badges": [
+    "8684회 · 12.15",
+    "4곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8684회"
+    ],
+    [
+      "방송일",
+      "2026.12.15 (화)"
+    ],
+    [
+      "소개된 곳",
+      "4곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "1곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.15 (화) KBS 1TV 6시 내고향 8684회에 나온 곳은 <b>4곳</b>입니다. <b>아리랑전복</b>, <b>무섬마을</b>, <b>만죽재</b>, <b>매봉산 원추리숲</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8684회 다시보기",
+      "sub": "KBS 공식 · 12.15 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215307-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11465"
+    }
+  ],
+  "quick": [
+    {
+      "label": "무섬마을",
+      "url": "/sixhour-8684-1/",
+      "kind": "map"
+    },
+    {
+      "label": "만죽재",
+      "url": "/sixhour-8684-2/",
+      "kind": "map"
+    },
+    {
+      "label": "매봉산 원추리숲",
+      "url": "/sixhour-8684-3/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 15일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8684회 KBS 방송정보에 올라온 곳은 4곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "아리랑전복",
+            "전복",
+            "—",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8684-1/\">무섬마을</a>",
+            "마을",
+            "경북 영주시 문수면 수도리 229-2",
+            "054-638-1127"
+          ],
+          [
+            "<a href=\"/sixhour-8684-2/\">만죽재</a>",
+            "고택 숙박",
+            "경북 영주시 문수면 무섬로 234번길 11-10 만죽재 고택",
+            "054-638-1127 / 010-5293-4010"
+          ],
+          [
+            "<a href=\"/sixhour-8684-3/\">매봉산 원추리숲</a>",
+            "명소",
+            "강원 태백 적각동 137-50 심수령휴게소 인근",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8684.jpg",
+          "cap": "6시 내고향 8684회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215307-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8684회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8684회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215307-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11465"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.15 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "보양식의 명불허전 - 전남광주통합특별시 진도",
+            "아리랑전복"
+          ],
+          [
+            "추억 복원소, 외나무다리에 담긴 360년 추억 - 경북 영주",
+            "<a href=\"/sixhour-8684-1/\">무섬마을</a>, <a href=\"/sixhour-8684-2/\">만죽재</a>"
+          ],
+          [
+            "달려라 고향버스, 강원 태백",
+            "<a href=\"/sixhour-8684-3/\">매봉산 원추리숲</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.15 6시 내고향 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8684-3/\">매봉산 원추리숲</a>",
+            "가는 방법: 삼수령휴게소에 주차 후 차량 차단기(바리케이드)까지 도보 이동."
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8684회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8684회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215307-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8684회(12월 15일)에 나온 곳은 어디인가요?",
+      "a": "무섬마을(경북 영주시), 만죽재(경북 영주시), 매봉산 원추리숲(강원 태백)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8684회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8684회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8684-1",
+      "name": "무섬마을",
+      "desc": "12.15 · 마을"
+    },
+    {
+      "slug": "sixhour-8684-2",
+      "name": "만죽재",
+      "desc": "12.15 · 고택 숙박"
+    },
+    {
+      "slug": "sixhour-8684-3",
+      "name": "매봉산 원추리숲",
+      "desc": "12.15 · 명소"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.15 (화)) · KBS 공식 회차 데이터(8684회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-16",
+  "updatedAt": "2026-12-16T04:29:47+09:00"
+}

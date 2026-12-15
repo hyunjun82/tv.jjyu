@@ -1,0 +1,231 @@
+{
+  "slug": "reallive-2666",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2666회 12월 15일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 15일 2666회 방송 맛집·장소",
+  "shortName": "12.15 생생정보 2666회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.15 (화) · 2666회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2666.jpg",
+  "thumb": "/img/reallive-2666.jpg",
+  "badges": [
+    "2666회 · 12.15",
+    "6곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2666회"
+    ],
+    [
+      "방송일",
+      "2026.12.15 (화)"
+    ],
+    [
+      "소개된 곳",
+      "6곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.15 (화) KBS 2TV 생생정보 2666회에 나온 곳은 <b>6곳</b>입니다. <b>달과6펜스 베이커리 카페</b>, <b>미래옥</b>, <b>딸기체험농장 <치유앤 농장></b>, <b>삼성낙지칼국수</b>, <b>첫걸음요트</b>, <b>월인당</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2666회 다시보기",
+      "sub": "KBS 공식 · 12.15 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227102-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11465"
+    }
+  ],
+  "quick": [
+    {
+      "label": "달과6펜스 베이커리 카페",
+      "url": "/reallive-2666-1/",
+      "kind": "map"
+    },
+    {
+      "label": "미래옥",
+      "url": "/reallive-2666-2/",
+      "kind": "map"
+    },
+    {
+      "label": "월인당",
+      "url": "/reallive-2666-3/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 15일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2666회 KBS 방송정보에 올라온 곳은 6곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2666-1/\">달과6펜스 베이커리 카페</a>",
+            "시골빵집",
+            "경기도 가평군 청평면 상지로 107",
+            "070-4124-2577"
+          ],
+          [
+            "<a href=\"/reallive-2666-2/\">미래옥</a>",
+            "쌍두맛차",
+            "서울특별시 강남구 선릉로129길 25 1층",
+            "0507-1409-7288"
+          ],
+          [
+            "딸기체험농장 <치유앤 농장>",
+            "해피 벌(고)쓰(고)데이",
+            "—",
+            "050-6451-1482"
+          ],
+          [
+            "삼성낙지칼국수",
+            "해피 벌(고)쓰(고)데이",
+            "—",
+            "031-356-9077"
+          ],
+          [
+            "첫걸음요트",
+            "해피 벌(고)쓰(고)데이",
+            "—",
+            "0507-1489-0080"
+          ],
+          [
+            "<a href=\"/reallive-2666-3/\">월인당</a>",
+            "나나랜드",
+            "전남광주통합특별시 영암군 군서면 모정1길 37-11 월인당",
+            "0507-1324-3252"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2666.jpg",
+          "cap": "2TV 생생정보 2666회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227102-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2666회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2666회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227102-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11465"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.15 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "시골빵집 - 불맛 가득~! 수제 화덕빵집",
+            "<a href=\"/reallive-2666-1/\">달과6펜스 베이커리 카페</a>"
+          ],
+          [
+            "쌍두맛차 - 한우의 맛있는 두 얼굴! 미나리곰탕 vs 능이수육전골",
+            "<a href=\"/reallive-2666-2/\">미래옥</a>"
+          ],
+          [
+            "해피 벌(고)쓰(고)데이 - 코미디언 서태훈의 화성특례시",
+            "딸기체험농장 <치유앤 농장>, 삼성낙지칼국수, 첫걸음요트"
+          ],
+          [
+            "나나랜드 - 효자 부부의 한옥 일기",
+            "<a href=\"/reallive-2666-3/\">월인당</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2666회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2666회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227102-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2666회(12월 15일)에 나온 곳은 어디인가요?",
+      "a": "달과6펜스 베이커리 카페(경기도 가평군), 미래옥(서울특별시 강남구), 월인당(전남광주통합특별시 영암군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2666회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2666회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2666-1",
+      "name": "달과6펜스 베이커리 카페",
+      "desc": "12.15 · 시골빵집"
+    },
+    {
+      "slug": "reallive-2666-2",
+      "name": "미래옥",
+      "desc": "12.15 · 쌍두맛차"
+    },
+    {
+      "slug": "reallive-2666-3",
+      "name": "월인당",
+      "desc": "12.15 · 나나랜드"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.15 (화)) · KBS 공식 회차 데이터(2666회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-16",
+  "updatedAt": "2026-12-16T04:29:47+09:00"
+}
