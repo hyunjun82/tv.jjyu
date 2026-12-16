@@ -1,0 +1,241 @@
+{
+  "slug": "sixhour-8685",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8685회 12월 16일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 16일 8685회 방송 맛집·장소",
+  "shortName": "12.16 6시 내고향 8685회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.16 (수) · 8685회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8685.jpg",
+  "thumb": "/img/sixhour-8685.jpg",
+  "badges": [
+    "8685회 · 12.16",
+    "5곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8685회"
+    ],
+    [
+      "방송일",
+      "2026.12.16 (수)"
+    ],
+    [
+      "소개된 곳",
+      "5곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.16 (수) KBS 1TV 6시 내고향 8685회에 나온 곳은 <b>5곳</b>입니다. <b>보리암</b>, <b>이어 어촌체험 휴양마을</b>, <b>배가네멸치쌈밥 남해본점</b>, <b>모리카세</b>, <b>천 원의 국수</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8685회 다시보기",
+      "sub": "KBS 공식 · 12.16 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215308-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11466"
+    }
+  ],
+  "quick": [
+    {
+      "label": "보리암",
+      "url": "/sixhour-8685-1/",
+      "kind": "map"
+    },
+    {
+      "label": "이어 어촌체험 휴양마을",
+      "url": "/sixhour-8685-2/",
+      "kind": "map"
+    },
+    {
+      "label": "배가네멸치쌈밥 남해본점",
+      "url": "/sixhour-8685-3/",
+      "kind": "map"
+    },
+    {
+      "label": "모리카세",
+      "url": "/sixhour-8685-4/",
+      "kind": "map"
+    },
+    {
+      "label": "천 원의 국수",
+      "url": "/sixhour-8685-5/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 16일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8685회 KBS 방송정보에 올라온 곳은 5곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8685-1/\">보리암</a>",
+            "별 볼 일 있는 여행 고향투어",
+            "경남 남해군 상주면 보리암로 665",
+            "055-862-6115"
+          ],
+          [
+            "<a href=\"/sixhour-8685-2/\">이어 어촌체험 휴양마을</a>",
+            "휴양마을",
+            "경남 남해군 고현면 남해대로3100번길 65",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8685-3/\">배가네멸치쌈밥 남해본점</a>",
+            "멸치쌈밥 식당",
+            "경남 남해군 삼동면 동부대로 1773",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8685-4/\">모리카세</a>",
+            "대게 식당",
+            "경북 포항시 남구 구룡포읍 하정로 62 2동 1층",
+            "054-282-7778 / 0507-1367-7848"
+          ],
+          [
+            "<a href=\"/sixhour-8685-5/\">천 원의 국수</a>",
+            "국수 식당",
+            "강원 춘천시 소양고개길 14 1층",
+            "0507-1300-1694"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8685.jpg",
+          "cap": "6시 내고향 8685회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215308-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8685회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8685회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215308-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11466"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.16 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "별 볼 일 있는 여행 고향투어 - 남해는 겨울이 맛있다",
+            "<a href=\"/sixhour-8685-1/\">보리암</a>, <a href=\"/sixhour-8685-2/\">이어 어촌체험 휴양마을</a>, <a href=\"/sixhour-8685-3/\">배가네멸치쌈밥 남해본점</a>"
+          ],
+          [
+            "수요일엔 수산물 - 겨울엔 대게가 대세",
+            "<a href=\"/sixhour-8685-4/\">모리카세</a>"
+          ],
+          [
+            "고향을 부탁해 오!만정 - 한 땀, 한 땀 정(情) 깁다 1부",
+            "<a href=\"/sixhour-8685-5/\">천 원의 국수</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8685회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8685회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215308-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8685회(12월 16일)에 나온 곳은 어디인가요?",
+      "a": "보리암(경남 남해군), 이어 어촌체험 휴양마을(경남 남해군), 배가네멸치쌈밥 남해본점(경남 남해군), 모리카세(경북 포항시), 천 원의 국수(강원 춘천시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8685회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8685회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8685-1",
+      "name": "보리암",
+      "desc": "12.16 · 별 볼 일 있는 여행 고향투어"
+    },
+    {
+      "slug": "sixhour-8685-2",
+      "name": "이어 어촌체험 휴양마을",
+      "desc": "12.16 · 휴양마을"
+    },
+    {
+      "slug": "sixhour-8685-3",
+      "name": "배가네멸치쌈밥 남해본점",
+      "desc": "12.16 · 멸치쌈밥 식당"
+    },
+    {
+      "slug": "sixhour-8685-4",
+      "name": "모리카세",
+      "desc": "12.16 · 대게 식당"
+    },
+    {
+      "slug": "sixhour-8685-5",
+      "name": "천 원의 국수",
+      "desc": "12.16 · 국수 식당"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.16 (수)) · KBS 공식 회차 데이터(8685회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-16",
+  "updatedAt": "2026-12-16T20:43:05+09:00"
+}

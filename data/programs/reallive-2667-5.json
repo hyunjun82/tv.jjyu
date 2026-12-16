@@ -1,0 +1,338 @@
+{
+  "slug": "reallive-2667-5",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 한국전통음식연구소 서울 종로구 위치 전화번호 12월 16일",
+  "name": "한국전통음식연구소",
+  "shortName": "한국전통음식연구소",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.16 (수) 방송 · 음식 X-파일",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2667.jpg",
+  "thumb": "/img/reallive-2667.jpg",
+  "badges": [
+    "2667회 · 12.16",
+    "음식 X-파일",
+    "서울 종로구"
+  ],
+  "facts": [
+    [
+      "상호",
+      "한국전통음식연구소"
+    ],
+    [
+      "지역",
+      "서울 종로구"
+    ],
+    [
+      "주소",
+      "서울 종로구 돈화문로 71"
+    ],
+    [
+      "전화",
+      "02-741-5411"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2667회 (2026.12.16 (수))"
+    ],
+    [
+      "코너",
+      "음식 X-파일"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>한국전통음식연구소</b>는 2026.12.16 (수) KBS 2TV 생생정보 2667회 「음식 X-파일」(알찬 국민 식재료, 달걀) 편에 나온 곳입니다. 주소는 <b>서울 종로구 돈화문로 71</b>, 전화는 <b>02-741-5411</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2667회 다시보기",
+      "sub": "KBS 공식 · 12.16 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227103-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%ED%95%9C%EA%B5%AD%EC%A0%84%ED%86%B5%EC%9D%8C%EC%8B%9D%EC%97%B0%EA%B5%AC%EC%86%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "02-741-5411",
+      "url": "tel:027415411"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11466",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%ED%95%9C%EA%B5%AD%EC%A0%84%ED%86%B5%EC%9D%8C%EC%8B%9D%EC%97%B0%EA%B5%AC%EC%86%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "한국전통음식연구소 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.16 (수) KBS 2TV 생생정보 2667회 「음식 X-파일」(알찬 국민 식재료, 달걀) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.16 (수)"
+          ],
+          [
+            "회차",
+            "2667회"
+          ],
+          [
+            "코너",
+            "음식 X-파일"
+          ],
+          [
+            "코너 제목",
+            "알찬 국민 식재료, 달걀"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2667.jpg",
+          "cap": "2TV 생생정보 2667회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227103-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2667회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2667회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227103-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11466"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "한국전통음식연구소 위치·주소·전화번호는?",
+      "lead": "주소는 서울 종로구 돈화문로 71입니다. 전화는 02-741-5411입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "한국전통음식연구소"
+          ],
+          [
+            "주소",
+            "서울 종로구 돈화문로 71"
+          ],
+          [
+            "지역",
+            "서울 종로구"
+          ],
+          [
+            "전화",
+            "02-741-5411"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%ED%95%9C%EA%B5%AD%EC%A0%84%ED%86%B5%EC%9D%8C%EC%8B%9D%EC%97%B0%EA%B5%AC%EC%86%8C%20%EC%84%9C%EC%9A%B8%20%EC%A2%85%EB%A1%9C%EA%B5%AC"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "02-741-5411",
+          "url": "tel:027415411"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.16 방송 전체",
+      "heading": "12.16 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2667회 KBS 방송정보에 올라온 곳은 모두 14곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2667-1/\">1982성북동왕돈까스</a>",
+            "에스앤에스 화제 영상",
+            "경기 고양시 덕양구 충장로282번길 128 1층"
+          ],
+          [
+            "<a href=\"/reallive-2667-2/\">소먹날소한마리정육식당 망우본점</a>",
+            "장사의 신",
+            "서울 중랑구 용마산로115길 76"
+          ],
+          [
+            "<a href=\"/reallive-2667-3/\">등고개농장</a>",
+            "음식 X-파일",
+            "충북 청주시 상당구 남일면 교육원로 11"
+          ],
+          [
+            "<a href=\"/reallive-2667-4/\">고기구이</a>",
+            "서울고기집",
+            "서울 중구 남대문로9길 12 나전빌딩 1층"
+          ],
+          [
+            "<a href=\"/reallive-2667-5/\">한국전통음식연구소</a>",
+            "음식 X-파일",
+            "서울 종로구 돈화문로 71"
+          ],
+          [
+            "<a href=\"/reallive-2667-6/\">양식, 브런치</a>",
+            "헤미안",
+            "서울 용산구 녹사평대로 250 103호"
+          ],
+          [
+            "<a href=\"/reallive-2667-7/\">문경새재도립공원</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경북 문경시 문경읍 새재로 932"
+          ],
+          [
+            "<a href=\"/reallive-2667-8/\">문경사과빵새재샌드</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경북 문경시 문경읍 새재로 896 1층"
+          ],
+          [
+            "<a href=\"/reallive-2667-9/\">문경대하리소나무</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경북 문경시 산북면 대하리"
+          ],
+          [
+            "<a href=\"/reallive-2667-10/\">하리3리 마을</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경북 문경시 문경읍 하리"
+          ],
+          [
+            "<a href=\"/reallive-2667-11/\">문경레저투어산악바이크</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경북 문경시 마성면 진남3길 6 문경레저투어"
+          ],
+          [
+            "<a href=\"/reallive-2667-12/\">봉천사</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경북 문경시 호계면 봉서2길 201"
+          ],
+          [
+            "<a href=\"/reallive-2667-13/\">황장목 거북바위</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경북 문경시 동로면"
+          ],
+          [
+            "우브인테리어필름",
+            "힘쓰니까 청춘이다",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.16 생생정보 총정리",
+          "url": "/reallive-2667/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "한국전통음식연구소 위치는 어디인가요?",
+      "a": "서울 종로구 돈화문로 71입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "한국전통음식연구소 전화번호는 몇 번인가요?",
+      "a": "02-741-5411입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "한국전통음식연구소 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2667회 (2026.12.16 (수)) 「음식 X-파일」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2667회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2667회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2667-1",
+      "name": "1982성북동왕돈까스",
+      "desc": "12.16 · 에스앤에스 화제 영상"
+    },
+    {
+      "slug": "reallive-2667-2",
+      "name": "소먹날소한마리정육식당 망우본점",
+      "desc": "12.16 · 장사의 신"
+    },
+    {
+      "slug": "reallive-2667-3",
+      "name": "등고개농장",
+      "desc": "12.16 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2667-4",
+      "name": "고기구이",
+      "desc": "12.16 · 서울고기집"
+    },
+    {
+      "slug": "reallive-2667-6",
+      "name": "양식, 브런치",
+      "desc": "12.16 · 헤미안"
+    },
+    {
+      "slug": "reallive-2667-7",
+      "name": "문경새재도립공원",
+      "desc": "12.16 · 미스터Lee의 사진 한 컷, 대한민국"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.16 (수) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2667회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-16",
+  "updatedAt": "2026-12-16T20:43:05+09:00"
+}
