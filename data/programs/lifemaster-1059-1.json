@@ -1,0 +1,216 @@
+{
+  "slug": "lifemaster-1059-1",
+  "type": "place",
+  "category": "맛집",
+  "series": "생활의 달인",
+  "seriesSlug": "lifemaster",
+  "program": "lifemaster",
+  "title": "생활의 달인 *<금곡반점 파주 위치 주소 12월 14일",
+  "name": "*<금곡반점",
+  "shortName": "*<금곡반점",
+  "subtitle": "",
+  "channel": "SBS 생활의 달인",
+  "airtime": "2026.12.14 (월) 방송 · 은둔식달 – 파주 3대 중식당 옛날 탕수육 달인",
+  "status": "방송 가게",
+  "backdrop": "/img/lifemaster-1059.jpg",
+  "thumb": "/img/lifemaster-1059.jpg",
+  "badges": [
+    "1059회 · 12.14",
+    "은둔식달 – 파주 3대 중식당 옛날 탕수육 달인",
+    "경기 파주시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "*<금곡반점"
+    ],
+    [
+      "지역",
+      "경기 파주시"
+    ],
+    [
+      "주소",
+      "경기 파주시 법원읍 술이홀로1333번길 25"
+    ],
+    [
+      "방송 메뉴",
+      "파주 3대 중식당 옛날 탕수육"
+    ],
+    [
+      "방송",
+      "SBS 생활의 달인 1059회 (2026.12.14 (월))"
+    ],
+    [
+      "코너",
+      "은둔식달 – 파주 3대 중식당 옛날 탕수육 달인"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>*<금곡반점</b>은 2026.12.14 (월) SBS 생활의 달인 1059회 「은둔식달 – 파주 3대 중식당 옛날 탕수육 달인」 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「파주 3대 중식당 옛날 탕수육」입니다. 주소는 <b>경기 파주시 법원읍 술이홀로1333번길 25</b>입니다.",
+  "ctas": [
+    {
+      "kind": "sbs",
+      "label": "1059회 다시보기",
+      "sub": "SBS 공식 · 12.14 방송",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000641207"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "영업시간 · 메뉴판 확인",
+      "url": "https://map.naver.com/p/search/%2A%3C%EA%B8%88%EA%B3%A1%EB%B0%98%EC%A0%90%20%EA%B2%BD%EA%B8%B0%20%ED%8C%8C%EC%A3%BC%EC%8B%9C"
+    }
+  ],
+  "quick": [
+    {
+      "label": "SBS 공식 방송정보",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7627",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%2A%3C%EA%B8%88%EA%B3%A1%EB%B0%98%EC%A0%90%20%EA%B2%BD%EA%B8%B0%20%ED%8C%8C%EC%A3%BC%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "생활의 달인 다시보기 목록",
+      "url": "https://programs.sbs.co.kr/culture/lifemaster/vods/55733",
+      "kind": "sbs2"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 메뉴",
+      "heading": "*<금곡반점 생활의 달인에 나온 메뉴는 무엇인가요?",
+      "lead": "2026.12.14 (월) 1059회 「은둔식달 – 파주 3대 중식당 옛날 탕수육 달인」 편에서 소개된 메뉴는 「파주 3대 중식당 옛날 탕수육」입니다.",
+      "table": {
+        "head": [
+          "방송 메뉴",
+          "코너",
+          "방송일"
+        ],
+        "rows": [
+          [
+            "파주 3대 중식당 옛날 탕수육",
+            "은둔식달 – 파주 3대 중식당 옛날 탕수육 달인",
+            "2026.12.14 (월)"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/lifemaster-1059.jpg",
+          "cap": "생활의 달인 1059회 (SBS 공식 회차 이미지)",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000641207",
+          "kind": "sbs",
+          "label": "1059회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "sbs",
+          "label": "1059회 다시보기",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/vod/55733/22000641207"
+        },
+        {
+          "kind": "link",
+          "label": "SBS 공식 방송정보 원문",
+          "url": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7627"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "*<금곡반점 위치·주소·전화번호는?",
+      "lead": "주소는 경기 파주시 법원읍 술이홀로1333번길 25입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "*<금곡반점"
+          ],
+          [
+            "주소",
+            "경기 파주시 법원읍 술이홀로1333번길 25"
+          ],
+          [
+            "지역",
+            "경기 파주시"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "영업시간 · 메뉴판 확인",
+          "url": "https://map.naver.com/p/search/%2A%3C%EA%B8%88%EA%B3%A1%EB%B0%98%EC%A0%90%20%EA%B2%BD%EA%B8%B0%20%ED%8C%8C%EC%A3%BC%EC%8B%9C"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.14 방송 전체",
+      "heading": "12.14 생활의 달인에 나온 곳은 어디인가요?",
+      "lead": "1059회에 SBS 방송정보로 올라온 곳은 모두 1곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/lifemaster-1059-1/\">*<금곡반점</a>",
+            "파주 3대 중식당 옛날 탕수육",
+            "경기 파주시 법원읍 술이홀로1333번길 25"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.14 방송 맛집 총정리",
+          "url": "/lifemaster-1059/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "*<금곡반점 위치는 어디인가요?",
+      "a": "경기 파주시 법원읍 술이홀로1333번길 25입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "*<금곡반점 생활의 달인에 나온 메뉴는 무엇인가요?",
+      "a": "파주 3대 중식당 옛날 탕수육입니다."
+    },
+    {
+      "q": "*<금곡반점 방송 날짜와 코너는?",
+      "a": "SBS 생활의 달인 1059회 (2026.12.14 (월)) 「은둔식달 – 파주 3대 중식당 옛날 탕수육 달인」 코너에 나왔습니다."
+    },
+    {
+      "q": "생활의 달인 1059회 다시보기는 어디서 보나요?",
+      "a": "SBS 공식 다시보기에서 볼 수 있습니다. 화면의 「1059회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [],
+  "source": "SBS 생활의 달인 공식 방송정보 게시판(2026.12.14 (월)자: 상호·주소·연락처) · SBS 공식 다시보기(1059회 번호·제목·이미지) · 프로그램 정보(편성)",
+  "imageCredit": "SBS 공식 회차 이미지",
+  "checkedAt": "2026-12-17",
+  "updatedAt": "2026-12-17T14:45:35+09:00"
+}
