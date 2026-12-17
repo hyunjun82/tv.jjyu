@@ -1,0 +1,300 @@
+{
+  "slug": "reallive-2668",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2668회 12월 17일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 17일 2668회 방송 맛집·장소",
+  "shortName": "12.17 생생정보 2668회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.17 (목) · 2668회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2668.jpg",
+  "thumb": "/img/reallive-2668.jpg",
+  "badges": [
+    "2668회 · 12.17",
+    "8곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2668회"
+    ],
+    [
+      "방송일",
+      "2026.12.17 (목)"
+    ],
+    [
+      "소개된 곳",
+      "8곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "1곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.17 (목) KBS 2TV 생생정보 2668회에 나온 곳은 <b>8곳</b>입니다. <b>아귀 잡이</b>, <b>아귀 요리</b>, <b>두리봉시골청국장</b>, <b>찬홈케어</b>, <b>은혜 청과</b>, <b>한림항 -> 비양도</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2668회 다시보기",
+      "sub": "KBS 공식 · 12.17 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227104-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11467"
+    }
+  ],
+  "quick": [
+    {
+      "label": "아귀 잡이",
+      "url": "/reallive-2668-1/",
+      "kind": "map"
+    },
+    {
+      "label": "아귀 요리",
+      "url": "/reallive-2668-2/",
+      "kind": "map"
+    },
+    {
+      "label": "두리봉시골청국장",
+      "url": "/reallive-2668-3/",
+      "kind": "map"
+    },
+    {
+      "label": "찬홈케어",
+      "url": "/reallive-2668-4/",
+      "kind": "map"
+    },
+    {
+      "label": "은혜 청과",
+      "url": "/reallive-2668-5/",
+      "kind": "map"
+    },
+    {
+      "label": "영광문화원",
+      "url": "/reallive-2668-6/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 17일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2668회 KBS 방송정보에 올라온 곳은 8곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2668-1/\">아귀 잡이</a>",
+            "김영곤 선장님",
+            "부산광역시 기장군 장안읍 길천리",
+            "010-3610-0018"
+          ],
+          [
+            "<a href=\"/reallive-2668-2/\">아귀 요리</a>",
+            "지금이 딱~ 제철!",
+            "울산광역시 울주군 온양읍 솔밭1길 17-6 서가네",
+            "052-905-5959"
+          ],
+          [
+            "<a href=\"/reallive-2668-3/\">두리봉시골청국장</a>",
+            "할매~ 밥 됩니까?",
+            "경기 안성시 보개면 보삼로 102",
+            "031-674-8919"
+          ],
+          [
+            "<a href=\"/reallive-2668-4/\">찬홈케어</a>",
+            "독한 인생",
+            "서울시 강서구 화곡로13길 138 1층",
+            "010-9979-3602"
+          ],
+          [
+            "<a href=\"/reallive-2668-5/\">은혜 청과</a>",
+            "과일 가게",
+            "서울시 강서구 348 힐스테이트 상가 107호",
+            "02-3665-2601"
+          ],
+          [
+            "한림항 -> 비양도",
+            "총 8회 운항",
+            "—",
+            "—"
+          ],
+          [
+            "비양도 민박",
+            "한눈에 반했~섬(島)",
+            "—",
+            "010-8660-0782"
+          ],
+          [
+            "<a href=\"/reallive-2668-6/\">영광문화원</a>",
+            "궁금한 건 못 참지",
+            "전남광주 영광군 영광읍 남천리 188-1",
+            "061-351-3255"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2668.jpg",
+          "cap": "2TV 생생정보 2668회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227104-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2668회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2668회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227104-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11467"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.17 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "지금이 딱~ 제철! - 못생겨도 맛은 최고! 겨울 아귀",
+            "<a href=\"/reallive-2668-1/\">아귀 잡이</a>, <a href=\"/reallive-2668-2/\">아귀 요리</a>"
+          ],
+          [
+            "할매~ 밥 됩니까? - 영희 할매의 쥐눈이콩 청국장",
+            "<a href=\"/reallive-2668-3/\">두리봉시골청국장</a>"
+          ],
+          [
+            "독한 인생 - 보일러 배관 청소로 월 매출 천만 원",
+            "<a href=\"/reallive-2668-4/\">찬홈케어</a>, <a href=\"/reallive-2668-5/\">은혜 청과</a>"
+          ],
+          [
+            "한눈에 반했~섬(島) - 최초! 섬 총각, 비행기 타다",
+            "한림항 -> 비양도, 비양도 민박"
+          ],
+          [
+            "궁금한 건 못 참지 - 산에서 캐는 쌀의 정체는?",
+            "<a href=\"/reallive-2668-6/\">영광문화원</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.17 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "한림항 -> 비양도",
+            "2천년호 09: 00/12:00/14:00/15:30<br>비양도호 09: 20/11:20/13:20/15:20"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2668회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2668회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227104-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2668회(12월 17일)에 나온 곳은 어디인가요?",
+      "a": "아귀 잡이(부산광역시 기장군), 아귀 요리(울산광역시 울주군), 두리봉시골청국장(경기 안성시), 찬홈케어(서울시 강서구), 은혜 청과(서울시 강서구), 영광문화원(전남광주 영광군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2668회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2668회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2668-1",
+      "name": "아귀 잡이",
+      "desc": "12.17 · 김영곤 선장님"
+    },
+    {
+      "slug": "reallive-2668-2",
+      "name": "아귀 요리",
+      "desc": "12.17 · 지금이 딱~ 제철!"
+    },
+    {
+      "slug": "reallive-2668-3",
+      "name": "두리봉시골청국장",
+      "desc": "12.17 · 할매~ 밥 됩니까?"
+    },
+    {
+      "slug": "reallive-2668-4",
+      "name": "찬홈케어",
+      "desc": "12.17 · 독한 인생"
+    },
+    {
+      "slug": "reallive-2668-5",
+      "name": "은혜 청과",
+      "desc": "12.17 · 과일 가게"
+    },
+    {
+      "slug": "reallive-2668-6",
+      "name": "영광문화원",
+      "desc": "12.17 · 궁금한 건 못 참지"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.17 (목)) · KBS 공식 회차 데이터(2668회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-17",
+  "updatedAt": "2026-12-17T21:56:16+09:00"
+}

@@ -1,0 +1,218 @@
+{
+  "slug": "table-783",
+  "type": "place",
+  "category": "맛집",
+  "series": "한국인의 밥상",
+  "seriesSlug": "table",
+  "program": "table",
+  "title": "한국인의 밥상 783회 12월 17일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "한국인의 밥상 12월 17일 783회 방송 맛집·장소",
+  "shortName": "12.17 한국인의 밥상 783회",
+  "subtitle": "",
+  "channel": "KBS 1TV 한국인의 밥상",
+  "airtime": "2026.12.17 (목) · 783회",
+  "status": "방송 맛집",
+  "backdrop": "/img/table-783.jpg",
+  "thumb": "/img/table-783.jpg",
+  "badges": [
+    "783회 · 12.17",
+    "3곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 한국인의 밥상 783회"
+    ],
+    [
+      "방송일",
+      "2026.12.17 (목)"
+    ],
+    [
+      "소개된 곳",
+      "3곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.17 (목) KBS 1TV 한국인의 밥상 783회에 나온 곳은 <b>3곳</b>입니다. <b>법주사</b>, <b>소담바리</b>, <b>안동제비원</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "783회 다시보기",
+      "sub": "KBS 공식 · 12.17 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026215905-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11467"
+    }
+  ],
+  "quick": [
+    {
+      "label": "법주사",
+      "url": "/table-783-1/",
+      "kind": "map"
+    },
+    {
+      "label": "소담바리",
+      "url": "/table-783-2/",
+      "kind": "map"
+    },
+    {
+      "label": "안동제비원",
+      "url": "/table-783-3/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 17일 한국인의 밥상에 나온 곳은 어디인가요?",
+      "lead": "783회 KBS 방송정보에 올라온 곳은 3곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/table-783-1/\">법주사</a>",
+            "충청북도 보은군 속리산면",
+            "충북 보은군 속리산면 법주사로 405",
+            "—"
+          ],
+          [
+            "<a href=\"/table-783-2/\">소담바리</a>",
+            "경상북도 예천군 용궁면",
+            "경북 예천군 용궁면 왕의산로 541-6",
+            "010-3548-3467"
+          ],
+          [
+            "<a href=\"/table-783-3/\">안동제비원</a>",
+            "경상북도 안동시 서후면",
+            "경북 안동시 서후면 북평로 116-15",
+            "054-841-2778"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/table-783.jpg",
+          "cap": "한국인의 밥상 783회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026215905-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04",
+          "kind": "kbs",
+          "label": "783회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "783회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026215905-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11467"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.17 한국인의 밥상 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "충청북도 보은군 속리산면",
+            "<a href=\"/table-783-1/\">법주사</a>"
+          ],
+          [
+            "경상북도 예천군 용궁면",
+            "<a href=\"/table-783-2/\">소담바리</a>"
+          ],
+          [
+            "경상북도 안동시 서후면",
+            "<a href=\"/table-783-3/\">안동제비원</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2c",
+      "tab": "방송 내용",
+      "heading": "한국인의 밥상 783회는 어떤 내용인가요?",
+      "lead": "KBS 공식 회차 소개입니다.",
+      "paragraphs": [
+        "[&quot;절이고, 삭히고, 말리고&quot; 겨울을 채우는 맛] 한 해의 끝자락, 농사가 끝나도 어머니들의 일은 끝나지 않았다. 코끝에 스치는 바람이 매서워지기 전에 무청을 엮어 내걸고, 아궁이에 불을 지펴 콩과 팥을 삶고, 장독마다 겨우내 먹을 양식을 채웠다. 그렇게 계절을 저장하는 일은 겨울나기 채비이자 또 다른 맛을 만들어내는 일이기도 했다. 한 해의 끝자락, 겨울 밥상을 든든하게 준비하는 맛의 내력과 인생의 이야기를 만난다."
+      ]
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "한국인의 밥상은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 한국인의 밥상은 매주 목요일 오후 7시 40분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "783회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "783회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026215905-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+        },
+        {
+          "kind": "link",
+          "label": "한국인의 밥상 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/table"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "한국인의 밥상 783회(12월 17일)에 나온 곳은 어디인가요?",
+      "a": "법주사(충북 보은군), 소담바리(경북 예천군), 안동제비원(경북 안동시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "한국인의 밥상 783회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「783회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "table-783-1",
+      "name": "법주사",
+      "desc": "12.17 · 충청북도 보은군 속리산면"
+    },
+    {
+      "slug": "table-783-2",
+      "name": "소담바리",
+      "desc": "12.17 · 경상북도 예천군 용궁면"
+    },
+    {
+      "slug": "table-783-3",
+      "name": "안동제비원",
+      "desc": "12.17 · 경상북도 안동시 서후면"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.17 (목)) · KBS 공식 회차 데이터(783회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-17",
+  "updatedAt": "2026-12-17T21:56:16+09:00"
+}

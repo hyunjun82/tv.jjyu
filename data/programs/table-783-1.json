@@ -1,0 +1,235 @@
+{
+  "slug": "table-783-1",
+  "type": "place",
+  "category": "맛집",
+  "series": "한국인의 밥상",
+  "seriesSlug": "table",
+  "program": "table",
+  "title": "한국인의 밥상 법주사 보은 위치 주소 12월 17일",
+  "name": "법주사",
+  "shortName": "법주사",
+  "subtitle": "",
+  "channel": "KBS 1TV 한국인의 밥상",
+  "airtime": "2026.12.17 (목) 방송 · 충청북도 보은군 속리산면",
+  "status": "방송 장소",
+  "backdrop": "/img/table-783.jpg",
+  "thumb": "/img/table-783.jpg",
+  "badges": [
+    "783회 · 12.17",
+    "충청북도 보은군 속리산면",
+    "충북 보은군"
+  ],
+  "facts": [
+    [
+      "상호",
+      "법주사"
+    ],
+    [
+      "지역",
+      "충북 보은군"
+    ],
+    [
+      "주소",
+      "충북 보은군 속리산면 법주사로 405"
+    ],
+    [
+      "방송",
+      "KBS 1TV 한국인의 밥상 783회 (2026.12.17 (목))"
+    ],
+    [
+      "코너",
+      "충청북도 보은군 속리산면"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>법주사</b>는 2026.12.17 (목) KBS 1TV 한국인의 밥상 783회 「충청북도 보은군 속리산면」 편에 나온 곳입니다. 주소는 <b>충북 보은군 속리산면 법주사로 405</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "783회 다시보기",
+      "sub": "KBS 공식 · 12.17 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026215905-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%B2%95%EC%A3%BC%EC%82%AC%20%EC%B6%A9%EB%B6%81%20%EB%B3%B4%EC%9D%80%EA%B5%B0"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11467",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%B2%95%EC%A3%BC%EC%82%AC%20%EC%B6%A9%EB%B6%81%20%EB%B3%B4%EC%9D%80%EA%B5%B0",
+      "kind": "map"
+    },
+    {
+      "label": "한국인의 밥상 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/table",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "법주사 한국인의 밥상 어느 코너에 나왔나요?",
+      "lead": "2026.12.17 (목) KBS 1TV 한국인의 밥상 783회 「충청북도 보은군 속리산면」 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.17 (목)"
+          ],
+          [
+            "회차",
+            "783회"
+          ],
+          [
+            "코너",
+            "충청북도 보은군 속리산면"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/table-783.jpg",
+          "cap": "한국인의 밥상 783회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026215905-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04",
+          "kind": "kbs",
+          "label": "783회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "783회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/table/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2010-1657&program_id=PS-2026215905-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11467"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "법주사 위치·주소·전화번호는?",
+      "lead": "주소는 충북 보은군 속리산면 법주사로 405입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "법주사"
+          ],
+          [
+            "주소",
+            "충북 보은군 속리산면 법주사로 405"
+          ],
+          [
+            "지역",
+            "충북 보은군"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%B2%95%EC%A3%BC%EC%82%AC%20%EC%B6%A9%EB%B6%81%20%EB%B3%B4%EC%9D%80%EA%B5%B0"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.17 방송 전체",
+      "heading": "12.17 한국인의 밥상에 나온 곳은 어디인가요?",
+      "lead": "783회 KBS 방송정보에 올라온 곳은 모두 3곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/table-783-1/\">법주사</a>",
+            "충청북도 보은군 속리산면",
+            "충북 보은군 속리산면 법주사로 405"
+          ],
+          [
+            "<a href=\"/table-783-2/\">소담바리</a>",
+            "경상북도 예천군 용궁면",
+            "경북 예천군 용궁면 왕의산로 541-6"
+          ],
+          [
+            "<a href=\"/table-783-3/\">안동제비원</a>",
+            "경상북도 안동시 서후면",
+            "경북 안동시 서후면 북평로 116-15"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.17 한국인의 밥상 총정리",
+          "url": "/table-783/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "법주사 위치는 어디인가요?",
+      "a": "충북 보은군 속리산면 법주사로 405입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "법주사 방송 날짜와 코너는?",
+      "a": "KBS 1TV 한국인의 밥상 783회 (2026.12.17 (목)) 「충청북도 보은군 속리산면」 코너에 나왔습니다."
+    },
+    {
+      "q": "한국인의 밥상 783회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「783회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "table-783-2",
+      "name": "소담바리",
+      "desc": "12.17 · 경상북도 예천군 용궁면"
+    },
+    {
+      "slug": "table-783-3",
+      "name": "안동제비원",
+      "desc": "12.17 · 경상북도 안동시 서후면"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.17 (목) 한국인의 밥상 취재 연락처) · KBS 공식 회차 데이터(783회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-17",
+  "updatedAt": "2026-12-17T21:56:16+09:00"
+}
