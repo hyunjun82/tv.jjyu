@@ -1,0 +1,305 @@
+{
+  "slug": "sixhour-8687-4",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 약초와버섯골식당 산청 식당 위치 전화번호 12월 18일",
+  "name": "약초와버섯골식당",
+  "shortName": "약초와버섯골식당",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.18 (금) 방송 · 미리 맛본 식당 미식당",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8687.jpg",
+  "thumb": "/img/sixhour-8687.jpg",
+  "badges": [
+    "8687회 · 12.18",
+    "미리 맛본 식당 미식당",
+    "경상남도 산청군"
+  ],
+  "facts": [
+    [
+      "상호",
+      "약초와버섯골식당"
+    ],
+    [
+      "방송 메뉴",
+      "식당"
+    ],
+    [
+      "지역",
+      "경상남도 산청군"
+    ],
+    [
+      "주소",
+      "경상남도 산청군 금서면 동의보감로555번길 35"
+    ],
+    [
+      "전화",
+      "055-973-4479"
+    ],
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8687회 (2026.12.18 (금))"
+    ],
+    [
+      "코너",
+      "미리 맛본 식당 미식당"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>약초와버섯골식당</b>은 2026.12.18 (금) KBS 1TV 6시 내고향 8687회 「미리 맛본 식당 미식당」(산청의 겨울 보양식) 편에 나온 곳입니다. 방송 메뉴는 「식당」입니다. 주소는 <b>경상남도 산청군 금서면 동의보감로555번길 35</b>, 전화는 <b>055-973-4479</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8687회 다시보기",
+      "sub": "KBS 공식 · 12.18 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215311-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%95%BD%EC%B4%88%EC%99%80%EB%B2%84%EC%84%AF%EA%B3%A8%EC%8B%9D%EB%8B%B9%20%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%82%B0%EC%B2%AD%EA%B5%B0"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "055-973-4479",
+      "url": "tel:0559734479"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11468",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%95%BD%EC%B4%88%EC%99%80%EB%B2%84%EC%84%AF%EA%B3%A8%EC%8B%9D%EB%8B%B9%20%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%82%B0%EC%B2%AD%EA%B5%B0",
+      "kind": "map"
+    },
+    {
+      "label": "6시 내고향 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "약초와버섯골식당 6시 내고향 어느 코너에 나왔나요?",
+      "lead": "2026.12.18 (금) KBS 1TV 6시 내고향 8687회 「미리 맛본 식당 미식당」(산청의 겨울 보양식) 편에 나온 곳입니다. 방송에서 소개된 메뉴는 「식당」입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.18 (금)"
+          ],
+          [
+            "회차",
+            "8687회"
+          ],
+          [
+            "코너",
+            "미리 맛본 식당 미식당"
+          ],
+          [
+            "코너 제목",
+            "산청의 겨울 보양식"
+          ],
+          [
+            "방송 메뉴",
+            "식당"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8687.jpg",
+          "cap": "6시 내고향 8687회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215311-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8687회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8687회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026215311-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11468"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "약초와버섯골식당 위치·주소·전화번호는?",
+      "lead": "주소는 경상남도 산청군 금서면 동의보감로555번길 35입니다. 전화는 055-973-4479입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "약초와버섯골식당"
+          ],
+          [
+            "주소",
+            "경상남도 산청군 금서면 동의보감로555번길 35"
+          ],
+          [
+            "지역",
+            "경상남도 산청군"
+          ],
+          [
+            "전화",
+            "055-973-4479"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%95%BD%EC%B4%88%EC%99%80%EB%B2%84%EC%84%AF%EA%B3%A8%EC%8B%9D%EB%8B%B9%20%EA%B2%BD%EC%83%81%EB%82%A8%EB%8F%84%20%EC%82%B0%EC%B2%AD%EA%B5%B0"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "055-973-4479",
+          "url": "tel:0559734479"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.18 방송 전체",
+      "heading": "12.18 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8687회 KBS 방송정보에 올라온 곳은 모두 6곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8687-1/\">농업회사법인 주식회사 공주팜</a>",
+            "알밤 약과, 알밤 오란다, 알밤 강정바 구입",
+            "충청남도 공주시 반포면 반포초교길 175"
+          ],
+          [
+            "<a href=\"/sixhour-8687-2/\">하루카페&밤떡명가</a>",
+            "알밤 떡, 밤 라테 구입",
+            "충청남도 공주시 백미고을길 5-11"
+          ],
+          [
+            "<a href=\"/sixhour-8687-3/\">전북특별자치도 임실군 삼계면 학정마을</a>",
+            "마을",
+            "전북특별자치도 임실군 삼계면 학정3길 56"
+          ],
+          [
+            "<a href=\"/sixhour-8687-4/\">약초와버섯골식당</a>",
+            "식당",
+            "경상남도 산청군 금서면 동의보감로555번길 35"
+          ],
+          [
+            "<a href=\"/sixhour-8687-5/\">김연순댄스스쿨</a>",
+            "댄스 교습소",
+            "경기 부천시 소사구 경인로 556"
+          ],
+          [
+            "<a href=\"/sixhour-8687-6/\">이로운 밥상</a>",
+            "식당",
+            "서울 서대문구 연대동문길 27-6 2층"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.18 6시 내고향 총정리",
+          "url": "/sixhour-8687/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "약초와버섯골식당 위치는 어디인가요?",
+      "a": "경상남도 산청군 금서면 동의보감로555번길 35입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "약초와버섯골식당 전화번호는 몇 번인가요?",
+      "a": "055-973-4479입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "약초와버섯골식당 6시 내고향에 나온 메뉴는 무엇인가요?",
+      "a": "식당입니다."
+    },
+    {
+      "q": "약초와버섯골식당 방송 날짜와 코너는?",
+      "a": "KBS 1TV 6시 내고향 8687회 (2026.12.18 (금)) 「미리 맛본 식당 미식당」 코너에 나왔습니다."
+    },
+    {
+      "q": "6시 내고향 8687회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8687회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8687-1",
+      "name": "농업회사법인 주식회사 공주팜",
+      "desc": "12.18 · 알밤 약과, 알밤 오란다, 알밤 강정바 구입"
+    },
+    {
+      "slug": "sixhour-8687-2",
+      "name": "하루카페&밤떡명가",
+      "desc": "12.18 · 알밤 떡, 밤 라테 구입"
+    },
+    {
+      "slug": "sixhour-8687-3",
+      "name": "전북특별자치도 임실군 삼계면 학정마을",
+      "desc": "12.18 · 마을"
+    },
+    {
+      "slug": "sixhour-8687-5",
+      "name": "김연순댄스스쿨",
+      "desc": "12.18 · 댄스 교습소"
+    },
+    {
+      "slug": "sixhour-8687-6",
+      "name": "이로운 밥상",
+      "desc": "12.18 · 식당"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.18 (금) 6시 내고향 취재 연락처) · KBS 공식 회차 데이터(8687회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-18",
+  "updatedAt": "2026-12-18T21:36:43+09:00"
+}

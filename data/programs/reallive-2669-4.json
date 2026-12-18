@@ -1,0 +1,328 @@
+{
+  "slug": "reallive-2669-4",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 고려제과 아산 위치 전화번호 12월 18일",
+  "name": "고려제과",
+  "shortName": "고려제과",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.18 (금) 방송 · 요즘 시장 24시",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2669.jpg",
+  "thumb": "/img/reallive-2669.jpg",
+  "badges": [
+    "2669회 · 12.18",
+    "요즘 시장 24시",
+    "충청남도 아산시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "고려제과"
+    ],
+    [
+      "지역",
+      "충청남도 아산시"
+    ],
+    [
+      "주소",
+      "충청남도 아산시 시장길 8"
+    ],
+    [
+      "전화",
+      "041-546-4768"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2669회 (2026.12.18 (금))"
+    ],
+    [
+      "코너",
+      "요즘 시장 24시"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>고려제과</b>는 2026.12.18 (금) KBS 2TV 생생정보 2669회 「요즘 시장 24시」(넉넉한 인심에 추위 녹이는 온양온천전통시장) 편에 나온 곳입니다. 주소는 <b>충청남도 아산시 시장길 8</b>, 전화는 <b>041-546-4768</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2669회 다시보기",
+      "sub": "KBS 공식 · 12.18 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227105-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EA%B3%A0%EB%A0%A4%EC%A0%9C%EA%B3%BC%20%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "041-546-4768",
+      "url": "tel:0415464768"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11468",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EA%B3%A0%EB%A0%A4%EC%A0%9C%EA%B3%BC%20%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "고려제과 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.18 (금) KBS 2TV 생생정보 2669회 「요즘 시장 24시」(넉넉한 인심에 추위 녹이는 온양온천전통시장) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.18 (금)"
+          ],
+          [
+            "회차",
+            "2669회"
+          ],
+          [
+            "코너",
+            "요즘 시장 24시"
+          ],
+          [
+            "코너 제목",
+            "넉넉한 인심에 추위 녹이는 온양온천전통시장"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2669.jpg",
+          "cap": "2TV 생생정보 2669회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227105-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2669회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2669회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026227105-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11468"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "고려제과 위치·주소·전화번호는?",
+      "lead": "주소는 충청남도 아산시 시장길 8입니다. 전화는 041-546-4768입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "고려제과"
+          ],
+          [
+            "주소",
+            "충청남도 아산시 시장길 8"
+          ],
+          [
+            "지역",
+            "충청남도 아산시"
+          ],
+          [
+            "전화",
+            "041-546-4768"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EA%B3%A0%EB%A0%A4%EC%A0%9C%EA%B3%BC%20%EC%B6%A9%EC%B2%AD%EB%82%A8%EB%8F%84%20%EC%95%84%EC%82%B0%EC%8B%9C"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "041-546-4768",
+          "url": "tel:0415464768"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.18 방송 전체",
+      "heading": "12.18 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2669회 KBS 방송정보에 올라온 곳은 모두 12곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2669-1/\">한우산 별천지</a>",
+            "숙소를 찾아 줘!",
+            "경상남도 의령군 궁류면 한우산길 740 한우산 별천지"
+          ],
+          [
+            "<a href=\"/reallive-2669-2/\">초심회포차</a>",
+            "가격파괴 Why",
+            "전남광주통합특별시 목포시 자유로 50"
+          ],
+          [
+            "<a href=\"/reallive-2669-3/\">미영이네팥죽</a>",
+            "냉이떡볶이",
+            "충청남도 아산시 온궁로 33"
+          ],
+          [
+            "<a href=\"/reallive-2669-4/\">고려제과</a>",
+            "요즘 시장 24시",
+            "충청남도 아산시 시장길 8"
+          ],
+          [
+            "<a href=\"/reallive-2669-5/\">용산식품</a>",
+            "채소",
+            "충청남도 아산시 시장남길 25-2"
+          ],
+          [
+            "<a href=\"/reallive-2669-6/\">채움먹거리</a>",
+            "반찬",
+            "충청남도 아산시 온궁로 33 8호"
+          ],
+          [
+            "<a href=\"/reallive-2669-7/\">대구간송미술관</a>",
+            "장PD의 AI 여행기",
+            "대구광역시 수성구 미술관로 70 대구간송미술관"
+          ],
+          [
+            "<a href=\"/reallive-2669-8/\">청산예술공간</a>",
+            "혁필화",
+            "대구광역시 남구 봉덕동 664-13 청산예술공간"
+          ],
+          [
+            "<a href=\"/reallive-2669-9/\">문화장</a>",
+            "카페",
+            "대구광역시 중구 동성로12길 51 1층-4층루프탑"
+          ],
+          [
+            "<a href=\"/reallive-2669-10/\">울진참가자미</a>",
+            "식당",
+            "대구광역시 수성구 들안로 297"
+          ],
+          [
+            "<a href=\"/reallive-2669-11/\">이월드</a>",
+            "테마파크",
+            "대구광역시 달서구 두류공원로 200 이월드"
+          ],
+          [
+            "유튜브채널 <리엔",
+            "달라야 사는 크리에이터",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.18 생생정보 총정리",
+          "url": "/reallive-2669/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "고려제과 위치는 어디인가요?",
+      "a": "충청남도 아산시 시장길 8입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "고려제과 전화번호는 몇 번인가요?",
+      "a": "041-546-4768입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "고려제과 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2669회 (2026.12.18 (금)) 「요즘 시장 24시」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2669회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2669회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2669-1",
+      "name": "한우산 별천지",
+      "desc": "12.18 · 숙소를 찾아 줘!"
+    },
+    {
+      "slug": "reallive-2669-2",
+      "name": "초심회포차",
+      "desc": "12.18 · 가격파괴 Why"
+    },
+    {
+      "slug": "reallive-2669-3",
+      "name": "미영이네팥죽",
+      "desc": "12.18 · 냉이떡볶이"
+    },
+    {
+      "slug": "reallive-2669-5",
+      "name": "용산식품",
+      "desc": "12.18 · 채소"
+    },
+    {
+      "slug": "reallive-2669-6",
+      "name": "채움먹거리",
+      "desc": "12.18 · 반찬"
+    },
+    {
+      "slug": "reallive-2669-7",
+      "name": "대구간송미술관",
+      "desc": "12.18 · 장PD의 AI 여행기"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.18 (금) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2669회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-18",
+  "updatedAt": "2026-12-18T21:36:43+09:00"
+}
