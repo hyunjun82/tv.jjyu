@@ -1,0 +1,318 @@
+{
+  "slug": "reallive-2671-8",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 보광사 경주 위치 전화번호 12월 22일",
+  "name": "보광사",
+  "shortName": "보광사",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.22 (화) 방송 · 떠나요~ 이야기로(路)",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2671.jpg",
+  "thumb": "/img/reallive-2671.jpg",
+  "badges": [
+    "2671회 · 12.22",
+    "떠나요~ 이야기로(路)",
+    "경상북도 경주시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "보광사"
+    ],
+    [
+      "지역",
+      "경상북도 경주시"
+    ],
+    [
+      "주소",
+      "경상북도 경주시 산내면 대현길 259-6"
+    ],
+    [
+      "전화",
+      "054-751-1408"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2671회 (2026.12.22 (화))"
+    ],
+    [
+      "코너",
+      "떠나요~ 이야기로(路)"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>보광사</b>는 2026.12.22 (화) KBS 2TV 생생정보 2671회 「떠나요~ 이야기로(路)」(동지에 왜 팥죽을 먹을까?) 편에 나온 곳입니다. 주소는 <b>경상북도 경주시 산내면 대현길 259-6</b>, 전화는 <b>054-751-1408</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2671회 다시보기",
+      "sub": "KBS 공식 · 12.22 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229425-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%B3%B4%EA%B4%91%EC%82%AC%20%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B2%BD%EC%A3%BC%EC%8B%9C"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "054-751-1408",
+      "url": "tel:0547511408"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11472",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%B3%B4%EA%B4%91%EC%82%AC%20%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B2%BD%EC%A3%BC%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "보광사 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.22 (화) KBS 2TV 생생정보 2671회 「떠나요~ 이야기로(路)」(동지에 왜 팥죽을 먹을까?) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.22 (화)"
+          ],
+          [
+            "회차",
+            "2671회"
+          ],
+          [
+            "코너",
+            "떠나요~ 이야기로(路)"
+          ],
+          [
+            "코너 제목",
+            "동지에 왜 팥죽을 먹을까?"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2671.jpg",
+          "cap": "2TV 생생정보 2671회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229425-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2671회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2671회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229425-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11472"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "보광사 위치·주소·전화번호는?",
+      "lead": "주소는 경상북도 경주시 산내면 대현길 259-6입니다. 전화는 054-751-1408입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "보광사"
+          ],
+          [
+            "주소",
+            "경상북도 경주시 산내면 대현길 259-6"
+          ],
+          [
+            "지역",
+            "경상북도 경주시"
+          ],
+          [
+            "전화",
+            "054-751-1408"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%B3%B4%EA%B4%91%EC%82%AC%20%EA%B2%BD%EC%83%81%EB%B6%81%EB%8F%84%20%EA%B2%BD%EC%A3%BC%EC%8B%9C"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "054-751-1408",
+          "url": "tel:0547511408"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.22 방송 전체",
+      "heading": "12.22 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2671회 KBS 방송정보에 올라온 곳은 모두 10곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2671-1/\">만천하스카이워크</a>",
+            "생생현장",
+            "충청북도 단양군 적성면 옷바위길 10 만천하스카이워크"
+          ],
+          [
+            "<a href=\"/reallive-2671-2/\">비원쏘가리매운탕 회 소노문 본점</a>",
+            "생생현장",
+            "충청북도 단양군 단양읍 삼봉로 179"
+          ],
+          [
+            "<a href=\"/reallive-2671-3/\">단양 흑마늘 닭강정</a>",
+            "생생현장",
+            "충청북도 단양군 단양읍 도전4길 30 115호 단양흑마늘닭강정"
+          ],
+          [
+            "<a href=\"/reallive-2671-4/\">월화고기 보라매점</a>",
+            "오늘 또 방문: 스타밥집",
+            "서울특별시 관악구 보라매로3길 16"
+          ],
+          [
+            "<a href=\"/reallive-2671-5/\">동궁과 월지</a>",
+            "떠나요~ 이야기로(路)",
+            "경상북도 경주시 원화로 102"
+          ],
+          [
+            "<a href=\"/reallive-2671-6/\">경주 교촌한옥마을</a>",
+            "떠나요~ 이야기로(路)",
+            "경상북도 경주시 교동 71"
+          ],
+          [
+            "<a href=\"/reallive-2671-7/\">교촌가람</a>",
+            "떠나요~ 이야기로(路)",
+            "경상북도 경주시 교촌길 39-11"
+          ],
+          [
+            "<a href=\"/reallive-2671-8/\">보광사</a>",
+            "떠나요~ 이야기로(路)",
+            "경상북도 경주시 산내면 대현길 259-6"
+          ],
+          [
+            "<a href=\"/reallive-2671-9/\">경주계림</a>",
+            "떠나요~ 이야기로(路)",
+            "경상북도 경주시 교동"
+          ],
+          [
+            "<a href=\"/reallive-2671-10/\">첨성대</a>",
+            "떠나요~ 이야기로(路)",
+            "경상북도 경주시 인왕동 839-1"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.22 생생정보 총정리",
+          "url": "/reallive-2671/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "보광사 위치는 어디인가요?",
+      "a": "경상북도 경주시 산내면 대현길 259-6입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "보광사 전화번호는 몇 번인가요?",
+      "a": "054-751-1408입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "보광사 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2671회 (2026.12.22 (화)) 「떠나요~ 이야기로(路)」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2671회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2671회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2671-1",
+      "name": "만천하스카이워크",
+      "desc": "12.22 · 생생현장"
+    },
+    {
+      "slug": "reallive-2671-2",
+      "name": "비원쏘가리매운탕 회 소노문 본점",
+      "desc": "12.22 · 생생현장"
+    },
+    {
+      "slug": "reallive-2671-3",
+      "name": "단양 흑마늘 닭강정",
+      "desc": "12.22 · 생생현장"
+    },
+    {
+      "slug": "reallive-2671-4",
+      "name": "월화고기 보라매점",
+      "desc": "12.22 · 오늘 또 방문: 스타밥집"
+    },
+    {
+      "slug": "reallive-2671-5",
+      "name": "동궁과 월지",
+      "desc": "12.22 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2671-6",
+      "name": "경주 교촌한옥마을",
+      "desc": "12.22 · 떠나요~ 이야기로(路)"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.22 (화) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2671회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-23",
+  "updatedAt": "2026-12-23T01:42:23+09:00"
+}
