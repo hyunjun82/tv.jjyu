@@ -1,0 +1,221 @@
+{
+  "slug": "reallive-2672",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2672회 12월 23일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 23일 2672회 방송 맛집·장소",
+  "shortName": "12.23 생생정보 2672회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.23 (수) · 2672회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2672.jpg",
+  "thumb": "/img/reallive-2672.jpg",
+  "badges": [
+    "2672회 · 12.23",
+    "4곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2672회"
+    ],
+    [
+      "방송일",
+      "2026.12.23 (수)"
+    ],
+    [
+      "소개된 곳",
+      "4곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.23 (수) KBS 2TV 생생정보 2672회에 나온 곳은 <b>4곳</b>입니다. <b>쌈뜰식당</b>, <b>하이원리조트 스키장</b>, <b>명성한우실비</b>, <b>M650 박물관</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2672회 다시보기",
+      "sub": "KBS 공식 · 12.23 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229426-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11473"
+    }
+  ],
+  "quick": [
+    {
+      "label": "쌈뜰식당",
+      "url": "/reallive-2672-1/",
+      "kind": "map"
+    },
+    {
+      "label": "하이원리조트 스키장",
+      "url": "/reallive-2672-2/",
+      "kind": "map"
+    },
+    {
+      "label": "명성한우실비",
+      "url": "/reallive-2672-3/",
+      "kind": "map"
+    },
+    {
+      "label": "M650 박물관",
+      "url": "/reallive-2672-4/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 23일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2672회 KBS 방송정보에 올라온 곳은 4곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2672-1/\">쌈뜰식당</a>",
+            "쌍두맛차",
+            "대구광역시 서구 국채보상로49길 19 1층",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2672-2/\">하이원리조트 스키장</a>",
+            "해피 벌(고)쓰(고)데이",
+            "강원특별자치도 정선군 고한읍 하이원길 424",
+            "1588-7789"
+          ],
+          [
+            "<a href=\"/reallive-2672-3/\">명성한우실비</a>",
+            "해피 벌(고)쓰(고)데이",
+            "강원특별자치도 정선군 사북읍 사북중앙로 23",
+            "033-592-8008"
+          ],
+          [
+            "<a href=\"/reallive-2672-4/\">M650 박물관</a>",
+            "해피 벌(고)쓰(고)데이",
+            "강원특별자치도 정선군 사북읍 하이원길 57-3",
+            "0507-1405-3560"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2672.jpg",
+          "cap": "2TV 생생정보 2672회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229426-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2672회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2672회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229426-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11473"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.23 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "쌍두맛차 - 돼지고기 한 상 대결! 쌈밥 정식 vs 돼지고기 모둠 세트",
+            "<a href=\"/reallive-2672-1/\">쌈뜰식당</a>"
+          ],
+          [
+            "해피 벌(고)쓰(고)데이 - 코미디언 서태훈의 강원특별자치도 정선군",
+            "<a href=\"/reallive-2672-2/\">하이원리조트 스키장</a>, <a href=\"/reallive-2672-3/\">명성한우실비</a>, <a href=\"/reallive-2672-4/\">M650 박물관</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2672회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2672회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229426-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2672회(12월 23일)에 나온 곳은 어디인가요?",
+      "a": "쌈뜰식당(대구광역시 서구), 하이원리조트 스키장(강원특별자치도 정선군), 명성한우실비(강원특별자치도 정선군), M650 박물관(강원특별자치도 정선군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2672회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2672회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2672-1",
+      "name": "쌈뜰식당",
+      "desc": "12.23 · 쌍두맛차"
+    },
+    {
+      "slug": "reallive-2672-2",
+      "name": "하이원리조트 스키장",
+      "desc": "12.23 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2672-3",
+      "name": "명성한우실비",
+      "desc": "12.23 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2672-4",
+      "name": "M650 박물관",
+      "desc": "12.23 · 해피 벌(고)쓰(고)데이"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.23 (수)) · KBS 공식 회차 데이터(2672회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-23",
+  "updatedAt": "2026-12-23T22:40:21+09:00"
+}

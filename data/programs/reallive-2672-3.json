@@ -1,0 +1,273 @@
+{
+  "slug": "reallive-2672-3",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 명성한우실비 정선 위치 전화번호 12월 23일",
+  "name": "명성한우실비",
+  "shortName": "명성한우실비",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.23 (수) 방송 · 해피 벌(고)쓰(고)데이",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2672.jpg",
+  "thumb": "/img/reallive-2672.jpg",
+  "badges": [
+    "2672회 · 12.23",
+    "해피 벌(고)쓰(고)데이",
+    "강원특별자치도 정선군"
+  ],
+  "facts": [
+    [
+      "상호",
+      "명성한우실비"
+    ],
+    [
+      "지역",
+      "강원특별자치도 정선군"
+    ],
+    [
+      "주소",
+      "강원특별자치도 정선군 사북읍 사북중앙로 23"
+    ],
+    [
+      "전화",
+      "033-592-8008"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2672회 (2026.12.23 (수))"
+    ],
+    [
+      "코너",
+      "해피 벌(고)쓰(고)데이"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>명성한우실비</b>는 2026.12.23 (수) KBS 2TV 생생정보 2672회 「해피 벌(고)쓰(고)데이」(코미디언 서태훈의 강원특별자치도 정선군) 편에 나온 곳입니다. 주소는 <b>강원특별자치도 정선군 사북읍 사북중앙로 23</b>, 전화는 <b>033-592-8008</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2672회 다시보기",
+      "sub": "KBS 공식 · 12.23 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229426-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%AA%85%EC%84%B1%ED%95%9C%EC%9A%B0%EC%8B%A4%EB%B9%84%20%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%95%EC%84%A0%EA%B5%B0"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "033-592-8008",
+      "url": "tel:0335928008"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11473",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%AA%85%EC%84%B1%ED%95%9C%EC%9A%B0%EC%8B%A4%EB%B9%84%20%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%95%EC%84%A0%EA%B5%B0",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "명성한우실비 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.23 (수) KBS 2TV 생생정보 2672회 「해피 벌(고)쓰(고)데이」(코미디언 서태훈의 강원특별자치도 정선군) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.23 (수)"
+          ],
+          [
+            "회차",
+            "2672회"
+          ],
+          [
+            "코너",
+            "해피 벌(고)쓰(고)데이"
+          ],
+          [
+            "코너 제목",
+            "코미디언 서태훈의 강원특별자치도 정선군"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2672.jpg",
+          "cap": "2TV 생생정보 2672회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229426-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2672회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2672회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229426-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11473"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "명성한우실비 위치·주소·전화번호는?",
+      "lead": "주소는 강원특별자치도 정선군 사북읍 사북중앙로 23입니다. 전화는 033-592-8008입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "명성한우실비"
+          ],
+          [
+            "주소",
+            "강원특별자치도 정선군 사북읍 사북중앙로 23"
+          ],
+          [
+            "지역",
+            "강원특별자치도 정선군"
+          ],
+          [
+            "전화",
+            "033-592-8008"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%AA%85%EC%84%B1%ED%95%9C%EC%9A%B0%EC%8B%A4%EB%B9%84%20%EA%B0%95%EC%9B%90%ED%8A%B9%EB%B3%84%EC%9E%90%EC%B9%98%EB%8F%84%20%EC%A0%95%EC%84%A0%EA%B5%B0"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "033-592-8008",
+          "url": "tel:0335928008"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.23 방송 전체",
+      "heading": "12.23 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2672회 KBS 방송정보에 올라온 곳은 모두 4곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2672-1/\">쌈뜰식당</a>",
+            "쌍두맛차",
+            "대구광역시 서구 국채보상로49길 19 1층"
+          ],
+          [
+            "<a href=\"/reallive-2672-2/\">하이원리조트 스키장</a>",
+            "해피 벌(고)쓰(고)데이",
+            "강원특별자치도 정선군 고한읍 하이원길 424"
+          ],
+          [
+            "<a href=\"/reallive-2672-3/\">명성한우실비</a>",
+            "해피 벌(고)쓰(고)데이",
+            "강원특별자치도 정선군 사북읍 사북중앙로 23"
+          ],
+          [
+            "<a href=\"/reallive-2672-4/\">M650 박물관</a>",
+            "해피 벌(고)쓰(고)데이",
+            "강원특별자치도 정선군 사북읍 하이원길 57-3"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.23 생생정보 총정리",
+          "url": "/reallive-2672/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "명성한우실비 위치는 어디인가요?",
+      "a": "강원특별자치도 정선군 사북읍 사북중앙로 23입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "명성한우실비 전화번호는 몇 번인가요?",
+      "a": "033-592-8008입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "명성한우실비 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2672회 (2026.12.23 (수)) 「해피 벌(고)쓰(고)데이」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2672회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2672회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2672-1",
+      "name": "쌈뜰식당",
+      "desc": "12.23 · 쌍두맛차"
+    },
+    {
+      "slug": "reallive-2672-2",
+      "name": "하이원리조트 스키장",
+      "desc": "12.23 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2672-4",
+      "name": "M650 박물관",
+      "desc": "12.23 · 해피 벌(고)쓰(고)데이"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.23 (수) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2672회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-23",
+  "updatedAt": "2026-12-23T22:40:21+09:00"
+}
