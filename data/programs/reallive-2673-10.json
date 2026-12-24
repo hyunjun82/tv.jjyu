@@ -1,0 +1,309 @@
+{
+  "slug": "reallive-2673-10",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 남천해변마을 부산 수영구 위치 주소 12월 24일",
+  "name": "남천해변마을",
+  "shortName": "남천해변마을",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.24 (목) 방송 · 미스터Lee의 사진 한 컷, 대한민국",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2673.jpg",
+  "thumb": "/img/reallive-2673.jpg",
+  "badges": [
+    "2673회 · 12.24",
+    "미스터Lee의 사진 한 컷, 대한민국",
+    "부산 수영구"
+  ],
+  "facts": [
+    [
+      "상호",
+      "남천해변마을"
+    ],
+    [
+      "지역",
+      "부산 수영구"
+    ],
+    [
+      "주소",
+      "부산 수영구 남천동"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2673회 (2026.12.24 (목))"
+    ],
+    [
+      "코너",
+      "미스터Lee의 사진 한 컷, 대한민국"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>남천해변마을</b>은 2026.12.24 (목) KBS 2TV 생생정보 2673회 「미스터Lee의 사진 한 컷, 대한민국」(496번째 미션, 부산광역시) 편에 나온 곳입니다. 주소는 <b>부산 수영구 남천동</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2673회 다시보기",
+      "sub": "KBS 공식 · 12.24 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229427-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%82%A8%EC%B2%9C%ED%95%B4%EB%B3%80%EB%A7%88%EC%9D%84%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11474",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%82%A8%EC%B2%9C%ED%95%B4%EB%B3%80%EB%A7%88%EC%9D%84%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "남천해변마을 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.24 (목) KBS 2TV 생생정보 2673회 「미스터Lee의 사진 한 컷, 대한민국」(496번째 미션, 부산광역시) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.24 (목)"
+          ],
+          [
+            "회차",
+            "2673회"
+          ],
+          [
+            "코너",
+            "미스터Lee의 사진 한 컷, 대한민국"
+          ],
+          [
+            "코너 제목",
+            "496번째 미션, 부산광역시"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2673.jpg",
+          "cap": "2TV 생생정보 2673회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229427-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2673회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2673회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229427-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11474"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "남천해변마을 위치·주소·전화번호는?",
+      "lead": "주소는 부산 수영구 남천동입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "남천해변마을"
+          ],
+          [
+            "주소",
+            "부산 수영구 남천동"
+          ],
+          [
+            "지역",
+            "부산 수영구"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%82%A8%EC%B2%9C%ED%95%B4%EB%B3%80%EB%A7%88%EC%9D%84%20%EB%B6%80%EC%82%B0%20%EC%88%98%EC%98%81%EA%B5%AC"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.24 방송 전체",
+      "heading": "12.24 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2673회 KBS 방송정보에 올라온 곳은 모두 13곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2673-1/\">안나의 집</a>",
+            "생생 현장",
+            "경기 성남시 중원구 마지로 28"
+          ],
+          [
+            "<a href=\"/reallive-2673-2/\">미식공간</a>",
+            "장사의 신",
+            "경기 안양시 동안구 인덕원로30번길 18, 2층"
+          ],
+          [
+            "<a href=\"/reallive-2673-3/\">상상빵집</a>",
+            "음식 X-파일 ! 크리스마스의 달콤한 맛, 케이크",
+            "서울 구로구 서해안로26길 7 1, 2층"
+          ],
+          [
+            "<a href=\"/reallive-2673-4/\">이렇게행복할슈가</a>",
+            "음식 X-파일 ! 크리스마스의 달콤한 맛, 케이크",
+            "부산 부산진구 동천로132번길 37 3층"
+          ],
+          [
+            "<a href=\"/reallive-2673-5/\">기장시장</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 기장군 기장읍 대라리 72-3"
+          ],
+          [
+            "<a href=\"/reallive-2673-6/\">할매소피국수</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 기장군 기장읍 읍내로104번길 16 지하 1층"
+          ],
+          [
+            "<a href=\"/reallive-2673-7/\">송정항남방파제등대</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 해운대구 송정동"
+          ],
+          [
+            "<a href=\"/reallive-2673-8/\">민락동 방파제 등대</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 수영구 민락동"
+          ],
+          [
+            "<a href=\"/reallive-2673-9/\">남천해변시장</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 수영구 광안해변로15번길 77 남천해변시장"
+          ],
+          [
+            "<a href=\"/reallive-2673-10/\">남천해변마을</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 수영구 남천동"
+          ],
+          [
+            "<a href=\"/reallive-2673-11/\">해운대블루라인파크</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 해운대구 청사포로 116 청사포정거장"
+          ],
+          [
+            "<a href=\"/reallive-2673-12/\">청사포어항 동방파제등대</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "부산 해운대구 중동 591-21"
+          ],
+          [
+            "<a href=\"/reallive-2673-13/\">그린필드트리</a>",
+            "힘쓰니까 청춘이다",
+            "부산광역시 동구 조방로 48 313호"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.24 생생정보 총정리",
+          "url": "/reallive-2673/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "남천해변마을 위치는 어디인가요?",
+      "a": "부산 수영구 남천동입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "남천해변마을 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2673회 (2026.12.24 (목)) 「미스터Lee의 사진 한 컷, 대한민국」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2673회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2673회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2673-1",
+      "name": "안나의 집",
+      "desc": "12.24 · 생생 현장"
+    },
+    {
+      "slug": "reallive-2673-2",
+      "name": "미식공간",
+      "desc": "12.24 · 장사의 신"
+    },
+    {
+      "slug": "reallive-2673-3",
+      "name": "상상빵집",
+      "desc": "12.24 · 음식 X-파일 ! 크리스마스의 달콤한 맛, 케이크"
+    },
+    {
+      "slug": "reallive-2673-4",
+      "name": "이렇게행복할슈가",
+      "desc": "12.24 · 음식 X-파일 ! 크리스마스의 달콤한 맛, 케이크"
+    },
+    {
+      "slug": "reallive-2673-5",
+      "name": "기장시장",
+      "desc": "12.24 · 미스터Lee의 사진 한 컷, 대한민국"
+    },
+    {
+      "slug": "reallive-2673-6",
+      "name": "할매소피국수",
+      "desc": "12.24 · 미스터Lee의 사진 한 컷, 대한민국"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.24 (목) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2673회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-24",
+  "updatedAt": "2026-12-24T22:45:54+09:00"
+}

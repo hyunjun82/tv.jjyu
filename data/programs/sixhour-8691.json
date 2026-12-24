@@ -1,0 +1,222 @@
+{
+  "slug": "sixhour-8691",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8691회 12월 24일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 24일 8691회 방송 맛집·장소",
+  "shortName": "12.24 6시 내고향 8691회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.24 (목) · 8691회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8691.jpg",
+  "thumb": "/img/sixhour-8691.jpg",
+  "badges": [
+    "8691회 · 12.24",
+    "4곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8691회"
+    ],
+    [
+      "방송일",
+      "2026.12.24 (목)"
+    ],
+    [
+      "소개된 곳",
+      "4곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "2곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.24 (목) KBS 1TV 6시 내고향 8691회에 나온 곳은 <b>4곳</b>입니다. <b>완주 만나식품</b>, <b>황금들 묵은지</b>, <b>농업회사법인 탐진들 주식회사</b>, <b>선지농산</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8691회 다시보기",
+      "sub": "KBS 공식 · 12.24 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219216-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11474"
+    }
+  ],
+  "quick": [
+    {
+      "label": "완주 만나식품",
+      "url": "/sixhour-8691-1/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 24일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8691회 KBS 방송정보에 올라온 곳은 4곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8691-1/\">완주 만나식품</a>",
+            "김부각",
+            "전북특별자치도 완주군 구이면 덕골길 45-1",
+            "—"
+          ],
+          [
+            "황금들 묵은지",
+            "묵은지",
+            "—",
+            "061-434-5317"
+          ],
+          [
+            "농업회사법인 탐진들 주식회사",
+            "파프리카",
+            "—",
+            "061-434-5877 / 010-9810-5877"
+          ],
+          [
+            "선지농산",
+            "전통장",
+            "—",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8691.jpg",
+          "cap": "6시 내고향 8691회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219216-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8691회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8691회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219216-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11474"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.24 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "산타가 전한 고소한 선물, 김부각",
+            "<a href=\"/sixhour-8691-1/\">완주 만나식품</a>"
+          ],
+          [
+            "식재료 원정대 - 강진의 빨간 맛",
+            "황금들 묵은지, 농업회사법인 탐진들 주식회사"
+          ],
+          [
+            "청산에 살리라 - 함께라서 더 빛나는 꿈",
+            "선지농산"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.24 6시 내고향 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8691-1/\">완주 만나식품</a>",
+            "온라인 판매처: https://smartstore.naver.com/mannafood"
+          ],
+          [
+            "선지농산",
+            "온라인 판매처: https://smartstore.naver.com/seonji-nongsan<br>공식 홈페이지: https://www.sunji.co.kr/"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8691회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8691회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219216-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8691회(12월 24일)에 나온 곳은 어디인가요?",
+      "a": "완주 만나식품(전북특별자치도 완주군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8691회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8691회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8691-1",
+      "name": "완주 만나식품",
+      "desc": "12.24 · 김부각"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.24 (목)) · KBS 공식 회차 데이터(8691회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-24",
+  "updatedAt": "2026-12-24T22:45:54+09:00"
+}
