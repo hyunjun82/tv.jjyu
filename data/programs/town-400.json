@@ -1,0 +1,229 @@
+{
+  "slug": "town-400",
+  "type": "place",
+  "category": "맛집",
+  "series": "동네 한 바퀴",
+  "seriesSlug": "town",
+  "program": "town",
+  "title": "동네 한바퀴 400회 12월 26일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "동네 한 바퀴 12월 26일 400회 방송 맛집·장소",
+  "shortName": "12.26 동네 한바퀴 400회",
+  "subtitle": "",
+  "channel": "KBS 1TV 동네 한 바퀴",
+  "airtime": "2026.12.26 (토) · 400회",
+  "status": "방송 맛집",
+  "backdrop": "/img/town-400.jpg",
+  "thumb": "/img/town-400.jpg",
+  "badges": [
+    "400회 · 12.26",
+    "6곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 동네 한 바퀴 400회"
+    ],
+    [
+      "방송일",
+      "2026.12.26 (토)"
+    ],
+    [
+      "소개된 곳",
+      "6곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.26 (토) KBS 1TV 동네 한 바퀴 400회에 나온 곳은 <b>6곳</b>입니다. <b>임고서원</b>, <b>철마 관련</b>, <b>최무선과학관</b>, <b>노계문학관</b>, <b>산골제철밥상</b>, <b>나눔 실천 딸기청년</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "400회 다시보기",
+      "sub": "KBS 공식 · 12.26 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/town/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2018-0429&program_id=PS-2026203239-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11476"
+    }
+  ],
+  "quick": [
+    {
+      "label": "임고서원",
+      "url": "/town-400-1/",
+      "kind": "map"
+    },
+    {
+      "label": "최무선과학관",
+      "url": "/town-400-2/",
+      "kind": "map"
+    },
+    {
+      "label": "노계문학관",
+      "url": "/town-400-3/",
+      "kind": "map"
+    },
+    {
+      "label": "산골제철밥상",
+      "url": "/town-400-4/",
+      "kind": "map"
+    },
+    {
+      "label": "나눔 실천 딸기청년",
+      "url": "/town-400-5/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 26일 동네 한바퀴에 나온 곳은 어디인가요?",
+      "lead": "400회 KBS 방송정보에 올라온 곳은 6곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/town-400-1/\">임고서원</a>",
+            "—",
+            "경북 영천시 임고면 포은로 447",
+            "—"
+          ],
+          [
+            "철마 관련",
+            "—",
+            "—",
+            "010-7257-6589"
+          ],
+          [
+            "<a href=\"/town-400-2/\">최무선과학관</a>",
+            "—",
+            "경북 영천시 금호읍 창산길 100-29",
+            "054-331-7096"
+          ],
+          [
+            "<a href=\"/town-400-3/\">노계문학관</a>",
+            "—",
+            "경북 영천시 북안면 신평탑골길 93-33",
+            "054-330-6548"
+          ],
+          [
+            "<a href=\"/town-400-4/\">산골제철밥상</a>",
+            "숲속안골길",
+            "경북 영천시 안골길 20-75",
+            "054-332-2377"
+          ],
+          [
+            "<a href=\"/town-400-5/\">나눔 실천 딸기청년</a>",
+            "쿠잉베리농원",
+            "경북 영천시 임고면 수평길 57-30",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/town-400.jpg",
+          "cap": "동네 한 바퀴 400회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/town/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2018-0429&program_id=PS-2026203239-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04",
+          "kind": "kbs",
+          "label": "400회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "400회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/town/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2018-0429&program_id=PS-2026203239-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11476"
+        }
+      ]
+    },
+    {
+      "id": "sec2c",
+      "tab": "방송 내용",
+      "heading": "동네 한 바퀴 400회는 어떤 내용인가요?",
+      "lead": "KBS 공식 회차 소개입니다.",
+      "paragraphs": [
+        "[세 개의 별을 품다 - 경상북도 영천시] 400번째 여정을 맞아 충효의 고장 경상북도 영천으로 향한다. 정몽주·박인로·최무선, 시대를 빛낸 세 선현의 얼과 발자취가 깃든 영천. 수백 년을 건너온 그들의 마음은 오늘도 영천 사람들의 삶 속에서 저마다의 모습으로 이어지고 있다. 오래도록 한길을 지키고, 가족을 위해 마음을 내주며, 자신이 가진 것을 이웃과 나누는 사람들, 한 해를 갈무리하는 12월의 마지막 주, 별빛 맑은 고장 영천에서 세월을 넘어 이어지는 마음의 빛을 만나본다."
+      ]
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "동네 한 바퀴는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 동네 한 바퀴는 매주 토요일 오후 7시 10분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "400회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "400회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/town/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2018-0429&program_id=PS-2026203239-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+        },
+        {
+          "kind": "link",
+          "label": "동네 한 바퀴 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/town"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "동네 한 바퀴 400회(12월 26일)에 나온 곳은 어디인가요?",
+      "a": "임고서원(경북 영천시), 최무선과학관(경북 영천시), 노계문학관(경북 영천시), 산골제철밥상(경북 영천시), 나눔 실천 딸기청년(경북 영천시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "동네 한 바퀴 400회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「400회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "town-400-1",
+      "name": "임고서원",
+      "desc": "12.26 · "
+    },
+    {
+      "slug": "town-400-2",
+      "name": "최무선과학관",
+      "desc": "12.26 · "
+    },
+    {
+      "slug": "town-400-3",
+      "name": "노계문학관",
+      "desc": "12.26 · "
+    },
+    {
+      "slug": "town-400-4",
+      "name": "산골제철밥상",
+      "desc": "12.26 · 숲속안골길"
+    },
+    {
+      "slug": "town-400-5",
+      "name": "나눔 실천 딸기청년",
+      "desc": "12.26 · 쿠잉베리농원"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.26 (토)) · KBS 공식 회차 데이터(400회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-27",
+  "updatedAt": "2026-12-27T22:07:00+09:00"
+}

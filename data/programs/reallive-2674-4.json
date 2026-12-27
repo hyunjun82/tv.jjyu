@@ -1,0 +1,313 @@
+{
+  "slug": "reallive-2674-4",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 박윤규 치과의원 창원 위치 전화번호 12월 25일",
+  "name": "박윤규 치과의원",
+  "shortName": "박윤규 치과의원",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.25 (금) 방송 · 독한 인생",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2674.jpg",
+  "thumb": "/img/reallive-2674.jpg",
+  "badges": [
+    "2674회 · 12.25",
+    "독한 인생",
+    "경남 창원시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "박윤규 치과의원"
+    ],
+    [
+      "지역",
+      "경남 창원시"
+    ],
+    [
+      "주소",
+      "경남 창원시 마산회원구 회원남로 81"
+    ],
+    [
+      "전화",
+      "055-245-1500"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2674회 (2026.12.25 (금))"
+    ],
+    [
+      "코너",
+      "독한 인생"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>박윤규 치과의원</b>은 2026.12.25 (금) KBS 2TV 생생정보 2674회 「독한 인생」(한 다리로 일궈온 두 번째 인생) 편에 나온 곳입니다. 주소는 <b>경남 창원시 마산회원구 회원남로 81</b>, 전화는 <b>055-245-1500</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2674회 다시보기",
+      "sub": "KBS 공식 · 12.25 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229428-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EB%B0%95%EC%9C%A4%EA%B7%9C%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "055-245-1500",
+      "url": "tel:0552451500"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11475",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EB%B0%95%EC%9C%A4%EA%B7%9C%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "박윤규 치과의원 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.25 (금) KBS 2TV 생생정보 2674회 「독한 인생」(한 다리로 일궈온 두 번째 인생) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.25 (금)"
+          ],
+          [
+            "회차",
+            "2674회"
+          ],
+          [
+            "코너",
+            "독한 인생"
+          ],
+          [
+            "코너 제목",
+            "한 다리로 일궈온 두 번째 인생"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2674.jpg",
+          "cap": "2TV 생생정보 2674회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229428-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2674회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2674회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229428-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11475"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "박윤규 치과의원 위치·주소·전화번호는?",
+      "lead": "주소는 경남 창원시 마산회원구 회원남로 81입니다. 전화는 055-245-1500입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "박윤규 치과의원"
+          ],
+          [
+            "주소",
+            "경남 창원시 마산회원구 회원남로 81"
+          ],
+          [
+            "지역",
+            "경남 창원시"
+          ],
+          [
+            "전화",
+            "055-245-1500"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EB%B0%95%EC%9C%A4%EA%B7%9C%20%EC%B9%98%EA%B3%BC%EC%9D%98%EC%9B%90%20%EA%B2%BD%EB%82%A8%20%EC%B0%BD%EC%9B%90%EC%8B%9C"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "055-245-1500",
+          "url": "tel:0552451500"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.25 방송 전체",
+      "heading": "12.25 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2674회 KBS 방송정보에 올라온 곳은 모두 10곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2674-1/\">대게 잡이</a>",
+            "지금이 딱~ 제철",
+            "경상북도 울진군 죽변면 죽변항 (박근태 선장님)"
+          ],
+          [
+            "<a href=\"/reallive-2674-2/\">대게 식당</a>",
+            "싱싱회대게왕국",
+            "경상북도 울진군 죽변면 죽변항길 117 (전승훈 사장님)"
+          ],
+          [
+            "<a href=\"/reallive-2674-3/\">경희식당 서문시장점</a>",
+            "할매~ 밥 됩니까?",
+            "대구 중구 큰장로28길 25 대성빌딩 1층"
+          ],
+          [
+            "<a href=\"/reallive-2674-4/\">박윤규 치과의원</a>",
+            "독한 인생",
+            "경남 창원시 마산회원구 회원남로 81"
+          ],
+          [
+            "<a href=\"/reallive-2674-5/\">창원교도소</a>",
+            "독한 인생",
+            "경상남도 창원시 마산회원구 송평로 39 ( 회성동 )"
+          ],
+          [
+            "제주도 승룡호",
+            "애월항 방어 낚시 배",
+            "—"
+          ],
+          [
+            "검멀레 동굴레져",
+            "우도 스피드 보트",
+            "—"
+          ],
+          [
+            "우도 식당",
+            "해와달그리고섬",
+            "—"
+          ],
+          [
+            "성산항 -> 우도",
+            "15분 소요, 30분 마다 운항",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2674-6/\">예산잉꼬이불</a>",
+            "궁금한 건 못 참지",
+            "충남 예산군 오가면 탑말3길 6"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.25 생생정보 총정리",
+          "url": "/reallive-2674/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "박윤규 치과의원 위치는 어디인가요?",
+      "a": "경남 창원시 마산회원구 회원남로 81입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "박윤규 치과의원 전화번호는 몇 번인가요?",
+      "a": "055-245-1500입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "박윤규 치과의원 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2674회 (2026.12.25 (금)) 「독한 인생」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2674회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2674회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2674-1",
+      "name": "대게 잡이",
+      "desc": "12.25 · 지금이 딱~ 제철"
+    },
+    {
+      "slug": "reallive-2674-2",
+      "name": "대게 식당",
+      "desc": "12.25 · 싱싱회대게왕국"
+    },
+    {
+      "slug": "reallive-2674-3",
+      "name": "경희식당 서문시장점",
+      "desc": "12.25 · 할매~ 밥 됩니까?"
+    },
+    {
+      "slug": "reallive-2674-5",
+      "name": "창원교도소",
+      "desc": "12.25 · 독한 인생"
+    },
+    {
+      "slug": "reallive-2674-6",
+      "name": "예산잉꼬이불",
+      "desc": "12.25 · 궁금한 건 못 참지"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.25 (금) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2674회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-27",
+  "updatedAt": "2026-12-27T22:07:00+09:00"
+}

@@ -1,0 +1,312 @@
+{
+  "slug": "reallive-2674",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2674회 12월 25일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 25일 2674회 방송 맛집·장소",
+  "shortName": "12.25 생생정보 2674회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.25 (금) · 2674회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2674.jpg",
+  "thumb": "/img/reallive-2674.jpg",
+  "badges": [
+    "2674회 · 12.25",
+    "10곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2674회"
+    ],
+    [
+      "방송일",
+      "2026.12.25 (금)"
+    ],
+    [
+      "소개된 곳",
+      "10곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "1곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.25 (금) KBS 2TV 생생정보 2674회에 나온 곳은 <b>10곳</b>입니다. <b>대게 잡이</b>, <b>대게 식당</b>, <b>경희식당 서문시장점</b>, <b>박윤규 치과의원</b>, <b>창원교도소</b>, <b>제주도 승룡호</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2674회 다시보기",
+      "sub": "KBS 공식 · 12.25 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229428-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11475"
+    }
+  ],
+  "quick": [
+    {
+      "label": "대게 잡이",
+      "url": "/reallive-2674-1/",
+      "kind": "map"
+    },
+    {
+      "label": "대게 식당",
+      "url": "/reallive-2674-2/",
+      "kind": "map"
+    },
+    {
+      "label": "경희식당 서문시장점",
+      "url": "/reallive-2674-3/",
+      "kind": "map"
+    },
+    {
+      "label": "박윤규 치과의원",
+      "url": "/reallive-2674-4/",
+      "kind": "map"
+    },
+    {
+      "label": "창원교도소",
+      "url": "/reallive-2674-5/",
+      "kind": "map"
+    },
+    {
+      "label": "예산잉꼬이불",
+      "url": "/reallive-2674-6/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 25일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2674회 KBS 방송정보에 올라온 곳은 10곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2674-1/\">대게 잡이</a>",
+            "지금이 딱~ 제철",
+            "경상북도 울진군 죽변면 죽변항 (박근태 선장님)",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2674-2/\">대게 식당</a>",
+            "싱싱회대게왕국",
+            "경상북도 울진군 죽변면 죽변항길 117 (전승훈 사장님)",
+            "054-783-1002 / 010-7900-2508"
+          ],
+          [
+            "<a href=\"/reallive-2674-3/\">경희식당 서문시장점</a>",
+            "할매~ 밥 됩니까?",
+            "대구 중구 큰장로28길 25 대성빌딩 1층",
+            "0507-1339-3152"
+          ],
+          [
+            "<a href=\"/reallive-2674-4/\">박윤규 치과의원</a>",
+            "독한 인생",
+            "경남 창원시 마산회원구 회원남로 81",
+            "055-245-1500"
+          ],
+          [
+            "<a href=\"/reallive-2674-5/\">창원교도소</a>",
+            "독한 인생",
+            "경상남도 창원시 마산회원구 송평로 39 ( 회성동 )",
+            "055-259-0721"
+          ],
+          [
+            "제주도 승룡호",
+            "애월항 방어 낚시 배",
+            "—",
+            "010-8060-0342"
+          ],
+          [
+            "검멀레 동굴레져",
+            "우도 스피드 보트",
+            "—",
+            "064-783-9999"
+          ],
+          [
+            "우도 식당",
+            "해와달그리고섬",
+            "—",
+            "064-784-0941"
+          ],
+          [
+            "성산항 -> 우도",
+            "15분 소요, 30분 마다 운항",
+            "—",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2674-6/\">예산잉꼬이불</a>",
+            "궁금한 건 못 참지",
+            "충남 예산군 오가면 탑말3길 6",
+            "041-333-7549"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2674.jpg",
+          "cap": "2TV 생생정보 2674회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229428-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2674회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2674회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229428-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11475"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.25 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "지금이 딱~ 제철 - 겨울 바다의 왕 대게",
+            "<a href=\"/reallive-2674-1/\">대게 잡이</a>, <a href=\"/reallive-2674-2/\">대게 식당</a>"
+          ],
+          [
+            "할매~ 밥 됩니까? - 영례 할매의 매운 갈비찜",
+            "<a href=\"/reallive-2674-3/\">경희식당 서문시장점</a>"
+          ],
+          [
+            "독한 인생 - 한 다리로 일궈온 두 번째 인생",
+            "<a href=\"/reallive-2674-4/\">박윤규 치과의원</a>, <a href=\"/reallive-2674-5/\">창원교도소</a>"
+          ],
+          [
+            "한눈에 반했~섬(島) - 섬 속의 섬 2편, 우도",
+            "제주도 승룡호, 검멀레 동굴레져, 우도 식당, 성산항 -> 우도"
+          ],
+          [
+            "궁금한 건 못 참지 - 만 명의 달마와 사는 이유는?",
+            "<a href=\"/reallive-2674-6/\">예산잉꼬이불</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.25 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "성산항 -> 우도",
+            "3월, 10월: 첫 배 07:30, 마지막 배 17:30"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2674회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2674회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229428-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2674회(12월 25일)에 나온 곳은 어디인가요?",
+      "a": "대게 잡이(경상북도 울진군), 대게 식당(경상북도 울진군), 경희식당 서문시장점(대구 중구), 박윤규 치과의원(경남 창원시), 창원교도소(경상남도 창원시), 예산잉꼬이불(충남 예산군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2674회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2674회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2674-1",
+      "name": "대게 잡이",
+      "desc": "12.25 · 지금이 딱~ 제철"
+    },
+    {
+      "slug": "reallive-2674-2",
+      "name": "대게 식당",
+      "desc": "12.25 · 싱싱회대게왕국"
+    },
+    {
+      "slug": "reallive-2674-3",
+      "name": "경희식당 서문시장점",
+      "desc": "12.25 · 할매~ 밥 됩니까?"
+    },
+    {
+      "slug": "reallive-2674-4",
+      "name": "박윤규 치과의원",
+      "desc": "12.25 · 독한 인생"
+    },
+    {
+      "slug": "reallive-2674-5",
+      "name": "창원교도소",
+      "desc": "12.25 · 독한 인생"
+    },
+    {
+      "slug": "reallive-2674-6",
+      "name": "예산잉꼬이불",
+      "desc": "12.25 · 궁금한 건 못 참지"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.25 (금)) · KBS 공식 회차 데이터(2674회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-27",
+  "updatedAt": "2026-12-27T22:07:00+09:00"
+}

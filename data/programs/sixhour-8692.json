@@ -1,0 +1,209 @@
+{
+  "slug": "sixhour-8692",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8692회 12월 25일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 25일 8692회 방송 맛집·장소",
+  "shortName": "12.25 6시 내고향 8692회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.25 (금) · 8692회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8692.jpg",
+  "thumb": "/img/sixhour-8692.jpg",
+  "badges": [
+    "8692회 · 12.25",
+    "3곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8692회"
+    ],
+    [
+      "방송일",
+      "2026.12.25 (금)"
+    ],
+    [
+      "소개된 곳",
+      "3곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.25 (금) KBS 1TV 6시 내고향 8692회에 나온 곳은 <b>3곳</b>입니다. <b>전남광주통합특별시 나주시 이슬촌마을</b>, <b>솔향기 쭈꾸미</b>, <b>우리집 노인복지센터</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8692회 다시보기",
+      "sub": "KBS 공식 · 12.25 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219217-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11475"
+    }
+  ],
+  "quick": [
+    {
+      "label": "전남광주통합특별시 나주시 이슬촌마을",
+      "url": "/sixhour-8692-1/",
+      "kind": "map"
+    },
+    {
+      "label": "솔향기 쭈꾸미",
+      "url": "/sixhour-8692-2/",
+      "kind": "map"
+    },
+    {
+      "label": "우리집 노인복지센터",
+      "url": "/sixhour-8692-3/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 25일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8692회 KBS 방송정보에 올라온 곳은 3곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8692-1/\">전남광주통합특별시 나주시 이슬촌마을</a>",
+            "마을",
+            "전남광주통합특별시 나주시 노안면 이슬촌길 105",
+            "061-335-0123"
+          ],
+          [
+            "<a href=\"/sixhour-8692-2/\">솔향기 쭈꾸미</a>",
+            "식당",
+            "경기 고양시 덕양구 수역이길 32",
+            "031-968-1122"
+          ],
+          [
+            "<a href=\"/sixhour-8692-3/\">우리집 노인복지센터</a>",
+            "복지센터",
+            "충남 아산시 시민로 225-7 우리집노인복지센터",
+            "041-545-4670"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8692.jpg",
+          "cap": "6시 내고향 8692회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219217-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8692회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8692회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219217-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11475"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.25 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "전국 마을 자랑",
+            "<a href=\"/sixhour-8692-1/\">전남광주통합특별시 나주시 이슬촌마을</a>"
+          ],
+          [
+            "미리 맛본 식당 미식당 - 주꾸미 한 상에 사랑을 담아",
+            "<a href=\"/sixhour-8692-2/\">솔향기 쭈꾸미</a>"
+          ],
+          [
+            "효도기획 박대리 - 효자 산타에게 소원을 말해 봐",
+            "<a href=\"/sixhour-8692-3/\">우리집 노인복지센터</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8692회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8692회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026219217-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8692회(12월 25일)에 나온 곳은 어디인가요?",
+      "a": "전남광주통합특별시 나주시 이슬촌마을(전남광주통합특별시 나주시), 솔향기 쭈꾸미(경기 고양시), 우리집 노인복지센터(충남 아산시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8692회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8692회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8692-1",
+      "name": "전남광주통합특별시 나주시 이슬촌마을",
+      "desc": "12.25 · 마을"
+    },
+    {
+      "slug": "sixhour-8692-2",
+      "name": "솔향기 쭈꾸미",
+      "desc": "12.25 · 식당"
+    },
+    {
+      "slug": "sixhour-8692-3",
+      "name": "우리집 노인복지센터",
+      "desc": "12.25 · 복지센터"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.25 (금)) · KBS 공식 회차 데이터(8692회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-27",
+  "updatedAt": "2026-12-27T22:07:00+09:00"
+}

@@ -1,0 +1,287 @@
+{
+  "slug": "town-400-4",
+  "type": "place",
+  "category": "맛집",
+  "series": "동네 한 바퀴",
+  "seriesSlug": "town",
+  "program": "town",
+  "title": "동네 한바퀴 산골제철밥상 영천 숲속안골길 위치 전화번호 12월 26일",
+  "name": "산골제철밥상",
+  "shortName": "산골제철밥상",
+  "subtitle": "",
+  "channel": "KBS 1TV 동네 한 바퀴",
+  "airtime": "2026.12.26 (토) 방송",
+  "status": "방송 장소",
+  "backdrop": "/img/town-400.jpg",
+  "thumb": "/img/town-400.jpg",
+  "badges": [
+    "400회 · 12.26",
+    "경북 영천시"
+  ],
+  "facts": [
+    [
+      "상호",
+      "산골제철밥상"
+    ],
+    [
+      "방송 메뉴",
+      "숲속안골길"
+    ],
+    [
+      "지역",
+      "경북 영천시"
+    ],
+    [
+      "주소",
+      "경북 영천시 안골길 20-75"
+    ],
+    [
+      "전화",
+      "054-332-2377"
+    ],
+    [
+      "방송",
+      "KBS 1TV 동네 한 바퀴 400회 (2026.12.26 (토))"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>산골제철밥상</b>은 2026.12.26 (토) KBS 1TV 동네 한 바퀴 400회에 나온 곳입니다. 방송 메뉴는 「숲속안골길」입니다. 주소는 <b>경북 영천시 안골길 20-75</b>, 전화는 <b>054-332-2377</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "400회 다시보기",
+      "sub": "KBS 공식 · 12.26 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/town/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2018-0429&program_id=PS-2026203239-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%82%B0%EA%B3%A8%EC%A0%9C%EC%B2%A0%EB%B0%A5%EC%83%81%20%EA%B2%BD%EB%B6%81%20%EC%98%81%EC%B2%9C%EC%8B%9C"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "054-332-2377",
+      "url": "tel:0543322377"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11476",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%82%B0%EA%B3%A8%EC%A0%9C%EC%B2%A0%EB%B0%A5%EC%83%81%20%EA%B2%BD%EB%B6%81%20%EC%98%81%EC%B2%9C%EC%8B%9C",
+      "kind": "map"
+    },
+    {
+      "label": "동네 한 바퀴 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/1tv/culture/town",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "산골제철밥상 동네 한바퀴 어느 코너에 나왔나요?",
+      "lead": "2026.12.26 (토) KBS 1TV 동네 한 바퀴 400회에 나온 곳입니다. 방송에서 소개된 메뉴는 「숲속안골길」입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.26 (토)"
+          ],
+          [
+            "회차",
+            "400회"
+          ],
+          [
+            "방송 메뉴",
+            "숲속안골길"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/town-400.jpg",
+          "cap": "동네 한 바퀴 400회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/town/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2018-0429&program_id=PS-2026203239-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04",
+          "kind": "kbs",
+          "label": "400회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "400회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/town/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2018-0429&program_id=PS-2026203239-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=04"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11476"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "산골제철밥상 위치·주소·전화번호는?",
+      "lead": "주소는 경북 영천시 안골길 20-75입니다. 전화는 054-332-2377입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "산골제철밥상"
+          ],
+          [
+            "주소",
+            "경북 영천시 안골길 20-75"
+          ],
+          [
+            "지역",
+            "경북 영천시"
+          ],
+          [
+            "전화",
+            "054-332-2377"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%82%B0%EA%B3%A8%EC%A0%9C%EC%B2%A0%EB%B0%A5%EC%83%81%20%EA%B2%BD%EB%B6%81%20%EC%98%81%EC%B2%9C%EC%8B%9C"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "054-332-2377",
+          "url": "tel:0543322377"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.26 방송 전체",
+      "heading": "12.26 동네 한 바퀴에 나온 곳은 어디인가요?",
+      "lead": "400회 KBS 방송정보에 올라온 곳은 모두 6곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/town-400-1/\">임고서원</a>",
+            "—",
+            "경북 영천시 임고면 포은로 447"
+          ],
+          [
+            "철마 관련",
+            "—",
+            "—"
+          ],
+          [
+            "<a href=\"/town-400-2/\">최무선과학관</a>",
+            "—",
+            "경북 영천시 금호읍 창산길 100-29"
+          ],
+          [
+            "<a href=\"/town-400-3/\">노계문학관</a>",
+            "—",
+            "경북 영천시 북안면 신평탑골길 93-33"
+          ],
+          [
+            "<a href=\"/town-400-4/\">산골제철밥상</a>",
+            "숲속안골길",
+            "경북 영천시 안골길 20-75"
+          ],
+          [
+            "<a href=\"/town-400-5/\">나눔 실천 딸기청년</a>",
+            "쿠잉베리농원",
+            "경북 영천시 임고면 수평길 57-30"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.26 동네 한바퀴 총정리",
+          "url": "/town-400/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "산골제철밥상 위치는 어디인가요?",
+      "a": "경북 영천시 안골길 20-75입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "산골제철밥상 전화번호는 몇 번인가요?",
+      "a": "054-332-2377입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "산골제철밥상 동네 한 바퀴에 나온 메뉴는 무엇인가요?",
+      "a": "숲속안골길입니다."
+    },
+    {
+      "q": "산골제철밥상 방송 날짜와 코너는?",
+      "a": "KBS 1TV 동네 한 바퀴 400회 (2026.12.26 (토))에 나왔습니다."
+    },
+    {
+      "q": "동네 한 바퀴 400회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「400회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "town-400-1",
+      "name": "임고서원",
+      "desc": "12.26 · "
+    },
+    {
+      "slug": "town-400-2",
+      "name": "최무선과학관",
+      "desc": "12.26 · "
+    },
+    {
+      "slug": "town-400-3",
+      "name": "노계문학관",
+      "desc": "12.26 · "
+    },
+    {
+      "slug": "town-400-5",
+      "name": "나눔 실천 딸기청년",
+      "desc": "12.26 · 쿠잉베리농원"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.26 (토) 동네 한 바퀴 취재 연락처) · KBS 공식 회차 데이터(400회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-27",
+  "updatedAt": "2026-12-27T22:07:00+09:00"
+}
