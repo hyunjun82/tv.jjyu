@@ -1,0 +1,276 @@
+{
+  "slug": "sixhour-8693",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8693회 12월 28일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 28일 8693회 방송 맛집·장소",
+  "shortName": "12.28 6시 내고향 8693회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.28 (월) · 8693회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8693.jpg",
+  "thumb": "/img/sixhour-8693.jpg",
+  "badges": [
+    "8693회 · 12.28",
+    "5곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8693회"
+    ],
+    [
+      "방송일",
+      "2026.12.28 (월)"
+    ],
+    [
+      "소개된 곳",
+      "5곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "4곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.28 (월) KBS 1TV 6시 내고향 8693회에 나온 곳은 <b>5곳</b>입니다. <b>아딸기</b>, <b>레모니엘</b>, <b>효덕목장</b>, <b>안녕삼촌농부</b>, <b>어부한상</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8693회 다시보기",
+      "sub": "KBS 공식 · 12.28 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223293-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11478"
+    }
+  ],
+  "quick": [
+    {
+      "label": "아딸기",
+      "url": "/sixhour-8693-1/",
+      "kind": "map"
+    },
+    {
+      "label": "레모니엘",
+      "url": "/sixhour-8693-2/",
+      "kind": "map"
+    },
+    {
+      "label": "효덕목장",
+      "url": "/sixhour-8693-3/",
+      "kind": "map"
+    },
+    {
+      "label": "안녕삼촌농부",
+      "url": "/sixhour-8693-4/",
+      "kind": "map"
+    },
+    {
+      "label": "어부한상",
+      "url": "/sixhour-8693-5/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 28일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8693회 KBS 방송정보에 올라온 곳은 5곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8693-1/\">아딸기</a>",
+            "딸기",
+            "경북 영천시 금호읍 칠백로 679 B동",
+            "0507-1352-1223"
+          ],
+          [
+            "<a href=\"/sixhour-8693-2/\">레모니엘</a>",
+            "레몬",
+            "충남 천안시 동남구 북면 복구정3길 27-45 레모니엘",
+            "0507-1491-2513"
+          ],
+          [
+            "<a href=\"/sixhour-8693-3/\">효덕목장</a>",
+            "치즈",
+            "충남 천안시 동남구 성남면 대흥2길 128",
+            "010-4385-8795"
+          ],
+          [
+            "<a href=\"/sixhour-8693-4/\">안녕삼촌농부</a>",
+            "토마토",
+            "충남 천안시 동남구 병천면 탑원2길 10-19",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8693-5/\">어부한상</a>",
+            "식사",
+            "강원 강릉시 주문진읍 신리천로 60",
+            "0507-1434-8608"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8693.jpg",
+          "cap": "6시 내고향 8693회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223293-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8693회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8693회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223293-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11478"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.28 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "딸기와 사랑에 빠진 피에로",
+            "<a href=\"/sixhour-8693-1/\">아딸기</a>"
+          ],
+          [
+            "도시상륙 직거래장터",
+            "<a href=\"/sixhour-8693-2/\">레모니엘</a>, <a href=\"/sixhour-8693-3/\">효덕목장</a>, <a href=\"/sixhour-8693-4/\">안녕삼촌농부</a>"
+          ],
+          [
+            "인생은 행복海 - 진짜 사나이",
+            "<a href=\"/sixhour-8693-5/\">어부한상</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.28 6시 내고향 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8693-1/\">아딸기</a>",
+            "온라인 판매처: https://smartstore.naver.com/aaaaaaaaaaaaaaaaaaaaaaaaaaa"
+          ],
+          [
+            "<a href=\"/sixhour-8693-3/\">효덕목장</a>",
+            "온라인 판매처: https://smartstore.naver.com/sunlovecheese?NaPm=ct%3Dmy5lvm1u%7Cci%3Dcheckout%7Ctr%3Dds%7Ctrx%3Dnull%7Chk%3D92a72817bfdf7616eb820debeca478fce828c094"
+          ],
+          [
+            "<a href=\"/sixhour-8693-4/\">안녕삼촌농부</a>",
+            "온라인 판매처: https://smartstore.naver.com/uncle_nongbu"
+          ],
+          [
+            "<a href=\"/sixhour-8693-5/\">어부한상</a>",
+            "공식 SNS: https://www.instagram.com/jellyfish.7389363/"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8693회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8693회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223293-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8693회(12월 28일)에 나온 곳은 어디인가요?",
+      "a": "아딸기(경북 영천시), 레모니엘(충남 천안시), 효덕목장(충남 천안시), 안녕삼촌농부(충남 천안시), 어부한상(강원 강릉시)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8693회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8693회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8693-1",
+      "name": "아딸기",
+      "desc": "12.28 · 딸기"
+    },
+    {
+      "slug": "sixhour-8693-2",
+      "name": "레모니엘",
+      "desc": "12.28 · 레몬"
+    },
+    {
+      "slug": "sixhour-8693-3",
+      "name": "효덕목장",
+      "desc": "12.28 · 치즈"
+    },
+    {
+      "slug": "sixhour-8693-4",
+      "name": "안녕삼촌농부",
+      "desc": "12.28 · 토마토"
+    },
+    {
+      "slug": "sixhour-8693-5",
+      "name": "어부한상",
+      "desc": "12.28 · 식사"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.28 (월)) · KBS 공식 회차 데이터(8693회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-29",
+  "updatedAt": "2026-12-29T04:59:05+09:00"
+}

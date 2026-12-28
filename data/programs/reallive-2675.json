@@ -1,0 +1,394 @@
+{
+  "slug": "reallive-2675",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2675회 12월 28일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 28일 2675회 방송 맛집·장소",
+  "shortName": "12.28 생생정보 2675회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.28 (월) · 2675회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2675.jpg",
+  "thumb": "/img/reallive-2675.jpg",
+  "badges": [
+    "2675회 · 12.28",
+    "18곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2675회"
+    ],
+    [
+      "방송일",
+      "2026.12.28 (월)"
+    ],
+    [
+      "소개된 곳",
+      "18곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "7곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.28 (월) KBS 2TV 생생정보 2675회에 나온 곳은 <b>18곳</b>입니다. <b>굴 수하식수협</b>, <b>동백수산</b>, <b>향토집</b>, <b>계돼지 대구동성로점</b>, <b>광성침구</b>, <b>88이불집</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2675회 다시보기",
+      "sub": "KBS 공식 · 12.28 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229429-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11478"
+    }
+  ],
+  "quick": [
+    {
+      "label": "굴 수하식수협",
+      "url": "/reallive-2675-1/",
+      "kind": "map"
+    },
+    {
+      "label": "동백수산",
+      "url": "/reallive-2675-2/",
+      "kind": "map"
+    },
+    {
+      "label": "향토집",
+      "url": "/reallive-2675-3/",
+      "kind": "map"
+    },
+    {
+      "label": "계돼지 대구동성로점",
+      "url": "/reallive-2675-4/",
+      "kind": "map"
+    },
+    {
+      "label": "광성침구",
+      "url": "/reallive-2675-5/",
+      "kind": "map"
+    },
+    {
+      "label": "88이불집",
+      "url": "/reallive-2675-6/",
+      "kind": "map"
+    },
+    {
+      "label": "갑순네식당",
+      "url": "/reallive-2675-7/",
+      "kind": "map"
+    },
+    {
+      "label": "동원수예점",
+      "url": "/reallive-2675-8/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 28일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2675회 KBS 방송정보에 올라온 곳은 18곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2675-1/\">굴 수하식수협</a>",
+            "생생현장",
+            "경상남도 통영시 용남면 견내량로 22",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2675-2/\">동백수산</a>",
+            "생생현장",
+            "경상남도 통영시 원평길 398",
+            "0507-1389-2887"
+          ],
+          [
+            "<a href=\"/reallive-2675-3/\">향토집</a>",
+            "생생현장",
+            "경상남도 통영시 무전5길 37-41 향토집",
+            "055-645-4808"
+          ],
+          [
+            "<a href=\"/reallive-2675-4/\">계돼지 대구동성로점</a>",
+            "가격파괴 Why",
+            "대구광역시 중구 동성로3길 32-8 2층",
+            "053-421-2468"
+          ],
+          [
+            "<a href=\"/reallive-2675-5/\">광성침구</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 종로구 창경궁로 88, 광장시장 1층 83호",
+            "02-2267-2491"
+          ],
+          [
+            "<a href=\"/reallive-2675-6/\">88이불집</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 종로구 창경궁로 88 종로5가, 광장시장 1층 88호",
+            "0507-1376-7641"
+          ],
+          [
+            "<a href=\"/reallive-2675-7/\">갑순네식당</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 종로구 종로 190-5",
+            "02-2272-6674"
+          ],
+          [
+            "<a href=\"/reallive-2675-8/\">동원수예점</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 종로구 창경궁로 88 종로 광장시장 1층 95호",
+            "02-2285-1417"
+          ],
+          [
+            "<a href=\"/reallive-2675-9/\">나래커튼</a>",
+            "핫 플레이스 NOW",
+            "서울특별시 종로구 창경궁로 88 광장시장1 층 151호",
+            "02-2273-6545"
+          ],
+          [
+            "<a href=\"/reallive-2675-10/\">강화 루지</a>",
+            "장PD의 AI 여행기",
+            "인천광역시 강화군 길상면 장흥로 217 강화씨사이드리조트",
+            "032-930-9000"
+          ],
+          [
+            "<a href=\"/reallive-2675-11/\">강화참숯마을</a>",
+            "찜질방",
+            "인천광역시 강화군 선원면 강화동로 861",
+            "032-934-1489"
+          ],
+          [
+            "<a href=\"/reallive-2675-12/\">갯바다 해물 꽃게탕</a>",
+            "식당",
+            "인천광역시 강화군 삼산면 삼산남로 824 갯바다해물꽃게탕 1층, 2층",
+            "032-933-6688"
+          ],
+          [
+            "<a href=\"/reallive-2675-13/\">교동도 화개정원 모노레일</a>",
+            "장PD의 AI 여행기",
+            "인천광역시 강화군 교동면 교동동로471번길 6-60",
+            "032-933-3300"
+          ],
+          [
+            "<a href=\"/reallive-2675-14/\">청춘부라보</a>",
+            "강아지떡",
+            "인천광역시 강화군 교동면 대룡안길54번길 32 청춘부라보 (대룡시장 내)",
+            "032-932-9006"
+          ],
+          [
+            "<a href=\"/reallive-2675-15/\">제일 다방</a>",
+            "장PD의 AI 여행기",
+            "인천광역시 강화군 교동면 교동남로 11-6 2층 제일다방 (대룡시장 내)",
+            "0507-1335-4055"
+          ],
+          [
+            "유튜브채널 <24시이음동물의료센터>",
+            "달라야 사는 크리에이터",
+            "—",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2675-16/\">앵무새 카페</a>",
+            "달라야 사는 크리에이터",
+            "경기도 남양주시 덕송2로6번길 2-16 1층 <리프패럿 별내점>",
+            "0507-1379-8186"
+          ],
+          [
+            "<a href=\"/reallive-2675-17/\">특수동물 용품점</a>",
+            "달라야 사는 크리에이터",
+            "경기도 화성특례시 동탄구 동탄치동천로2길 4-8 102호 <특별한동물가게 화성본점>",
+            "0507-1360-2161"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2675.jpg",
+          "cap": "2TV 생생정보 2675회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229429-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2675회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2675회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229429-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11478"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.28 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "생생현장 - 통영 굴, 더 맛있게 건강하게!",
+            "<a href=\"/reallive-2675-1/\">굴 수하식수협</a>, <a href=\"/reallive-2675-2/\">동백수산</a>, <a href=\"/reallive-2675-3/\">향토집</a>"
+          ],
+          [
+            "가격파괴 Why - 국내산 닭 3종+돼지고기 4종 무한 리필 1인 (?)원",
+            "<a href=\"/reallive-2675-4/\">계돼지 대구동성로점</a>"
+          ],
+          [
+            "핫 플레이스 NOW - 외국인에게 입소문 난 광장시장 이불 골목",
+            "<a href=\"/reallive-2675-5/\">광성침구</a>, <a href=\"/reallive-2675-6/\">88이불집</a>, <a href=\"/reallive-2675-7/\">갑순네식당</a>, <a href=\"/reallive-2675-8/\">동원수예점</a>, <a href=\"/reallive-2675-9/\">나래커튼</a>"
+          ],
+          [
+            "장PD의 AI 여행기 - 서울 근교에서 즐기는 겨울철 놀이터!",
+            "<a href=\"/reallive-2675-10/\">강화 루지</a>, <a href=\"/reallive-2675-11/\">강화참숯마을</a>, <a href=\"/reallive-2675-12/\">갯바다 해물 꽃게탕</a>, <a href=\"/reallive-2675-13/\">교동도 화개정원 모노레일</a>, <a href=\"/reallive-2675-14/\">청춘부라보</a>, <a href=\"/reallive-2675-15/\">제일 다방</a>"
+          ],
+          [
+            "달라야 사는 크리에이터 - 작은 생명들을 살리는 특수동물 수의사",
+            "유튜브채널 <24시이음동물의료센터>, <a href=\"/reallive-2675-16/\">앵무새 카페</a>, <a href=\"/reallive-2675-17/\">특수동물 용품점</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.28 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2675-4/\">계돼지 대구동성로점</a>",
+            "영업시간: 매일 12시 ~ 24시"
+          ],
+          [
+            "<a href=\"/reallive-2675-10/\">강화 루지</a>",
+            "운영 시간: 9:00 ~ 17:00 (※ 매주 주말 9:00 ~ 17:30)"
+          ],
+          [
+            "<a href=\"/reallive-2675-11/\">강화참숯마을</a>",
+            "운영 시간: 9:00 ~ 21:00 (※ 매주 수요일 정기휴무, 빨간날 수요일은 정상영업)"
+          ],
+          [
+            "<a href=\"/reallive-2675-12/\">갯바다 해물 꽃게탕</a>",
+            "운영 시간: 7:00 ~ 20:30 (※ 매주 주말 7:00 ~ 21:00)"
+          ],
+          [
+            "<a href=\"/reallive-2675-13/\">교동도 화개정원 모노레일</a>",
+            "운영 시간: 9:15 ~ 17:00<br>(※ 매주 주말 9: 00 ~ 17:00, 동절기 기상악화 시 유동적 운영)<br>대룡시장: 032-934-1000 (상인회)"
+          ],
+          [
+            "<a href=\"/reallive-2675-14/\">청춘부라보</a>",
+            "운영 시간: 10:00 ~ 17:00 (※ 매주 주말 9:00 ~ 18:00)"
+          ],
+          [
+            "<a href=\"/reallive-2675-15/\">제일 다방</a>",
+            "운영 시간: 9:00 ~ 18:00"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2675회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2675회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026229429-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2675회(12월 28일)에 나온 곳은 어디인가요?",
+      "a": "굴 수하식수협(경상남도 통영시), 동백수산(경상남도 통영시), 향토집(경상남도 통영시), 계돼지 대구동성로점(대구광역시 중구), 광성침구(서울특별시 종로구), 88이불집(서울특별시 종로구), 갑순네식당(서울특별시 종로구), 동원수예점(서울특별시 종로구)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2675회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2675회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2675-1",
+      "name": "굴 수하식수협",
+      "desc": "12.28 · 생생현장"
+    },
+    {
+      "slug": "reallive-2675-2",
+      "name": "동백수산",
+      "desc": "12.28 · 생생현장"
+    },
+    {
+      "slug": "reallive-2675-3",
+      "name": "향토집",
+      "desc": "12.28 · 생생현장"
+    },
+    {
+      "slug": "reallive-2675-4",
+      "name": "계돼지 대구동성로점",
+      "desc": "12.28 · 가격파괴 Why"
+    },
+    {
+      "slug": "reallive-2675-5",
+      "name": "광성침구",
+      "desc": "12.28 · 핫 플레이스 NOW"
+    },
+    {
+      "slug": "reallive-2675-6",
+      "name": "88이불집",
+      "desc": "12.28 · 핫 플레이스 NOW"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.28 (월)) · KBS 공식 회차 데이터(2675회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-29",
+  "updatedAt": "2026-12-29T04:59:05+09:00"
+}
