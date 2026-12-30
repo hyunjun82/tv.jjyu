@@ -1,0 +1,340 @@
+{
+  "slug": "reallive-2676",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2676회 12월 29일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 29일 2676회 방송 맛집·장소",
+  "shortName": "12.29 생생정보 2676회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.29 (화) · 2676회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2676.jpg",
+  "thumb": "/img/reallive-2676.jpg",
+  "badges": [
+    "2676회 · 12.29",
+    "9곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2676회"
+    ],
+    [
+      "방송일",
+      "2026.12.29 (화)"
+    ],
+    [
+      "소개된 곳",
+      "9곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "7곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.29 (화) KBS 2TV 생생정보 2676회에 나온 곳은 <b>9곳</b>입니다. <b>타임사운드</b>, <b>서울예술대학교</b>, <b>무주오리</b>, <b>경동시장</b>, <b>왼손 우동짜장탕수육</b>, <b>서울한방진흥센터</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2676회 다시보기",
+      "sub": "KBS 공식 · 12.29 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026235548-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11479"
+    }
+  ],
+  "quick": [
+    {
+      "label": "타임사운드",
+      "url": "/reallive-2676-1/",
+      "kind": "map"
+    },
+    {
+      "label": "서울예술대학교",
+      "url": "/reallive-2676-2/",
+      "kind": "map"
+    },
+    {
+      "label": "무주오리",
+      "url": "/reallive-2676-3/",
+      "kind": "map"
+    },
+    {
+      "label": "경동시장",
+      "url": "/reallive-2676-4/",
+      "kind": "map"
+    },
+    {
+      "label": "왼손 우동짜장탕수육",
+      "url": "/reallive-2676-5/",
+      "kind": "map"
+    },
+    {
+      "label": "서울한방진흥센터",
+      "url": "/reallive-2676-6/",
+      "kind": "map"
+    },
+    {
+      "label": "정동전망대",
+      "url": "/reallive-2676-7/",
+      "kind": "map"
+    },
+    {
+      "label": "국립극장 하늘자리 구내식당",
+      "url": "/reallive-2676-8/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 29일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2676회 KBS 방송정보에 올라온 곳은 9곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2676-1/\">타임사운드</a>",
+            "엄청난 친구들의 아찔한 재능",
+            "서울특별시 서초구 바우뫼로41길 8 정훈빌딩 지하",
+            "02-3462-6235"
+          ],
+          [
+            "<a href=\"/reallive-2676-2/\">서울예술대학교</a>",
+            "엄청난 친구들의 아찔한 재능",
+            "경기도 안산시 단원구 예술대학로 171",
+            "031-412-7100"
+          ],
+          [
+            "<a href=\"/reallive-2676-3/\">무주오리</a>",
+            "결정적 한 수",
+            "전북특별자치도 무주군 설천면 구천동로 1051",
+            "0507-1391-8484"
+          ],
+          [
+            "<a href=\"/reallive-2676-4/\">경동시장</a>",
+            "얼마일까요? 가성비 투어",
+            "서울특별시 동대문구 고산자로36길 3",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2676-5/\">왼손 우동짜장탕수육</a>",
+            "얼마일까요? 가성비 투어",
+            "서울특별시 동대문구 이문로 61 1층",
+            "0507-1371-2499"
+          ],
+          [
+            "<a href=\"/reallive-2676-6/\">서울한방진흥센터</a>",
+            "매주 화요일 정기 휴무",
+            "서울특별시 동대문구 약령중앙로 26 서울한방진흥센터",
+            "02-969-9241"
+          ],
+          [
+            "<a href=\"/reallive-2676-7/\">정동전망대</a>",
+            "매주 화요일 정기 휴무",
+            "서울특별시 중구 덕수궁길 15",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2676-8/\">국립극장 하늘자리 구내식당</a>",
+            "매주 화요일 정기 휴무",
+            "서울특별시 중구 장충단로 59, 해오름 극장 왼편 기계동 2층",
+            "02-2280-5843"
+          ],
+          [
+            "<a href=\"/reallive-2676-9/\">남산골한옥마을</a>",
+            "석식은 사전예약 시에만 운영합니다.",
+            "서울특별시 중구 퇴계로34길 28 남산골한옥마을",
+            "02-6358-5533"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2676.jpg",
+          "cap": "2TV 생생정보 2676회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026235548-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2676회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2676회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026235548-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11479"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.29 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "엄청난 친구들의 아찔한 재능 - 온몸으로 리듬을 연주하는 소년",
+            "<a href=\"/reallive-2676-1/\">타임사운드</a>, <a href=\"/reallive-2676-2/\">서울예술대학교</a>"
+          ],
+          [
+            "결정적 한 수 - 보양식으로 제격! 오리백숙 & 더덕오리불고기",
+            "<a href=\"/reallive-2676-3/\">무주오리</a>"
+          ],
+          [
+            "얼마일까요? 가성비 투어 - 서울로 떠나는 가성비 연말 여행",
+            "<a href=\"/reallive-2676-4/\">경동시장</a>, <a href=\"/reallive-2676-5/\">왼손 우동짜장탕수육</a>"
+          ],
+          [
+            "매주 화요일 정기 휴무",
+            "<a href=\"/reallive-2676-6/\">서울한방진흥센터</a>, <a href=\"/reallive-2676-7/\">정동전망대</a>, <a href=\"/reallive-2676-8/\">국립극장 하늘자리 구내식당</a>"
+          ],
+          [
+            "석식은 사전예약 시에만 운영합니다.",
+            "<a href=\"/reallive-2676-9/\">남산골한옥마을</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.29 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2676-3/\">무주오리</a>",
+            "영업시간: 매일 10:30 ~ 21:30"
+          ],
+          [
+            "<a href=\"/reallive-2676-4/\">경동시장</a>",
+            "영업시간: 매일 8:00 ~ 18:00 (격주 일요일 정기 휴무)"
+          ],
+          [
+            "<a href=\"/reallive-2676-5/\">왼손 우동짜장탕수육</a>",
+            "영업시간: 매일 10:00 ~ 20:30<br>(15: 00 ~ 16:30 브레이크타임) (20:25 라스트오더)"
+          ],
+          [
+            "<a href=\"/reallive-2676-6/\">서울한방진흥센터</a>",
+            "영업시간: 매일 10:00 ~ 17:00"
+          ],
+          [
+            "<a href=\"/reallive-2676-7/\">정동전망대</a>",
+            "영업시간: 평일 13:30 ~ 17:30, 토요일 9:00 ~ 22:00, 일요일 9:00 ~ 17:30"
+          ],
+          [
+            "<a href=\"/reallive-2676-8/\">국립극장 하늘자리 구내식당</a>",
+            "중식: 평일 11:30 ~ 13:00<br>석식: 평일 17:00 ~ 18:00"
+          ],
+          [
+            "<a href=\"/reallive-2676-9/\">남산골한옥마을</a>",
+            "영업시간: 매일 9:00 ~ 21:00 (매주 월요일 정기 휴무)"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2676회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2676회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026235548-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2676회(12월 29일)에 나온 곳은 어디인가요?",
+      "a": "타임사운드(서울특별시 서초구), 서울예술대학교(경기도 안산시), 무주오리(전북특별자치도 무주군), 경동시장(서울특별시 동대문구), 왼손 우동짜장탕수육(서울특별시 동대문구), 서울한방진흥센터(서울특별시 동대문구), 정동전망대(서울특별시 중구), 국립극장 하늘자리 구내식당(서울특별시 중구)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2676회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2676회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2676-1",
+      "name": "타임사운드",
+      "desc": "12.29 · 엄청난 친구들의 아찔한 재능"
+    },
+    {
+      "slug": "reallive-2676-2",
+      "name": "서울예술대학교",
+      "desc": "12.29 · 엄청난 친구들의 아찔한 재능"
+    },
+    {
+      "slug": "reallive-2676-3",
+      "name": "무주오리",
+      "desc": "12.29 · 결정적 한 수"
+    },
+    {
+      "slug": "reallive-2676-4",
+      "name": "경동시장",
+      "desc": "12.29 · 얼마일까요? 가성비 투어"
+    },
+    {
+      "slug": "reallive-2676-5",
+      "name": "왼손 우동짜장탕수육",
+      "desc": "12.29 · 얼마일까요? 가성비 투어"
+    },
+    {
+      "slug": "reallive-2676-6",
+      "name": "서울한방진흥센터",
+      "desc": "12.29 · 매주 화요일 정기 휴무"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.29 (화)) · KBS 공식 회차 데이터(2676회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-30",
+  "updatedAt": "2026-12-30T15:11:46+09:00"
+}

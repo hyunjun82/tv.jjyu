@@ -1,0 +1,282 @@
+{
+  "slug": "sixhour-8694",
+  "type": "place",
+  "category": "맛집",
+  "series": "6시 내고향",
+  "seriesSlug": "sixhour",
+  "program": "sixhour",
+  "title": "6시 내고향 8694회 12월 29일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "6시 내고향 12월 29일 8694회 방송 맛집·장소",
+  "shortName": "12.29 6시 내고향 8694회",
+  "subtitle": "",
+  "channel": "KBS 1TV 6시 내고향",
+  "airtime": "2026.12.29 (화) · 8694회",
+  "status": "방송 맛집",
+  "backdrop": "/img/sixhour-8694.jpg",
+  "thumb": "/img/sixhour-8694.jpg",
+  "badges": [
+    "8694회 · 12.29",
+    "6곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 1TV 6시 내고향 8694회"
+    ],
+    [
+      "방송일",
+      "2026.12.29 (화)"
+    ],
+    [
+      "소개된 곳",
+      "6곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "3곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.29 (화) KBS 1TV 6시 내고향 8694회에 나온 곳은 <b>6곳</b>입니다. <b>달콤드림</b>, <b>경북 봉투사</b>, <b>남산동 인쇄전시관</b>, <b>롤러커피</b>, <b>골목음악다방</b>, <b>금보라</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "8694회 다시보기",
+      "sub": "KBS 공식 · 12.29 방송",
+      "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223294-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11479"
+    }
+  ],
+  "quick": [
+    {
+      "label": "달콤드림",
+      "url": "/sixhour-8694-1/",
+      "kind": "map"
+    },
+    {
+      "label": "경북 봉투사",
+      "url": "/sixhour-8694-2/",
+      "kind": "map"
+    },
+    {
+      "label": "남산동 인쇄전시관",
+      "url": "/sixhour-8694-3/",
+      "kind": "map"
+    },
+    {
+      "label": "롤러커피",
+      "url": "/sixhour-8694-4/",
+      "kind": "map"
+    },
+    {
+      "label": "골목음악다방",
+      "url": "/sixhour-8694-5/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 29일 6시 내고향에 나온 곳은 어디인가요?",
+      "lead": "8694회 KBS 방송정보에 올라온 곳은 6곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8694-1/\">달콤드림</a>",
+            "감귤",
+            "서귀포시 강정동 100",
+            "010-4109-6326 / 010-2782-6326"
+          ],
+          [
+            "<a href=\"/sixhour-8694-2/\">경북 봉투사</a>",
+            "인쇄",
+            "대구광역시 중구 재마루길 10",
+            "010-2505-7553 / 053-259-1202"
+          ],
+          [
+            "<a href=\"/sixhour-8694-3/\">남산동 인쇄전시관</a>",
+            "전시관",
+            "대구광역시 중구 명륜로 25",
+            "—"
+          ],
+          [
+            "<a href=\"/sixhour-8694-4/\">롤러커피</a>",
+            "카페",
+            "대구광역시 중구 남산동 444, 달구벌대로 414길36",
+            "053-253-7584"
+          ],
+          [
+            "<a href=\"/sixhour-8694-5/\">골목음악다방</a>",
+            "명소",
+            "충남 청양군 청양읍 칠갑산로9길 13",
+            "—"
+          ],
+          [
+            "금보라",
+            "가지",
+            "—",
+            "010-8930-5593"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/sixhour-8694.jpg",
+          "cap": "6시 내고향 8694회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223294-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "8694회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8694회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223294-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11479"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.29 6시 내고향 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "감귤밭의 트로트 스타!",
+            "<a href=\"/sixhour-8694-1/\">달콤드림</a>"
+          ],
+          [
+            "추억 복원소 - 세월을 찍어낸 사람들",
+            "<a href=\"/sixhour-8694-2/\">경북 봉투사</a>, <a href=\"/sixhour-8694-3/\">남산동 인쇄전시관</a>, <a href=\"/sixhour-8694-4/\">롤러커피</a>"
+          ],
+          [
+            "달려라 고향버스 - 충남 청양",
+            "<a href=\"/sixhour-8694-5/\">골목음악다방</a>"
+          ],
+          [
+            "홍보 장사 만만세 - 가지고 싶은 가지의 매력",
+            "금보라"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.29 6시 내고향 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/sixhour-8694-1/\">달콤드림</a>",
+            "온라인 판매처: https://smartstore.naver.com/jjdmarket"
+          ],
+          [
+            "<a href=\"/sixhour-8694-5/\">골목음악다방</a>",
+            "블로그: https://blog.naver.com/moliff7"
+          ],
+          [
+            "금보라",
+            "판매 단위: 3kg, 5kg, 8kg"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "6시 내고향은 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 1TV 6시 내고향은 평일 오후 6시 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "8694회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "8694회 다시보기",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2000-0093&program_id=PS-2026223294-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "6시 내고향 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/1tv/culture/sixhour"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "6시 내고향 8694회(12월 29일)에 나온 곳은 어디인가요?",
+      "a": "달콤드림(서귀포시 강정동), 경북 봉투사(대구광역시 중구), 남산동 인쇄전시관(대구광역시 중구), 롤러커피(대구광역시 중구), 골목음악다방(충남 청양군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "6시 내고향 8694회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「8694회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "sixhour-8694-1",
+      "name": "달콤드림",
+      "desc": "12.29 · 감귤"
+    },
+    {
+      "slug": "sixhour-8694-2",
+      "name": "경북 봉투사",
+      "desc": "12.29 · 인쇄"
+    },
+    {
+      "slug": "sixhour-8694-3",
+      "name": "남산동 인쇄전시관",
+      "desc": "12.29 · 전시관"
+    },
+    {
+      "slug": "sixhour-8694-4",
+      "name": "롤러커피",
+      "desc": "12.29 · 카페"
+    },
+    {
+      "slug": "sixhour-8694-5",
+      "name": "골목음악다방",
+      "desc": "12.29 · 명소"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.29 (화)) · KBS 공식 회차 데이터(8694회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-30",
+  "updatedAt": "2026-12-30T15:11:46+09:00"
+}
