@@ -1,0 +1,295 @@
+{
+  "slug": "reallive-2677",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2677회 12월 30일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 30일 2677회 방송 맛집·장소",
+  "shortName": "12.30 생생정보 2677회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.30 (수) · 2677회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2677.jpg",
+  "thumb": "/img/reallive-2677.jpg",
+  "badges": [
+    "2677회 · 12.30",
+    "7곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2677회"
+    ],
+    [
+      "방송일",
+      "2026.12.30 (수)"
+    ],
+    [
+      "소개된 곳",
+      "7곳 (KBS 방송정보 기준)"
+    ],
+    [
+      "가격·영업시간 표기",
+      "2곳"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.30 (수) KBS 2TV 생생정보 2677회에 나온 곳은 <b>7곳</b>입니다. <b>보양식 하순옥 황금안동국시 인천계양점</b>, <b>강서 윈터 스케이트장</b>, <b>슬도</b>, <b>태화강 국가정원</b>, <b>반도이용원</b>, <b>명성떡집</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2677회 다시보기",
+      "sub": "KBS 공식 · 12.30 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236096-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11480"
+    }
+  ],
+  "quick": [
+    {
+      "label": "보양식 하순옥 황금안동국시 인천계양점",
+      "url": "/reallive-2677-1/",
+      "kind": "map"
+    },
+    {
+      "label": "강서 윈터 스케이트장",
+      "url": "/reallive-2677-2/",
+      "kind": "map"
+    },
+    {
+      "label": "슬도",
+      "url": "/reallive-2677-3/",
+      "kind": "map"
+    },
+    {
+      "label": "태화강 국가정원",
+      "url": "/reallive-2677-4/",
+      "kind": "map"
+    },
+    {
+      "label": "반도이용원",
+      "url": "/reallive-2677-5/",
+      "kind": "map"
+    },
+    {
+      "label": "명성떡집",
+      "url": "/reallive-2677-6/",
+      "kind": "map"
+    },
+    {
+      "label": "언양알프스시장",
+      "url": "/reallive-2677-7/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 30일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2677회 KBS 방송정보에 올라온 곳은 7곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2677-1/\">보양식 하순옥 황금안동국시 인천계양점</a>",
+            "오늘 또 방문: 스타밥집",
+            "인천광역시 계양구 경명대로 958 1층 101호",
+            "0507-1376-2648"
+          ],
+          [
+            "<a href=\"/reallive-2677-2/\">강서 윈터 스케이트장</a>",
+            "신(新)VJ특공대",
+            "서울특별시 강서구 마곡중앙5로 9 (마곡광장)",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2677-3/\">슬도</a>",
+            "떠나요~ 이야기로(路)",
+            "울산광역시 동구 방어동 산5-3",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2677-4/\">태화강 국가정원</a>",
+            "떠나요~ 이야기로(路)",
+            "울산광역시 중구 태화강국가정원길 154",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2677-5/\">반도이용원</a>",
+            "떠나요~ 이야기로(路)",
+            "울산광역시 중구 옥골샘4길 9",
+            "052-246-2263"
+          ],
+          [
+            "<a href=\"/reallive-2677-6/\">명성떡집</a>",
+            "떠나요~ 이야기로(路)",
+            "울산광역시 중구 운골8길 30",
+            "052-249-0207"
+          ],
+          [
+            "<a href=\"/reallive-2677-7/\">언양알프스시장</a>",
+            "떠나요~ 이야기로(路)",
+            "울산광역시 울주군 언양읍 장터1길 12-1",
+            "—"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2677.jpg",
+          "cap": "2TV 생생정보 2677회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236096-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2677회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2677회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236096-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11480"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.30 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "오늘 또 방문: 스타밥집 - 가수 은가은의 단골 밥집",
+            "<a href=\"/reallive-2677-1/\">보양식 하순옥 황금안동국시 인천계양점</a>"
+          ],
+          [
+            "신(新)VJ특공대 - 얼음 없이 쌩쌩?! 도심 속 이색 스케이트장",
+            "<a href=\"/reallive-2677-2/\">강서 윈터 스케이트장</a>"
+          ],
+          [
+            "떠나요~ 이야기로(路) - 떡국은 떡국인데 가래떡이 없는 떡국은?",
+            "<a href=\"/reallive-2677-3/\">슬도</a>, <a href=\"/reallive-2677-4/\">태화강 국가정원</a>, <a href=\"/reallive-2677-5/\">반도이용원</a>, <a href=\"/reallive-2677-6/\">명성떡집</a>, <a href=\"/reallive-2677-7/\">언양알프스시장</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec2b",
+      "tab": "가격·영업시간",
+      "heading": "12.30 생생정보 가격·영업시간 나온 곳은?",
+      "lead": "KBS 제작진이 방송정보에 가격·영업시간·주차를 적은 곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "KBS 방송정보 표기"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2677-1/\">보양식 하순옥 황금안동국시 인천계양점</a>",
+            "메뉴: 보양식 황금수육 안동국시 : 26,000원"
+          ],
+          [
+            "<a href=\"/reallive-2677-2/\">강서 윈터 스케이트장</a>",
+            "운영 기간: 2026년 12월 24일(목) ~ 2027년 1월 24일(일)<br>운영 시간: 매일 13:00~21:00<br>이용 요금: 1인 2,000원 (스케이트 및 보호장구 대여료 포함)<br>예약 홈페이지: 강서스케이트.com"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2677회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2677회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236096-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2677회(12월 30일)에 나온 곳은 어디인가요?",
+      "a": "보양식 하순옥 황금안동국시 인천계양점(인천광역시 계양구), 강서 윈터 스케이트장(서울특별시 강서구), 슬도(울산광역시 동구), 태화강 국가정원(울산광역시 중구), 반도이용원(울산광역시 중구), 명성떡집(울산광역시 중구), 언양알프스시장(울산광역시 울주군)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2677회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2677회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2677-1",
+      "name": "보양식 하순옥 황금안동국시 인천계양점",
+      "desc": "12.30 · 오늘 또 방문: 스타밥집"
+    },
+    {
+      "slug": "reallive-2677-2",
+      "name": "강서 윈터 스케이트장",
+      "desc": "12.30 · 신(新)VJ특공대"
+    },
+    {
+      "slug": "reallive-2677-3",
+      "name": "슬도",
+      "desc": "12.30 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2677-4",
+      "name": "태화강 국가정원",
+      "desc": "12.30 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2677-5",
+      "name": "반도이용원",
+      "desc": "12.30 · 떠나요~ 이야기로(路)"
+    },
+    {
+      "slug": "reallive-2677-6",
+      "name": "명성떡집",
+      "desc": "12.30 · 떠나요~ 이야기로(路)"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.30 (수)) · KBS 공식 회차 데이터(2677회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-30",
+  "updatedAt": "2026-12-30T23:21:21+09:00"
+}
