@@ -1,0 +1,308 @@
+{
+  "slug": "reallive-2678-6",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 정산서다실 구례 위치 전화번호 12월 31일",
+  "name": "정산서다실",
+  "shortName": "정산서다실",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.31 (목) 방송 · 나나랜드",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2678.jpg",
+  "thumb": "/img/reallive-2678.jpg",
+  "badges": [
+    "2678회 · 12.31",
+    "나나랜드",
+    "전남광주통합특별시 구례군"
+  ],
+  "facts": [
+    [
+      "상호",
+      "정산서다실"
+    ],
+    [
+      "지역",
+      "전남광주통합특별시 구례군"
+    ],
+    [
+      "주소",
+      "전남광주통합특별시 구례군 토지면 곡전재길 15-3"
+    ],
+    [
+      "전화",
+      "061-781-8654"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2678회 (2026.12.31 (목))"
+    ],
+    [
+      "코너",
+      "나나랜드"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>정산서다실</b>은 2026.12.31 (목) KBS 2TV 생생정보 2678회 「나나랜드」(지리산 부부의 오래된 신혼집) 편에 나온 곳입니다. 주소는 <b>전남광주통합특별시 구례군 토지면 곡전재길 15-3</b>, 전화는 <b>061-781-8654</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2678회 다시보기",
+      "sub": "KBS 공식 · 12.31 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236098-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%A0%95%EC%82%B0%EC%84%9C%EB%8B%A4%EC%8B%A4%20%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B5%AC%EB%A1%80%EA%B5%B0"
+    },
+    {
+      "kind": "tel",
+      "label": "전화 걸기",
+      "sub": "061-781-8654",
+      "url": "tel:0617818654"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11481",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%A0%95%EC%82%B0%EC%84%9C%EB%8B%A4%EC%8B%A4%20%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B5%AC%EB%A1%80%EA%B5%B0",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "정산서다실 생생정보 어느 코너에 나왔나요?",
+      "lead": "2026.12.31 (목) KBS 2TV 생생정보 2678회 「나나랜드」(지리산 부부의 오래된 신혼집) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2026.12.31 (목)"
+          ],
+          [
+            "회차",
+            "2678회"
+          ],
+          [
+            "코너",
+            "나나랜드"
+          ],
+          [
+            "코너 제목",
+            "지리산 부부의 오래된 신혼집"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2678.jpg",
+          "cap": "2TV 생생정보 2678회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236098-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2678회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2678회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236098-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11481"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "정산서다실 위치·주소·전화번호는?",
+      "lead": "주소는 전남광주통합특별시 구례군 토지면 곡전재길 15-3입니다. 전화는 061-781-8654입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "정산서다실"
+          ],
+          [
+            "주소",
+            "전남광주통합특별시 구례군 토지면 곡전재길 15-3"
+          ],
+          [
+            "지역",
+            "전남광주통합특별시 구례군"
+          ],
+          [
+            "전화",
+            "061-781-8654"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%A0%95%EC%82%B0%EC%84%9C%EB%8B%A4%EC%8B%A4%20%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC%ED%86%B5%ED%95%A9%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B5%AC%EB%A1%80%EA%B5%B0"
+        },
+        {
+          "kind": "tel",
+          "label": "전화 걸기",
+          "sub": "061-781-8654",
+          "url": "tel:0617818654"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "12.31 방송 전체",
+      "heading": "12.31 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2678회 KBS 방송정보에 올라온 곳은 모두 8곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "란롤",
+            "시골빵집",
+            "—"
+          ],
+          [
+            "<a href=\"/reallive-2678-1/\">텍사스프라임 양평점</a>",
+            "맛집 맞수다",
+            "경기도 양평군 강하면 강남로 267 1층"
+          ],
+          [
+            "<a href=\"/reallive-2678-2/\">망원돈</a>",
+            "맛집 맞수다",
+            "서울특별시 마포구 망원로 29 1층"
+          ],
+          [
+            "<a href=\"/reallive-2678-3/\">숯가마</a>",
+            "아르바이트 식당 / 소리산참숯굽는마을",
+            "경기도 양평군 단월면 석산돌고갯길 12-29"
+          ],
+          [
+            "<a href=\"/reallive-2678-4/\">몽실식당</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 양평군 양평읍 양평장터길 9-1"
+          ],
+          [
+            "<a href=\"/reallive-2678-5/\">양평빙송어축제</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 양평군 단월면 곱다니길 55-2 수미마을"
+          ],
+          [
+            "<a href=\"/reallive-2678-6/\">정산서다실</a>",
+            "나나랜드",
+            "전남광주통합특별시 구례군 토지면 곡전재길 15-3"
+          ],
+          [
+            "<a href=\"/reallive-2678-7/\">바이스원</a>",
+            "골든타임 히어로",
+            "서울특별시 마포구 양화로 136 SVC Seoul 10층"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "12.31 생생정보 총정리",
+          "url": "/reallive-2678/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "정산서다실 위치는 어디인가요?",
+      "a": "전남광주통합특별시 구례군 토지면 곡전재길 15-3입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "정산서다실 전화번호는 몇 번인가요?",
+      "a": "061-781-8654입니다(KBS 공식 방송정보 표기)."
+    },
+    {
+      "q": "정산서다실 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2678회 (2026.12.31 (목)) 「나나랜드」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2678회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2678회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2678-1",
+      "name": "텍사스프라임 양평점",
+      "desc": "12.31 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2678-2",
+      "name": "망원돈",
+      "desc": "12.31 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2678-3",
+      "name": "숯가마",
+      "desc": "12.31 · 아르바이트 식당 / 소리산참숯굽는마을"
+    },
+    {
+      "slug": "reallive-2678-4",
+      "name": "몽실식당",
+      "desc": "12.31 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2678-5",
+      "name": "양평빙송어축제",
+      "desc": "12.31 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2678-7",
+      "name": "바이스원",
+      "desc": "12.31 · 골든타임 히어로"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.31 (목) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2678회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-31",
+  "updatedAt": "2026-12-31T23:31:11+09:00"
+}

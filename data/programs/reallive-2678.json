@@ -1,0 +1,282 @@
+{
+  "slug": "reallive-2678",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 2678회 12월 31일 다시보기 맛집 위치 전화번호 총정리",
+  "name": "2TV 생생정보 12월 31일 2678회 방송 맛집·장소",
+  "shortName": "12.31 생생정보 2678회",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2026.12.31 (목) · 2678회",
+  "status": "방송 맛집",
+  "backdrop": "/img/reallive-2678.jpg",
+  "thumb": "/img/reallive-2678.jpg",
+  "badges": [
+    "2678회 · 12.31",
+    "8곳"
+  ],
+  "facts": [
+    [
+      "방송",
+      "KBS 2TV 생생정보 2678회"
+    ],
+    [
+      "방송일",
+      "2026.12.31 (목)"
+    ],
+    [
+      "소개된 곳",
+      "8곳 (KBS 방송정보 기준)"
+    ]
+  ],
+  "next": null,
+  "intro": "2026.12.31 (목) KBS 2TV 생생정보 2678회에 나온 곳은 <b>8곳</b>입니다. <b>란롤</b>, <b>텍사스프라임 양평점</b>, <b>망원돈</b>, <b>숯가마</b>, <b>몽실식당</b>, <b>양평빙송어축제</b> 입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2678회 다시보기",
+      "sub": "KBS 공식 · 12.31 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236098-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "link",
+      "label": "KBS 공식 방송정보 원문",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11481"
+    }
+  ],
+  "quick": [
+    {
+      "label": "텍사스프라임 양평점",
+      "url": "/reallive-2678-1/",
+      "kind": "map"
+    },
+    {
+      "label": "망원돈",
+      "url": "/reallive-2678-2/",
+      "kind": "map"
+    },
+    {
+      "label": "숯가마",
+      "url": "/reallive-2678-3/",
+      "kind": "map"
+    },
+    {
+      "label": "몽실식당",
+      "url": "/reallive-2678-4/",
+      "kind": "map"
+    },
+    {
+      "label": "양평빙송어축제",
+      "url": "/reallive-2678-5/",
+      "kind": "map"
+    },
+    {
+      "label": "정산서다실",
+      "url": "/reallive-2678-6/",
+      "kind": "map"
+    },
+    {
+      "label": "바이스원",
+      "url": "/reallive-2678-7/",
+      "kind": "map"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "오늘 나온 곳",
+      "heading": "12월 31일 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2678회 KBS 방송정보에 올라온 곳은 8곳입니다. 상호를 누르면 가게별 위치·전화 페이지로 이동합니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소",
+          "전화"
+        ],
+        "rows": [
+          [
+            "란롤",
+            "시골빵집",
+            "—",
+            "055-255-6037"
+          ],
+          [
+            "<a href=\"/reallive-2678-1/\">텍사스프라임 양평점</a>",
+            "맛집 맞수다",
+            "경기도 양평군 강하면 강남로 267 1층",
+            "0507-1341-6636"
+          ],
+          [
+            "<a href=\"/reallive-2678-2/\">망원돈</a>",
+            "맛집 맞수다",
+            "서울특별시 마포구 망원로 29 1층",
+            "0507-1434-5622"
+          ],
+          [
+            "<a href=\"/reallive-2678-3/\">숯가마</a>",
+            "아르바이트 식당 / 소리산참숯굽는마을",
+            "경기도 양평군 단월면 석산돌고갯길 12-29",
+            "031-774-4726"
+          ],
+          [
+            "<a href=\"/reallive-2678-4/\">몽실식당</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 양평군 양평읍 양평장터길 9-1",
+            "0507-1318-9296"
+          ],
+          [
+            "<a href=\"/reallive-2678-5/\">양평빙송어축제</a>",
+            "해피 벌(고)쓰(고)데이",
+            "경기도 양평군 단월면 곱다니길 55-2 수미마을",
+            "0507-1320-5205"
+          ],
+          [
+            "<a href=\"/reallive-2678-6/\">정산서다실</a>",
+            "나나랜드",
+            "전남광주통합특별시 구례군 토지면 곡전재길 15-3",
+            "061-781-8654"
+          ],
+          [
+            "<a href=\"/reallive-2678-7/\">바이스원</a>",
+            "골든타임 히어로",
+            "서울특별시 마포구 양화로 136 SVC Seoul 10층",
+            "0507-1409-8334"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2678.jpg",
+          "cap": "2TV 생생정보 2678회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236098-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2678회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2678회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236098-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11481"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "코너별",
+      "heading": "12.31 생생정보 코너별로 어디가 나왔나요?",
+      "lead": "KBS 방송정보에 적힌 코너 순서 그대로입니다.",
+      "table": {
+        "head": [
+          "코너",
+          "나온 곳"
+        ],
+        "rows": [
+          [
+            "시골빵집 - 제철 통딸기 품은 폭신한 롤케이크",
+            "란롤"
+          ],
+          [
+            "맛집 맞수다 - 연말 고기 대전! 돼지갈비 vs 바비큐 모둠 세트",
+            "<a href=\"/reallive-2678-1/\">텍사스프라임 양평점</a>, <a href=\"/reallive-2678-2/\">망원돈</a>"
+          ],
+          [
+            "해피 벌(고)쓰(고)데이 - 코미디언 서태훈의 경기도 양평군",
+            "<a href=\"/reallive-2678-3/\">숯가마</a>, <a href=\"/reallive-2678-4/\">몽실식당</a>, <a href=\"/reallive-2678-5/\">양평빙송어축제</a>"
+          ],
+          [
+            "나나랜드 - 지리산 부부의 오래된 신혼집",
+            "<a href=\"/reallive-2678-6/\">정산서다실</a>"
+          ],
+          [
+            "골든타임 히어로 - 다시 만난 순직 영웅들",
+            "<a href=\"/reallive-2678-7/\">바이스원</a>"
+          ]
+        ]
+      },
+      "paragraphs": []
+    },
+    {
+      "id": "sec3",
+      "tab": "방송 시간",
+      "heading": "2TV 생생정보는 언제 방송하고 다시보기는 어디서 하나요?",
+      "lead": "KBS 2TV 생생정보는 평일 오후 6시 35분 방송합니다(KBS 공식 회차 편성).",
+      "paragraphs": [
+        "2678회 다시보기는 KBS 공식 홈페이지에서 볼 수 있습니다."
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2678회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236098-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "2TV 생생정보 공식 홈페이지",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "2TV 생생정보 2678회(12월 31일)에 나온 곳은 어디인가요?",
+      "a": "텍사스프라임 양평점(경기도 양평군), 망원돈(서울특별시 마포구), 숯가마(경기도 양평군), 몽실식당(경기도 양평군), 양평빙송어축제(경기도 양평군), 정산서다실(전남광주통합특별시 구례군), 바이스원(서울특별시 마포구)입니다. 위 목록에서 이름을 누르면 주소와 전화번호가 나옵니다."
+    },
+    {
+      "q": "2TV 생생정보 2678회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2678회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2678-1",
+      "name": "텍사스프라임 양평점",
+      "desc": "12.31 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2678-2",
+      "name": "망원돈",
+      "desc": "12.31 · 맛집 맞수다"
+    },
+    {
+      "slug": "reallive-2678-3",
+      "name": "숯가마",
+      "desc": "12.31 · 아르바이트 식당 / 소리산참숯굽는마을"
+    },
+    {
+      "slug": "reallive-2678-4",
+      "name": "몽실식당",
+      "desc": "12.31 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2678-5",
+      "name": "양평빙송어축제",
+      "desc": "12.31 · 해피 벌(고)쓰(고)데이"
+    },
+    {
+      "slug": "reallive-2678-6",
+      "name": "정산서다실",
+      "desc": "12.31 · 나나랜드"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2026.12.31 (목)) · KBS 공식 회차 데이터(2678회)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2026-12-31",
+  "updatedAt": "2026-12-31T23:31:11+09:00"
+}
