@@ -1,0 +1,304 @@
+{
+  "slug": "reallive-2679-9",
+  "type": "place",
+  "category": "맛집",
+  "series": "2TV 생생정보",
+  "seriesSlug": "reallive",
+  "program": "reallive",
+  "title": "생생정보 숙호마을 남해 위치 주소 1월 1일",
+  "name": "숙호마을",
+  "shortName": "숙호마을",
+  "subtitle": "",
+  "channel": "KBS 2TV 생생정보",
+  "airtime": "2027.01.01 (금) 방송 · 미스터Lee의 사진 한 컷, 대한민국",
+  "status": "방송 장소",
+  "backdrop": "/img/reallive-2679.jpg",
+  "thumb": "/img/reallive-2679.jpg",
+  "badges": [
+    "2679회 · 1.1",
+    "미스터Lee의 사진 한 컷, 대한민국",
+    "경남 남해군"
+  ],
+  "facts": [
+    [
+      "상호",
+      "숙호마을"
+    ],
+    [
+      "지역",
+      "경남 남해군"
+    ],
+    [
+      "주소",
+      "경남 남해군 남면"
+    ],
+    [
+      "방송",
+      "KBS 2TV 생생정보 2679회 (2027.01.01 (금))"
+    ],
+    [
+      "코너",
+      "미스터Lee의 사진 한 컷, 대한민국"
+    ]
+  ],
+  "next": null,
+  "intro": "<b>숙호마을</b>은 2027.01.01 (금) KBS 2TV 생생정보 2679회 「미스터Lee의 사진 한 컷, 대한민국」(497번째 미션, 경상남도 남해군) 편에 나온 곳입니다. 주소는 <b>경남 남해군 남면</b>입니다.",
+  "ctas": [
+    {
+      "kind": "kbs",
+      "label": "2679회 다시보기",
+      "sub": "KBS 공식 · 1.1 방송",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236099-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+    },
+    {
+      "kind": "map",
+      "label": "네이버 지도로 보기",
+      "sub": "위치 · 길찾기",
+      "url": "https://map.naver.com/p/search/%EC%88%99%ED%98%B8%EB%A7%88%EC%9D%84%20%EA%B2%BD%EB%82%A8%20%EB%82%A8%ED%95%B4%EA%B5%B0"
+    }
+  ],
+  "quick": [
+    {
+      "label": "KBS 공식 방송정보",
+      "url": "https://iaudience.kbs.co.kr/broadcast/11482",
+      "kind": "link"
+    },
+    {
+      "label": "카카오맵에서 보기",
+      "url": "https://map.kakao.com/?q=%EC%88%99%ED%98%B8%EB%A7%88%EC%9D%84%20%EA%B2%BD%EB%82%A8%20%EB%82%A8%ED%95%B4%EA%B5%B0",
+      "kind": "map"
+    },
+    {
+      "label": "2TV 생생정보 공식 홈페이지",
+      "url": "https://program.kbs.co.kr/2tv/culture/reallive",
+      "kind": "link"
+    }
+  ],
+  "links": [],
+  "ott": [],
+  "sections": [
+    {
+      "id": "sec1",
+      "tab": "방송 내용",
+      "heading": "숙호마을 생생정보 어느 코너에 나왔나요?",
+      "lead": "2027.01.01 (금) KBS 2TV 생생정보 2679회 「미스터Lee의 사진 한 컷, 대한민국」(497번째 미션, 경상남도 남해군) 편에 나온 곳입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "방송일",
+            "2027.01.01 (금)"
+          ],
+          [
+            "회차",
+            "2679회"
+          ],
+          [
+            "코너",
+            "미스터Lee의 사진 한 컷, 대한민국"
+          ],
+          [
+            "코너 제목",
+            "497번째 미션, 경상남도 남해군"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "images": [
+        {
+          "src": "/img/reallive-2679.jpg",
+          "cap": "2TV 생생정보 2679회 (KBS 공식 회차 이미지)",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236099-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03",
+          "kind": "kbs",
+          "label": "2679회 다시보기",
+          "wide": true
+        }
+      ],
+      "actions": [
+        {
+          "kind": "kbs",
+          "label": "2679회 다시보기",
+          "url": "https://program.kbs.co.kr/2tv/culture/reallive/pc/index.html?source=episode&sname=vod&stype=vod&program_code=T2014-0844&program_id=PS-2026236099-01-000&broadcast_complete_yn=N&local_station_code=00&section_code=05&section_sub_code=03"
+        },
+        {
+          "kind": "link",
+          "label": "KBS 공식 방송정보 원문",
+          "url": "https://iaudience.kbs.co.kr/broadcast/11482"
+        }
+      ]
+    },
+    {
+      "id": "sec2",
+      "tab": "위치·전화",
+      "heading": "숙호마을 위치·주소·전화번호는?",
+      "lead": "주소는 경남 남해군 남면입니다.",
+      "table": {
+        "head": [
+          "항목",
+          "내용"
+        ],
+        "rows": [
+          [
+            "상호",
+            "숙호마을"
+          ],
+          [
+            "주소",
+            "경남 남해군 남면"
+          ],
+          [
+            "지역",
+            "경남 남해군"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "map",
+          "label": "네이버 지도로 보기",
+          "sub": "위치 · 길찾기",
+          "url": "https://map.naver.com/p/search/%EC%88%99%ED%98%B8%EB%A7%88%EC%9D%84%20%EA%B2%BD%EB%82%A8%20%EB%82%A8%ED%95%B4%EA%B5%B0"
+        }
+      ]
+    },
+    {
+      "id": "sec4",
+      "tab": "1.1 방송 전체",
+      "heading": "1.1 2TV 생생정보에 나온 곳은 어디인가요?",
+      "lead": "2679회 KBS 방송정보에 올라온 곳은 모두 12곳입니다.",
+      "table": {
+        "head": [
+          "상호",
+          "방송 메뉴·코너",
+          "주소"
+        ],
+        "rows": [
+          [
+            "<a href=\"/reallive-2679-1/\">만어사</a>",
+            "에스앤에스 화제 영상",
+            "경남 밀양시 삼랑진읍 만어로 776"
+          ],
+          [
+            "<a href=\"/reallive-2679-2/\">무해정생국수칼국수</a>",
+            "장사의 신",
+            "경기 의정부시 가능로135번길 43"
+          ],
+          [
+            "<a href=\"/reallive-2679-3/\">한국전통음식연구소</a>",
+            "음식 X-파일",
+            "서울 종로구 돈화문로 71 인산빌딩"
+          ],
+          [
+            "<a href=\"/reallive-2679-4/\">대한민국 술테마박물관</a>",
+            "음식 X-파일",
+            "전북 완주군 구이면 덕천전원길 232-58"
+          ],
+          [
+            "<a href=\"/reallive-2679-5/\">한산소곡주</a>",
+            "음식 X-파일",
+            "충남 서천군 한산면 충절로 1118"
+          ],
+          [
+            "<a href=\"/reallive-2679-6/\">전주는전주 전주한옥마을 본점</a>",
+            "음식 X-파일",
+            "전북 전주시 완산구 태조로 31 1층"
+          ],
+          [
+            "<a href=\"/reallive-2679-7/\">남해양떼목장 양마르뜨언덕</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경남 남해군 삼동면 금암로 179-45"
+          ],
+          [
+            "<a href=\"/reallive-2679-8/\">물미해안전망대</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경남 남해군 삼동면 동부대로 720 물미해안 전망대"
+          ],
+          [
+            "<a href=\"/reallive-2679-9/\">숙호마을</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경남 남해군 남면"
+          ],
+          [
+            "<a href=\"/reallive-2679-10/\">보리암</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경남 남해군 상주면 보리암로 665"
+          ],
+          [
+            "<a href=\"/reallive-2679-11/\">쌍홍문</a>",
+            "미스터Lee의 사진 한 컷, 대한민국",
+            "경남 남해군 상주면"
+          ],
+          [
+            "<a href=\"/reallive-2679-12/\">땅끝으로 가는 길 용가네 전복</a>",
+            "힘쓰니까 청춘이다",
+            "전남광주통합특별시 해남군 송지면 땅끝해안로 1673-4"
+          ]
+        ]
+      },
+      "paragraphs": [],
+      "actions": [
+        {
+          "kind": "link",
+          "label": "1.1 생생정보 총정리",
+          "url": "/reallive-2679/"
+        }
+      ]
+    }
+  ],
+  "cast": [],
+  "episodes": [],
+  "faq": [
+    {
+      "q": "숙호마을 위치는 어디인가요?",
+      "a": "경남 남해군 남면입니다. 화면의 「네이버 지도로 보기」 버튼으로 지도를 열 수 있습니다."
+    },
+    {
+      "q": "숙호마을 방송 날짜와 코너는?",
+      "a": "KBS 2TV 생생정보 2679회 (2027.01.01 (금)) 「미스터Lee의 사진 한 컷, 대한민국」 코너에 나왔습니다."
+    },
+    {
+      "q": "2TV 생생정보 2679회 다시보기는 어디서 보나요?",
+      "a": "KBS 공식 다시보기에서 볼 수 있습니다. 화면의 「2679회 다시보기」 버튼을 누르면 이동합니다."
+    }
+  ],
+  "related": [
+    {
+      "slug": "reallive-2679-1",
+      "name": "만어사",
+      "desc": "1.1 · 에스앤에스 화제 영상"
+    },
+    {
+      "slug": "reallive-2679-2",
+      "name": "무해정생국수칼국수",
+      "desc": "1.1 · 장사의 신"
+    },
+    {
+      "slug": "reallive-2679-3",
+      "name": "한국전통음식연구소",
+      "desc": "1.1 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2679-4",
+      "name": "대한민국 술테마박물관",
+      "desc": "1.1 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2679-5",
+      "name": "한산소곡주",
+      "desc": "1.1 · 음식 X-파일"
+    },
+    {
+      "slug": "reallive-2679-6",
+      "name": "전주는전주 전주한옥마을 본점",
+      "desc": "1.1 · 음식 X-파일"
+    }
+  ],
+  "source": "KBS 시청자상담실 방송정보(2027.01.01 (금) 2TV 생생정보 취재 연락처) · KBS 공식 회차 데이터(2679회 방송일·이미지·다시보기)",
+  "imageCredit": "KBS 공식 회차 이미지",
+  "checkedAt": "2027-01-02",
+  "updatedAt": "2027-01-02T02:20:01+09:00"
+}
